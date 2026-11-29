@@ -5,7 +5,7 @@
     <link>https://www.science.org/journal/science</link>
     <description>Latest journal articles for Science</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:33:06 +0000</lastBuildDate>
 
     <item>
       <title>AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer</title>
@@ -65,6 +65,26 @@ Journal: Science; Volume: 394; Issue: 6827; Pages: 961-962
 Abstract: Editors’ selections from the current scientific literature</description>
     </item>
     <item>
+      <title>An engineered cohesion system reduces errors in aged mammalian eggs</title>
+      <link>https://doi.org/10.1126/science.aei5852</link>
+      <guid isPermaLink="false">10.1126/science.aei5852</guid>
+
+      <dc:creator>Alexandre Webster</dc:creator>
+      <dc:creator>Halima Yusuf</dc:creator>
+      <dc:creator>Nina Schweizer</dc:creator>
+      <dc:creator>Chloe Charalambous</dc:creator>
+      <dc:creator>Eike Urs Mönnich</dc:creator>
+      <dc:creator>Heike Eckel</dc:creator>
+      <dc:creator>Rüdiger Moltrecht</dc:creator>
+      <dc:creator>Martyn Blayney</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Alexandre Webster, Halima Yusuf, Nina Schweizer, Chloe Charalambous, Eike Urs Mönnich, Heike Eckel, Rüdiger Moltrecht, Martyn Blayney, et al.
+
+Journal: Science; Volume: 394; Issue: 6827; Pages: 982-989
+
+Abstract: In humans, female fertility declines rapidly from approximately 35 years onward owing to a steep increase in eggs in which chromosomes have split prematurely or that harbor an incorrect number of chromosomes (aneuploid eggs). A leading cause of age-related aneuploidy in eggs is the premature separation of sister chromatids (PSSC), which is caused by a loss of cohesin from chromosomes. In this study, we created an artificial cohesion system that reduces PSSC in aged mouse eggs. We further engineered a separase-cleavable sequence into the system, allowing for its scheduled deactivation during anaphase. We demonstrated that the artificial cohesion system could be adapted to tether human chromosomes, providing a proof of principle for the future development of approaches to reduce PSSC in eggs from women of advanced reproductive age.</description>
+    </item>
+    <item>
       <title>Advancing undergraduates’ skills for communicating science with the public</title>
       <link>https://doi.org/10.1126/science.aee9867</link>
       <guid isPermaLink="false">10.1126/science.aee9867</guid>
@@ -105,26 +125,6 @@ Journal: Science; Volume: 394; Issue: 6827; Pages: 1034-1034</description>
       <description>Authors: Chinasa T. Okolo
 
 Journal: Science; Volume: 394; Issue: 6827; Article number: eaen1227</description>
-    </item>
-    <item>
-      <title>An engineered cohesion system reduces errors in aged mammalian eggs</title>
-      <link>https://doi.org/10.1126/science.aei5852</link>
-      <guid isPermaLink="false">10.1126/science.aei5852</guid>
-
-      <dc:creator>Alexandre Webster</dc:creator>
-      <dc:creator>Halima Yusuf</dc:creator>
-      <dc:creator>Nina Schweizer</dc:creator>
-      <dc:creator>Chloe Charalambous</dc:creator>
-      <dc:creator>Eike Urs Mönnich</dc:creator>
-      <dc:creator>Heike Eckel</dc:creator>
-      <dc:creator>Rüdiger Moltrecht</dc:creator>
-      <dc:creator>Martyn Blayney</dc:creator>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Alexandre Webster, Halima Yusuf, Nina Schweizer, Chloe Charalambous, Eike Urs Mönnich, Heike Eckel, Rüdiger Moltrecht, Martyn Blayney, et al.
-
-Journal: Science; Volume: 394; Issue: 6827; Pages: 982-989
-
-Abstract: In humans, female fertility declines rapidly from approximately 35 years onward owing to a steep increase in eggs in which chromosomes have split prematurely or that harbor an incorrect number of chromosomes (aneuploid eggs). A leading cause of age-related aneuploidy in eggs is the premature separation of sister chromatids (PSSC), which is caused by a loss of cohesin from chromosomes. In this study, we created an artificial cohesion system that reduces PSSC in aged mouse eggs. We further engineered a separase-cleavable sequence into the system, allowing for its scheduled deactivation during anaphase. We demonstrated that the artificial cohesion system could be adapted to tether human chromosomes, providing a proof of principle for the future development of approaches to reduce PSSC in eggs from women of advanced reproductive age.</description>
     </item>
     <item>
       <title>Nutritional interventions’ impacts on human milk: Three trials in low-resource settings</title>
@@ -1365,19 +1365,6 @@ Abstract: Condensates help drive the budding of vesicles from the tips of cilia<
 Journal: Science; Volume: 394; Issue: 6825; Pages: 729-729</description>
     </item>
     <item>
-      <title>Prolific infectious diseases group draws scrutiny</title>
-      <link>https://doi.org/10.1126/science.aeo0642</link>
-      <guid isPermaLink="false">10.1126/science.aeo0642</guid>
-
-      <dc:creator>Jon Cohen</dc:creator>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jon Cohen
-
-Journal: Science; Volume: 394; Issue: 6825; Pages: 709-711
-
-Abstract: Critics question Pathogen Hunters’s massive global sampling efforts and baffling genetic data</description>
-    </item>
-    <item>
       <title>Direct monitoring of breaching in deltaic submarine landslides</title>
       <link>https://doi.org/10.1126/science.aef8444</link>
       <guid isPermaLink="false">10.1126/science.aef8444</guid>
@@ -1396,6 +1383,19 @@ Abstract: Critics question Pathogen Hunters’s massive global sampling efforts 
 Journal: Science; Volume: 394; Issue: 6825; Pages: 758-762
 
 Abstract: Submarine landslides threaten seabed infrastructure and trigger the transport of globally important amounts of sediment, carbon, and pollutants to deep-sea environments. However, fully submarine landslides have never been directly monitored in nature. Past hypotheses for their failure mechanism and dynamics therefore remain unvalidated for natural settings, including that prolonged upslope-migrating failures (breaching) occur in sandy seafloor environments. In this work, we present direct underwater monitoring of fully submarine landslides at Homathko Delta in western Canada that retrogress slowly upslope, indicating breaching-type failure. Their prolonged rather than instantaneous nature has important implications for the stress that seabed structures must be designed to withstand. Prolonged landslides also initiate sustained sediment flows (turbidity currents) that efficiently transport sediment, carbon, and pollutants further offshore.</description>
+    </item>
+    <item>
+      <title>Prolific infectious diseases group draws scrutiny</title>
+      <link>https://doi.org/10.1126/science.aeo0642</link>
+      <guid isPermaLink="false">10.1126/science.aeo0642</guid>
+
+      <dc:creator>Jon Cohen</dc:creator>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jon Cohen
+
+Journal: Science; Volume: 394; Issue: 6825; Pages: 709-711
+
+Abstract: Critics question Pathogen Hunters’s massive global sampling efforts and baffling genetic data</description>
     </item>
     <item>
       <title>Giant elastoresistance in magic-angle twisted bilayer graphene</title>
