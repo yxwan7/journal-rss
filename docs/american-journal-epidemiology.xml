@@ -5,8 +5,34 @@
     <link>https://academic.oup.com/aje</link>
     <description>Latest journal articles for American Journal of Epidemiology</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:33:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:14:14 +0000</lastBuildDate>
 
+    <item>
+      <title>Response to letter to the editor, “live-birth selection and the interpretation of hyperemesis gravidarum and adverse pregnancy outcomes”</title>
+      <link>https://doi.org/10.1093/aje/kwag304</link>
+      <guid isPermaLink="false">10.1093/aje/kwag304</guid>
+
+      <dc:creator>Rebecca M Gardner</dc:creator>
+      <dc:creator>Jonathan A Mayo</dc:creator>
+      <dc:creator>Virginia D Winn</dc:creator>
+      <dc:creator>Gary M Shaw</dc:creator>
+      <dc:creator>Julia F Simard</dc:creator>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Rebecca M Gardner, Jonathan A Mayo, Virginia D Winn, Gary M Shaw, Julia F Simard
+
+Journal: American Journal of Epidemiology; Article number: kwag304</description>
+    </item>
+    <item>
+      <title>Re: “causal machine learning for treatment effect heterogeneity: interpretation, benchmarking, validation”</title>
+      <link>https://doi.org/10.1093/aje/kwag305</link>
+      <guid isPermaLink="false">10.1093/aje/kwag305</guid>
+
+      <dc:creator>Miquel Serra-Burriel</dc:creator>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Miquel Serra-Burriel
+
+Journal: American Journal of Epidemiology; Article number: kwag305</description>
+    </item>
     <item>
       <title>Longitudinal utility of the Berlin questionnaire to assess obstructive sleep apnea risk: a sequence analysis approach</title>
       <link>https://doi.org/10.1093/aje/kwag300</link>
@@ -237,24 +263,24 @@ Journal: American Journal of Epidemiology; Article number: kwag284
 Abstract: Abstract A large class of doubly robust estimators can be viewed as regression standardization augmented by a bias correction based on inverse probability of treatment weights. These estimators are often justified as solutions to augmented inverse probability weighted (AIPW) estimating equations. When regression standardization is based on a canonical-link generalized linear model fit via maximum likelihood estimation to an inverse probability of treatment weighted sample (IPTW-GLM), double robustness holds without any explicit bias correction. These estimators have usually targeted causal effects within a population represented by the study sample. Here, we present a unification and extension of these doubly robust estimators in terms of constructing a weighted pseudosample that represents a flexible target population with randomized exposures. This allows the bias correction to be understood and operationalized as calibrating the outcome model to match the group means within the balanced pseudosample, illuminating the connection between IPTW-GLM and other AIPW estimators. It also allows the straightforward construction of estimators that are doubly robust for target populations other than the study sample, which is useful when data come from studies where enrollment depends on exposure (e.g., observational cohort studies).</description>
     </item>
     <item>
-      <title>Identification and dating of pregnancies in administrative healthcare claims databases: An updated, transparent, and transportable algorithm</title>
+      <title>Identification and dating of pregnancies in administrative healthcare claims databases: an updated, transparent, and transportable algorithm</title>
       <link>https://doi.org/10.1093/aje/kwag287</link>
       <guid isPermaLink="false">10.1093/aje/kwag287</guid>
 
       <dc:creator>Rupa Makadia</dc:creator>
       <dc:creator>Erica A Voss</dc:creator>
-      <dc:creator>Joel Swerdel</dc:creator>
+      <dc:creator>Joel N Swerdel</dc:creator>
       <dc:creator>Jill Hardin</dc:creator>
       <dc:creator>Amir Sarayani</dc:creator>
       <dc:creator>Alexis A Krumme</dc:creator>
       <dc:creator>Kourtney J Davis</dc:creator>
-      <dc:creator>Patrick Ryan</dc:creator>
+      <dc:creator>Patrick B Ryan</dc:creator>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Rupa Makadia, Erica A Voss, Joel Swerdel, Jill Hardin, Amir Sarayani, Alexis A Krumme, Kourtney J Davis, Patrick Ryan, et al.
+      <description>Authors: Rupa Makadia, Erica A Voss, Joel N Swerdel, Jill Hardin, Amir Sarayani, Alexis A Krumme, Kourtney J Davis, Patrick B Ryan, et al.
 
 Journal: American Journal of Epidemiology; Article number: kwag287
 
-Abstract: Abstract Studies using routinely collected healthcare data are essential for understanding the benefit–risk profile of medications in pregnancy. However, reproducibility is limited by the lack of shared pregnancy identification algorithms, and generalizability is constrained by their development primarily in commercial insurance databases. A previously developed pregnancy identification algorithm was updated for ICD-10-CM and translated into a standardized format to support transport across diverse databases. Algorithm implementation characteristics were evaluated in three US health insurance claims databases (2000-2025), including commercially and publicly insured populations. Overall, 5.8 million and 3.0 million pregnancies were identified in two commercial databases (Merative™ and Optum) and 2.3 million pregnancies in Merative™ MarketScan® Multi-State Medicaid Database (MDCD). Across databases, live birth prevalence ranged from 76–83%, miscarriage/abortion 15–23%, ectopic pregnancy 1%, and stillbirth ≤0.5%, with a higher proportion of live births in MDCD. Pregnancy dating methods varied substantially across coding eras: use of gestational age records increased from 4-9% in the ICD-9-CM era to 87–92% during the ICD-10-CM era, with greater use in MDCD. Using a standardized algorithm, this study demonstrates how database characteristics and coding transitions influence pregnancy identification and dating in healthcare data, highlighting methodological considerations for reproducible pregnancy research across data sources.</description>
+Abstract: Abstract Studies using routinely collected healthcare data are essential for understanding the benefit–risk profile of medications in pregnancy. However, reproducibility is limited by the lack of shared pregnancy identification algorithms, and generalizability is constrained by their development primarily in commercial insurance databases. A previously developed pregnancy identification algorithm was updated for International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) and translated into a standardized format to support transport across diverse databases. Algorithm implementation characteristics were evaluated in 3 US health insurance claims databases (2000-2025), including commercially and publicly insured populations. Overall, 5.8 million and 3.0 million pregnancies were identified in 2 commercial databases (Merative ™ and Optum) and 2.3 million pregnancies in the Merative™ MarketScan® Multi-State Medicaid Database (MDCD). Across databases, live birth prevalence ranged from 76%-83%, miscarriage/abortion 15%-23%, ectopic pregnancy 1%, and stillbirth ≤0.5%, with a higher proportion of live births in MDCD. Pregnancy dating methods varied substantially across coding eras: use of gestational age records increased from 4%-9% in the International Classification of Diseases, 9th Revision, Clinical Modification era to 87%-92% during the ICD-10-CM era, with greater use in MDCD. Using a standardized algorithm, this study demonstrates how database characteristics and coding transitions influence pregnancy identification and dating in healthcare data, highlighting methodological considerations for reproducible pregnancy research across data sources.</description>
     </item>
     <item>
       <title>Neighborhood deprivation and the risk of stillbirth in New York</title>
@@ -1353,6 +1379,21 @@ Journal: American Journal of Epidemiology; Article number: kwag217
 Abstract: Abstract Participants who continue across the full duration of longitudinal studies often differ from those lost to attrition, defined as discontinuing participation for any reason, and some participants may sporadically miss assessments. Complex participation patterns, such as in multicenter chronic disease cohorts, have not been studied. We aimed to implement an approach to identify participation subgroups and factors associated with these. We applied our approach in the Scleroderma Patient-centered Intervention Network Cohort, a multicenter, longitudinal systemic sclerosis cohort, because it is an example of an open-ended cohort with no planned end date and complex participation patterns. We used group-based trajectory modeling to identify participation subgroups and multinomial logistic regression to identify predictors of subgroup membership. Data were obtained for 2883 participants from 54 sites in 7 countries. We identified 5 participation subgroups: Ongoing Participation (29%), Immediate Attrition (29%), Mid-Term Attrition (19%), Long-Term Attrition (12%), and Ongoing Sporadic (11%) participation. Older age and sites outside the United States were associated with lower odds of belonging to all subgroups other than Ongoing Participation. Compared to Ongoing Participation, several sociodemographic variables were associated with higher odds of being in the Immediate Attrition group. Our method can be applied to other cohorts with complex participation patterns.</description>
     </item>
     <item>
+      <title>In memoriam: Roger Allen Feldman 1931-2026</title>
+      <link>https://doi.org/10.1093/aje/kwag216</link>
+      <guid isPermaLink="false">10.1093/aje/kwag216</guid>
+
+      <dc:creator>David N Taylor</dc:creator>
+      <dc:creator>Claire V Broome</dc:creator>
+      <dc:creator>Martin J Blaser</dc:creator>
+      <dc:creator>David W Fraser</dc:creator>
+      <dc:creator>Paul A Blake</dc:creator>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Authors: David N Taylor, Claire V Broome, Martin J Blaser, David W Fraser, Paul A Blake
+
+Journal: American Journal of Epidemiology; Article number: kwag216</description>
+    </item>
+    <item>
       <title>Cumulative layoffs in adulthood and cognitive function in mid-to-later life among US working-age adults, 1979-2020</title>
       <link>https://doi.org/10.1093/aje/kwag218</link>
       <guid isPermaLink="false">10.1093/aje/kwag218</guid>
@@ -1369,21 +1410,6 @@ Abstract: Abstract Participants who continue across the full duration of longitu
 Journal: American Journal of Epidemiology; Article number: kwag218
 
 Abstract: Abstract As one of the most disruptive life events, layoffs are pervasive in the US labor market, while little is known about cumulative layoff experience across adulthood in relation to subsequent cognitive function. We investigated the association between cumulative layoffs spanning 41 years of adulthood and subsequent domain-specific cognition among US working-age adults. Data were from 6421 adults in the National Longitudinal Survey of Youth 1979. Cumulative layoff experience was defined as the number of jobs ending in a layoff from 1979 to 2020: 0 (never, n = 4503), 1 (n = 1402), and ≥2 (n = 516). Domain-specific latent cognitive factor scores were assessed in 2020 using confirmatory factor analysis. Multivariable-adjusted linear regression models were fit to investigate the association of interest. Results suggest that cumulative layoff experience was associated with lower latent factor scores in episodic memory (β = −0.045, 95% CI, −0.100 to 0.010, 1 layoff vs. never; β = −0.086, 95% CI, −0.171 to −0.001, ≥2 layoffs vs. never; P trend = 0.037), but not in attention, orientation, or language domains. Given its ubiquity in the US labor market, layoffs may represent an important and understudied risk factor for episodic memory function among US adults.</description>
-    </item>
-    <item>
-      <title>In memoriam: Roger Allen Feldman 1931-2026</title>
-      <link>https://doi.org/10.1093/aje/kwag216</link>
-      <guid isPermaLink="false">10.1093/aje/kwag216</guid>
-
-      <dc:creator>David N Taylor</dc:creator>
-      <dc:creator>Claire V Broome</dc:creator>
-      <dc:creator>Martin J Blaser</dc:creator>
-      <dc:creator>David W Fraser</dc:creator>
-      <dc:creator>Paul A Blake</dc:creator>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: David N Taylor, Claire V Broome, Martin J Blaser, David W Fraser, Paul A Blake
-
-Journal: American Journal of Epidemiology; Article number: kwag216</description>
     </item>
     <item>
       <title>What happens to your manuscript: characteristics of papers published in volume 194 of the
@@ -1579,46 +1605,6 @@ Abstract: Abstract Exclusive breastfeeding (EBF) is a key pillar of healthy nutr
 Journal: American Journal of Epidemiology; Article number: kwag195
 
 Abstract: Abstract Short-term recall-derived dietary variables may be relevant to cardiovascular disease, but their classification value after demographic, lifestyle, and clinical markers are observed is unclear in cross-sectional survey data. We analyzed pooled data from 34 388 United States adults in the National Health and Nutrition Examination Survey, 2007–2018, after excluding participants with missing outcome status or current pregnancy. The outcome was a self-reported cardiovascular disease composite defined from coronary heart disease, angina, myocardial infarction, or stroke. We evaluated 3 nested predictor blocks: demographic and lifestyle variables, clinical and laboratory variables, and recall-derived dietary variables. Logistic regression and histogram-based gradient boosting were assessed with 5-fold out-of-fold validation. Adding the clinical block produced the largest discrimination gain ($\Delta $ area under the receiver operating characteristic curve 0.031 for logistic regression and 0.032 for gradient boosting; both P &amp;amp;lt; .001). Adding dietary variables after the clinical block produced a 0.002 gain in logistic regression and no material gain in gradient boosting (P = .219). Weighted logistic regression, subgroup, and repeated stochastic imputation sensitivity analyses preserved the same hierarchy. In this setting, recall-derived dietary variables added little classification information once clinical markers were available.</description>
-    </item>
-    <item>
-      <title>Improving dietary data quality in nutrition studies: development and validation of an explainable, reproducible, open machine learning-assisted framework for outlier detection in 24-hour recalls</title>
-      <link>https://doi.org/10.1093/aje/kwag204</link>
-      <guid isPermaLink="false">10.1093/aje/kwag204</guid>
-
-      <dc:creator>Paraskevi Massara</dc:creator>
-      <dc:creator>Stephanie Saab</dc:creator>
-      <dc:creator>Arooj Asrar</dc:creator>
-      <dc:creator>Jessica Omand</dc:creator>
-      <dc:creator>Laura N Anderson</dc:creator>
-      <dc:creator>Charles Keown-Stoneman</dc:creator>
-      <dc:creator>Jonathon L Maguire</dc:creator>
-      <dc:creator>Robert H J Bandsma</dc:creator>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Paraskevi Massara, Stephanie Saab, Arooj Asrar, Jessica Omand, Laura N Anderson, Charles Keown-Stoneman, Jonathon L Maguire, Robert H J Bandsma, et al.
-
-Journal: American Journal of Epidemiology; Article number: kwag204
-
-Abstract: Abstract Twenty-four-hour dietary recalls (24HRs) are widely used in nutritional epidemiology, but repeated administration is required to capture within-person variability, introducing temporal dependence and challenges for data cleaning. Existing outlier detection approaches are largely static, manual, and based on adult-centered thresholds, limiting reproducibility and scalability. We developed and validated an explainable, reproducible machine learning (ML)-assisted framework to detect and evaluate implausible intake values in cross-sectional and longitudinal 24HRs and to generate artificial intelligence (AI)-ready dietary datasets. The open pipeline integrates automated statistical detection using digitized National Cancer Institute 5th-95th percentile intake ranges, longitudinal IQR-based flagging, and ML-based rule explainability for outlier detection. Validation was conducted using the MIcrobiota, GROWth and Diet study in Ontario, Canada (126 children aged 8-12 years), and data from the 2015 Canadian Community Health Survey-Nutrition, a nationally representative sample of Canadian children and adults with repeated 24HRs (n = 15 216). Across energy intake and 7 nutrients, 75 recalls containing at least 1 potentially implausible value were identified. In longitudinal data, the framework achieved &amp;amp;gt;77% sensitivity, 97% specificity, and 88% precision, outperforming the static method. This explainable data-driven framework improves data quality, transparency, and reproducibility, supporting scalable epidemiologic analyses using AI-ready dietary data.</description>
-    </item>
-    <item>
-      <title>Early-life and adulthood eviction and risk of depressive symptoms in Black reproductive-aged women: Social Epidemiology to Combat Unjust Residential Evictions (SECURE) study</title>
-      <link>https://doi.org/10.1093/aje/kwag203</link>
-      <guid isPermaLink="false">10.1093/aje/kwag203</guid>
-
-      <dc:creator>Shawnita Sealy-Jefferson</dc:creator>
-      <dc:creator>Loretta J Ross</dc:creator>
-      <dc:creator>Swati Mishra</dc:creator>
-      <dc:creator>Tamika Anderson-Mays</dc:creator>
-      <dc:creator>Kyra Sanders</dc:creator>
-      <dc:creator>Tamika Anderson</dc:creator>
-      <dc:creator>JoAnn Booth</dc:creator>
-      <dc:creator>Roquesha O’Neal</dc:creator>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Shawnita Sealy-Jefferson, Loretta J Ross, Swati Mishra, Tamika Anderson-Mays, Kyra Sanders, Tamika Anderson, JoAnn Booth, Roquesha O’Neal, et al.
-
-Journal: American Journal of Epidemiology; Article number: kwag203
-
-Abstract: Abstract Residential evictions and chronic depression are worsening public health issues that disproportionately affect Black communities, though few studies have examined their association. Using qualitative and quantitative data from the Social Epidemiology to Combat Unjust Residential Evictions (SECURE) Study (2021-2024; n = 1428), we used Poisson regression to estimate risk of high depressive symptoms (Center for Epidemiologic Studies Depression [CESD] score 16+; Cronbach’s alpha: 0.91) associated with 5 measures of eviction, by type, recency, and life-stage. We also used a content analysis methodology to mix responses to an open-ended survey question about the impact of childhood eviction (N = 349) with quantitative data to provide a deeper contextual understanding of the findings. Fifty-four percent (N = 775) of participants had CESD scores indicating they were at risk for clinical depression. We observed between 15% and 17% higher risk of high depressive symptoms among those who reported childhood eviction and lifetime court-ordered eviction, compared to those who did not, in adjusted models (95% CI range: 1.05-1.28). Qualitative data suggests that childhood eviction may be associated with risk of clinical depression through 5 novel potential mechanisms. The 20-item depressive symptom scale completely aligned with the qualitative themes. Future research, mental health interventions, and policy solutions are warranted to achieve health equity goals.</description>
     </item>
   </channel>
 </rss>
