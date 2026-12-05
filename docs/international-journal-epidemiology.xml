@@ -5,7 +5,7 @@
     <link>https://academic.oup.com/ije</link>
     <description>Latest journal articles for International Journal of Epidemiology</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:52:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:38:22 +0000</lastBuildDate>
 
     <item>
       <title>Roger Detels, 14 October 1936 to 25 July 2026</title>
@@ -512,6 +512,23 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article nu
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article number: dyag257</description>
     </item>
     <item>
+      <title>Antidepressant use during pregnancy and puberty timing in the offspring: results from the Norwegian Mother, Father, and Child Cohort Study</title>
+      <link>https://doi.org/10.1093/ije/dyag240</link>
+      <guid isPermaLink="false">10.1093/ije/dyag240</guid>
+
+      <dc:creator>Alessandro Riva</dc:creator>
+      <dc:creator>Olav Spigset</dc:creator>
+      <dc:creator>Hedvig Nordeng</dc:creator>
+      <dc:creator>Per Magnus</dc:creator>
+      <dc:creator>Nhung T H Trinh</dc:creator>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Alessandro Riva, Olav Spigset, Hedvig Nordeng, Per Magnus, Nhung T H Trinh
+
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article number: dyag240
+
+Abstract: Abstract Background Preclinical studies suggest perinatal antidepressant exposure may alter pubertal timing, but human evidence is lacking. Objective To investigate whether maternal antidepressant exposure is associated with pubertal timing in human offspring. Study design We used data from the Norwegian Mother, Father, and Child Cohort Study linked with the Medical Birth Registry of Norway, including 1396 singleton births to women with depression/anxiety before pregnancy. Group-based trajectory modeling was used to identify four antidepressant exposure trajectories: continuers (n = 49, 3.5%), early discontinuers (n = 140, 10.0%), late discontinuers (n = 51, 3.7%), and non-exposed (n = 1156, 82.8%). The Pubertal Development Scale with five items assessed at 14 years allowed us to classify the outcome variable as early, normal, and delayed puberty. Modified Poisson regression with generalized overlap weighting was used to estimate weighted risk ratios (wRR) and their 95% confidence interval (CI). Results In total, delayed puberty occurred in 17 children (1.2%), mainly in males. Early puberty occurred in 631 (45.2%), more frequently among females. Compared with unexposed children, children born to continuers, early discontinuers, and late discontinuers had lower point estimates of risk of early puberty (wRR range 0.77–0.82). When early discontinuers were the comparator, estimates of early puberty risk were attenuated closer to the null (wRR range 1.00–1.07), with differences observed between males and females. Crude estimates, however, suggested higher risk of delayed puberty. Conclusion Children born to mothers who continued antidepressants or discontinued late in pregnancy did not have increased risk of early puberty, but the risk of delayed puberty might be higher.</description>
+    </item>
+    <item>
       <title>Projected obstetric risks in an aging maternal population in Taiwan: a Bayesian age–period–cohort analysis</title>
       <link>https://doi.org/10.1093/ije/dyag230</link>
       <guid isPermaLink="false">10.1093/ije/dyag230</guid>
@@ -546,23 +563,6 @@ Abstract: Abstract Background Delayed childbearing may alter maternal and neonat
       <description>Authors: Jinah Park, Jisung Choi, Ziyad Al-Aly, Kristie L Ebi, Jung Pyo Lee, Ho Kim, Whanhee Lee
 
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article number: dyag243</description>
-    </item>
-    <item>
-      <title>Antidepressant use during pregnancy and puberty timing in the offspring: results from the Norwegian Mother, Father, and Child Cohort Study</title>
-      <link>https://doi.org/10.1093/ije/dyag240</link>
-      <guid isPermaLink="false">10.1093/ije/dyag240</guid>
-
-      <dc:creator>Alessandro Riva</dc:creator>
-      <dc:creator>Olav Spigset</dc:creator>
-      <dc:creator>Hedvig Nordeng</dc:creator>
-      <dc:creator>Per Magnus</dc:creator>
-      <dc:creator>Nhung T H Trinh</dc:creator>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Alessandro Riva, Olav Spigset, Hedvig Nordeng, Per Magnus, Nhung T H Trinh
-
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article number: dyag240
-
-Abstract: Abstract Background Preclinical studies suggest perinatal antidepressant exposure may alter pubertal timing, but human evidence is lacking. Objective To investigate whether maternal antidepressant exposure is associated with pubertal timing in human offspring. Study design We used data from the Norwegian Mother, Father, and Child Cohort Study linked with the Medical Birth Registry of Norway, including 1396 singleton births to women with depression/anxiety before pregnancy. Group-based trajectory modeling was used to identify four antidepressant exposure trajectories: continuers (n = 49, 3.5%), early discontinuers (n = 140, 10.0%), late discontinuers (n = 51, 3.7%), and non-exposed (n = 1156, 82.8%). The Pubertal Development Scale with five items assessed at 14 years allowed us to classify the outcome variable as early, normal, and delayed puberty. Modified Poisson regression with generalized overlap weighting was used to estimate weighted risk ratios (wRR) and their 95% confidence interval (CI). Results In total, delayed puberty occurred in 17 children (1.2%), mainly in males. Early puberty occurred in 631 (45.2%), more frequently among females. Compared with unexposed children, children born to continuers, early discontinuers, and late discontinuers had lower point estimates of risk of early puberty (wRR range 0.77–0.82). When early discontinuers were the comparator, estimates of early puberty risk were attenuated closer to the null (wRR range 1.00–1.07), with differences observed between males and females. Crude estimates, however, suggested higher risk of delayed puberty. Conclusion Children born to mothers who continued antidepressants or discontinued late in pregnancy did not have increased risk of early puberty, but the risk of delayed puberty might be higher.</description>
     </item>
     <item>
       <title>Screen device use and body mass development in children: a causal inference approach to sensitive periods</title>
@@ -781,6 +781,26 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article nu
 Abstract: Abstract Background Occupational epidemiological analyses typically focus on a priori hypotheses relating disease to specific exposures or occupations. We used regularized regression models to agnostically identify occupations associated with lung cancer while accounting for known lung carcinogens. Methods We pooled data from 14 European and Canadian lung cancer case–control studies. The main analysis included 13 587 cases and 16 410 controls for men and 3199 cases and 4408 controls for women. Associations between ever-employment in various occupations and lung cancer risks were evaluated using two selection approaches: a least absolute shrinkage and selection operator regression and a two-stage Bayesian hierarchical horseshoe model accounting for age, study, smoking, and occupational exposure to known lung carcinogens. Unconditional logistic regression models were used to estimate odds ratios (ORs) and 95% confidence intervals (CIs) for selected occupations. Results For men, occupations consistently identified as positively associated with lung cancer included miners (OR = 1.28, 95% CI: 1.06–1.54) and bricklayers (OR = 1.30, 95% CI: 1.12–1.52), while secondary education teachers (OR = 0.37, 95% CI: 0.22–0.60), production managers (OR = 0.66, 95% CI: 0.54–0.81), and government executive officials (OR = 0.72, 95% CI: 0.62–0.83) were negatively associated. For women, secondary language and literature teachers (OR = 0.39, 95% CI: 0.20–0.72) and government executive officials (OR = 0.63, 95% CI: 0.48–0.81) showed negative associations. Conclusion Two agnostic, data-driven models identified several occupations associated with both increased and decreased lung cancer risks. These associations persisted after accounting for known exposures and covariates, highlighting the need to investigate unidentified occupational factors.</description>
     </item>
     <item>
+      <title>Higher African ancestry proportion associated with increased vivax malaria incidence among young Amazonians: a population-based retrospective cohort study</title>
+      <link>https://doi.org/10.1093/ije/dyag261</link>
+      <guid isPermaLink="false">10.1093/ije/dyag261</guid>
+
+      <dc:creator>Eliyambuya M Baker</dc:creator>
+      <dc:creator>Thaís S P Domingues</dc:creator>
+      <dc:creator>Rodrigo M Corder</dc:creator>
+      <dc:creator>Carlos A Prete</dc:creator>
+      <dc:creator>Winni A Ladeia</dc:creator>
+      <dc:creator>Evelyn G Macedo</dc:creator>
+      <dc:creator>Júlia M P Soler</dc:creator>
+      <dc:creator>Marcelo U Ferreira</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Eliyambuya M Baker, Thaís S P Domingues, Rodrigo M Corder, Carlos A Prete, Winni A Ladeia, Evelyn G Macedo, Júlia M P Soler, Marcelo U Ferreira, et al.
+
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 6; Article number: dyag261
+
+Abstract: Abstract Background Plasmodium vivax originated in Africa, where human genetic variants conferring malaria resistance were positively selected, including mutations at the ackr1 locus that define Duffy blood group phenotypes. Highly admixed populations with African (AFR), Native American (AMR), and European (EUR) ancestry are now exposed to vivax malaria in the Americas, but whether their genetic background is associated with infection risk remains unclear. Methods We studied 1454 Amazonians aged 2–107 years, totaling 6578.4 person-years of follow-up. Participants were genotyped to estimate average proportions of global AFR, AMR, and EUR ancestry. Mixed-effects negative binomial regression estimated associations between ancestry and vivax malaria incidence over 5 years, adjusting for sociodemographic confounders, zone of residence, ackr1 genotype, and age–ancestry interactions. Results Mean AFR, AMR, and EUR ancestry proportions were 22.6% (95% confidence interval [CI], 22.3%–22.9%), 28.0% (95% CI, 27.4%–28.6%), and 49.4% (95% CI, 48.8%–50.0%), respectively. Vivax malaria incidence was estimated at 26.1 (95% CI, 24.9–27.4) cases/100 person-years at risk. No overall association was found between ancestry and malaria risk, but participants aged ≤16 years with more than 20% of global AFR ancestry had approximately twice the vivax malaria incidence of those with lower AFR ancestry, after adjustment for measured confounders. The excess risk was no longer detectable in adults. Conclusions Higher AFR ancestry was associated with increased vivax malaria risk among young admixed Amazonians, with the association attenuating with age. These findings identify a subgroup of children with elevated risk that could benefit from targeted control interventions.</description>
+    </item>
+    <item>
       <title>Adiposity and infection-related mortality: Mendelian randomization study of 126 000 Mexican adults</title>
       <link>https://doi.org/10.1093/ije/dyag197</link>
       <guid isPermaLink="false">10.1093/ije/dyag197</guid>
@@ -876,21 +896,6 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
 Abstract: Abstract Background Although arboviruses constitute a growing global public health threat, data on their circulation in Guinea remain limited. This study aimed to estimate the seroprevalence, spatial distribution, and associated factors of arboviruses in Guinea. Methods We conducted a population-based cross-sectional survey between May and July 2023 among individuals aged ≥5 years in households across Guinea. Household, environmental, and socio-demographic data were collected by using a questionnaire. IgG antibodies against eight arboviruses were detected using Luminex MagPix assays: dengue (DENV), Zika (ZIKV), West Nile (WNV), Usutu (USUV), chikungunya (CHIKV), O’nyong’nyong (ONNV), Rift Valley fever (RVFV), and Crimean–Congo haemorrhagic fever (CCHFV). Seroprevalence and associated factors were analysed by using descriptive statistics and multilevel logistic regression with spatial components. Results A total of 1098 participants from 367 households were included. Overall seroprevalence of arboviruses was 25.0% [95% confidence interval (CI): 22.0–28.0]. The highest seroprevalences were observed for ZIKV (12.0%; 95% CI 9.8–15.0) and WNV (11.6%; 95% CI 9.5–14.0). Boké and Kindia showed higher seroprevalence for ZIKV (33.0% and 22.9%, respectively), WNV (15.0% and 46.6%, respectively), and USUV (19.0% and 23.7%, respectively). In multilevel logistic regression, age [adjusted odds ratio (aOR) = 1.51; 95% CI 1.32–1.77], female sex (aOR = 1.59; 95% CI 1.17–2.16), and people from rich households (aOR = 1.67; 95% CI 1.11–2.43) were associated with seropositivity, with regional heterogeneity (intercept variance = 1.22; 1.10 SD). Conclusion This nationwide survey confirmed widespread arbovirus circulation in Guinea, highlighting a largely underestimated burden. Strengthening epidemiological surveillance and vector control are essential to mitigate future outbreaks.</description>
     </item>
     <item>
-      <title>Evolution of birth-cohort patterns in lifestyle-associated cancer mortality across high-income countries</title>
-      <link>https://doi.org/10.1093/ije/dyag198</link>
-      <guid isPermaLink="false">10.1093/ije/dyag198</guid>
-
-      <dc:creator>Octavio N Bramajo</dc:creator>
-      <dc:creator>Leah R Abrams</dc:creator>
-      <dc:creator>Neil K Mehta</dc:creator>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Octavio N Bramajo, Leah R Abrams, Neil K Mehta
-
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag198
-
-Abstract: Abstract Background Cancer mortality levels have declined across high-income countries, but progress has been uneven by cancer type. Examining birth-cohort patterns of lifestyle-related cancer mortality in an international context can shed light on how shared and differential global lifestyle transitions manifest differently across national contexts. Methods We used harmonized cause-of-death data from the Human Cause of Death series of the Human Mortality Database for Canada, Czechia, England &amp;amp; Wales, France, Germany, Japan, Spain, and the USA from 2000 to 2020. We examined mortality from lung and larynx, colorectal, stomach, and liver cancer for ages 30–84 years by using rates of mortality improvement displayed on Lexis surfaces. Single-age death rates were estimated from grouped data by using penalized composite link models. Two-factor Poisson models and sex-stratified surfaces served as sensitivity analyses. Results All eight countries showed declining age-standardized cancer mortality, but with diverging trends by cause and birth cohorts. Lung and larynx cancer declined broadly, with mortality patterns reflecting cohort cigarette-smoking histories. Colorectal cancer mortality increased among cohorts born after 1960 in the USA, Canada, and England &amp;amp; Wales, with a similar but delayed pattern in France and Germany. Liver cancer mortality was higher for cohorts born in 1945–55 than for earlier and later cohorts in several countries, with a re-emerging adverse pattern among cohorts born in around 1970–80. Conclusion Birth-cohort patterns in lifestyle-associated cancer mortality differ across national contexts. Worsening colorectal and liver cancer trends among younger cohorts call for increased prevention and screening strategies.</description>
-    </item>
-    <item>
       <title>Estimating lead time and overdiagnosis in cancer screening programmes: the MOCCI method</title>
       <link>https://doi.org/10.1093/ije/dyag167</link>
       <guid isPermaLink="false">10.1093/ije/dyag167</guid>
@@ -940,6 +945,21 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
 Abstract: Abstract Background Although polysomnography (PSG) is the diagnostic gold standard, PSG data on obstructive sleep apnea (OSA) presence and severity are rarely available at the population level. Health administrative databases offer broad coverage for OSA case ascertainment but require methods that address inherent misclassification. We utilized a previously validated probabilistic case ascertainment model of OSA to estimate population-level prevalence and correlates of OSA. Methods We conducted a population-based retrospective cohort study in Ontario, Canada. First, using a clinical cohort with PSG-confirmed OSA severity (measurement cohort; n = 18 581), we quantified misclassification in probabilistic OSA case definitions. We then applied the externally validated probability models to all adults 18 years and older in Ontario who underwent in-laboratory overnight PSG between 2010 and 2018 (provincial PSG cohort; n = 834 361). OSA prevalence and correlates were estimated using multiple probability thresholds and a threshold-free bootstrap imputation approach (BIA). Results Compared to the PSG-based gold standard, the BIA surrogate definition had the lowest average relative bias in OSA prevalence estimation (BIA: 5% versus &amp;amp;gt;38% probability threshold: 11.4%). Using BIA, we estimate a 44.3% prevalence of moderate-severe OSA in the provincial PSG cohort, which in scenario-based projections yields a 3.4%–17.1% general population prevalence dependent on an assumed OSA underdiagnosis rate. OSA prevalence was higher in men, older ages, and previous comorbidity and was stable annually. Conclusion Probabilistic case ascertainment using health administrative data enables robust population-level estimation of OSA epidemiology despite the absence of clinical diagnostic data and provides a framework for studying OSA prevalence, correlates, and outcomes over time.</description>
     </item>
     <item>
+      <title>Evolution of birth-cohort patterns in lifestyle-associated cancer mortality across high-income countries</title>
+      <link>https://doi.org/10.1093/ije/dyag198</link>
+      <guid isPermaLink="false">10.1093/ije/dyag198</guid>
+
+      <dc:creator>Octavio N Bramajo</dc:creator>
+      <dc:creator>Leah R Abrams</dc:creator>
+      <dc:creator>Neil K Mehta</dc:creator>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Octavio N Bramajo, Leah R Abrams, Neil K Mehta
+
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag198
+
+Abstract: Abstract Background Cancer mortality levels have declined across high-income countries, but progress has been uneven by cancer type. Examining birth-cohort patterns of lifestyle-related cancer mortality in an international context can shed light on how shared and differential global lifestyle transitions manifest differently across national contexts. Methods We used harmonized cause-of-death data from the Human Cause of Death series of the Human Mortality Database for Canada, Czechia, England &amp;amp; Wales, France, Germany, Japan, Spain, and the USA from 2000 to 2020. We examined mortality from lung and larynx, colorectal, stomach, and liver cancer for ages 30–84 years by using rates of mortality improvement displayed on Lexis surfaces. Single-age death rates were estimated from grouped data by using penalized composite link models. Two-factor Poisson models and sex-stratified surfaces served as sensitivity analyses. Results All eight countries showed declining age-standardized cancer mortality, but with diverging trends by cause and birth cohorts. Lung and larynx cancer declined broadly, with mortality patterns reflecting cohort cigarette-smoking histories. Colorectal cancer mortality increased among cohorts born after 1960 in the USA, Canada, and England &amp;amp; Wales, with a similar but delayed pattern in France and Germany. Liver cancer mortality was higher for cohorts born in 1945–55 than for earlier and later cohorts in several countries, with a re-emerging adverse pattern among cohorts born in around 1970–80. Conclusion Birth-cohort patterns in lifestyle-associated cancer mortality differ across national contexts. Worsening colorectal and liver cancer trends among younger cohorts call for increased prevention and screening strategies.</description>
+    </item>
+    <item>
       <title>Not always towards the null: reconsidering the direction of overadjustment bias</title>
       <link>https://doi.org/10.1093/ije/dyag215</link>
       <guid isPermaLink="false">10.1093/ije/dyag215</guid>
@@ -978,24 +998,6 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
 Abstract: Abstract Negative controls have gained traction as a useful tool for causal research to address confounding and bias. However, general guidance on how to select and apply negative controls and how to report and interpret their findings is lacking. This paper lays out the key steps of conducting a negative-control analysis and provides all relevant background information, important feasibility and validity considerations, and practical suggestions for the implementation and interpretation of each step. This includes a convenient overview of all methods, complete with their rationale, key considerations, and illustrative examples, and practical checklists that both researchers and reviewers can use to facilitate the complete and rigorous reporting of negative-control analyses.</description>
     </item>
     <item>
-      <title>Data Resource Profile: The General Practice Database—Amsterdam, North Holland, Almere (GPD-ANHA)</title>
-      <link>https://doi.org/10.1093/ije/dyag175</link>
-      <guid isPermaLink="false">10.1093/ije/dyag175</guid>
-
-      <dc:creator>Jos P Kanning</dc:creator>
-      <dc:creator>Habibollah Pirnejad</dc:creator>
-      <dc:creator>Awa A Gassama</dc:creator>
-      <dc:creator>Coralie R Arends</dc:creator>
-      <dc:creator>Johanna H K Joosten</dc:creator>
-      <dc:creator>Natasja D Vijfschagt</dc:creator>
-      <dc:creator>Ralf E Harskamp</dc:creator>
-      <dc:creator>Otto R Maarsingh</dc:creator>
-      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jos P Kanning, Habibollah Pirnejad, Awa A Gassama, Coralie R Arends, Johanna H K Joosten, Natasja D Vijfschagt, Ralf E Harskamp, Otto R Maarsingh, et al.
-
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag175</description>
-    </item>
-    <item>
       <title>Cohort Profile: Kinship, nuptiality and child well-being in Africa—the JAMO study</title>
       <link>https://doi.org/10.1093/ije/dyag178</link>
       <guid isPermaLink="false">10.1093/ije/dyag178</guid>
@@ -1014,20 +1016,22 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag178</description>
     </item>
     <item>
-      <title>Sicker at all ages? Two decades of changing disease histories and mortality in the United States</title>
-      <link>https://doi.org/10.1093/ije/dyag217</link>
-      <guid isPermaLink="false">10.1093/ije/dyag217</guid>
+      <title>Data Resource Profile: The General Practice Database—Amsterdam, North Holland, Almere (GPD-ANHA)</title>
+      <link>https://doi.org/10.1093/ije/dyag175</link>
+      <guid isPermaLink="false">10.1093/ije/dyag175</guid>
 
-      <dc:creator>Marcus Ebeling</dc:creator>
-      <dc:creator>Neil K Mehta</dc:creator>
-      <dc:creator>Leah Abrams</dc:creator>
-      <dc:creator>Mikko Myrskylä</dc:creator>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Marcus Ebeling, Neil K Mehta, Leah Abrams, Mikko Myrskylä
+      <dc:creator>Jos P Kanning</dc:creator>
+      <dc:creator>Habibollah Pirnejad</dc:creator>
+      <dc:creator>Awa A Gassama</dc:creator>
+      <dc:creator>Coralie R Arends</dc:creator>
+      <dc:creator>Johanna H K Joosten</dc:creator>
+      <dc:creator>Natasja D Vijfschagt</dc:creator>
+      <dc:creator>Ralf E Harskamp</dc:creator>
+      <dc:creator>Otto R Maarsingh</dc:creator>
+      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jos P Kanning, Habibollah Pirnejad, Awa A Gassama, Coralie R Arends, Johanna H K Joosten, Natasja D Vijfschagt, Ralf E Harskamp, Otto R Maarsingh, et al.
 
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag217
-
-Abstract: Abstract Background Stagnating cardiovascular disease mortality and rising drug- and suicide-related deaths are key drivers of stalled US mortality improvements. However, prior research has largely overlooked disease histories preceding death, despite increasing multimorbidity. We examined changes in disease-history profiles in the US population and assessed how shifts in profile composition and within-profile mortality shaped mortality trends. Methods We analysed adults aged ≥30 years (N = 510 372) from the IPUMS-NHIS (National Health Interview Survey) 1997–2018 linked mortality files (follow-up through 2019). Latent class analysis on the pooled sample across all ages and years identified disease-history profiles based on self-reported cancer, diabetes, cardiovascular disease, mental health, internal diseases, obesity, and physical limitations. Logistic regression was used to estimate profile-specific 5-year mortality over time, and counterfactual decomposition was used to quantify the contributions of compositional change and within-profile mortality improvement to overall mortality trends. Results Five disease-history profiles were identified. Prevalence and 5-year death probability ranged from disease-free (62.4%; men 3.7% [95% confidence interval (CI) 3.5–3.8], women 2.4% [95% CI 2.3–2.5]) to high-burden multimorbidity (5.9%; men 17.8% [95% CI 16.8–18.8], women 12.6% [95% CI 11.9–13.3]), with substantial gradients across intermediate profiles. Profile composition varied substantially by gender, education, and race/ethnicity. The disease-free population declined by nearly 1% annually, replaced primarily by cardiometabolic and high-burden multimorbidity profiles. Most profiles experienced stagnating or increasing mortality after the mid-2000s. The decomposition shows that within-profile mortality improvement was the dominant driver of declining mortality; compositional shifts, mostly driven by the declining disease-free share, partially offset these gains. Conclusion Stagnating US mortality reflects both the growing prevalence of high-morbidity profiles and worsening or stagnating survival within them, highlighting the limited reach of prevention and disease-management efforts.</description>
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag175</description>
     </item>
     <item>
       <title>Data Resource Profile: The Korean National Health Insurance Service Mother-Child Linked Database (NHIS-MCLD): a nationwide administrative database with a cohort design</title>
@@ -1044,6 +1048,22 @@ Abstract: Abstract Background Stagnating cardiovascular disease mortality and ri
       <description>Authors: Jeong-Won Oh, Seung-Ah Choe, Eunseon Gwak, Seong Yong Park, Young June Choe, Sung-Il Cho
 
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag206</description>
+    </item>
+    <item>
+      <title>Sicker at all ages? Two decades of changing disease histories and mortality in the United States</title>
+      <link>https://doi.org/10.1093/ije/dyag217</link>
+      <guid isPermaLink="false">10.1093/ije/dyag217</guid>
+
+      <dc:creator>Marcus Ebeling</dc:creator>
+      <dc:creator>Neil K Mehta</dc:creator>
+      <dc:creator>Leah Abrams</dc:creator>
+      <dc:creator>Mikko Myrskylä</dc:creator>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Marcus Ebeling, Neil K Mehta, Leah Abrams, Mikko Myrskylä
+
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag217
+
+Abstract: Abstract Background Stagnating cardiovascular disease mortality and rising drug- and suicide-related deaths are key drivers of stalled US mortality improvements. However, prior research has largely overlooked disease histories preceding death, despite increasing multimorbidity. We examined changes in disease-history profiles in the US population and assessed how shifts in profile composition and within-profile mortality shaped mortality trends. Methods We analysed adults aged ≥30 years (N = 510 372) from the IPUMS-NHIS (National Health Interview Survey) 1997–2018 linked mortality files (follow-up through 2019). Latent class analysis on the pooled sample across all ages and years identified disease-history profiles based on self-reported cancer, diabetes, cardiovascular disease, mental health, internal diseases, obesity, and physical limitations. Logistic regression was used to estimate profile-specific 5-year mortality over time, and counterfactual decomposition was used to quantify the contributions of compositional change and within-profile mortality improvement to overall mortality trends. Results Five disease-history profiles were identified. Prevalence and 5-year death probability ranged from disease-free (62.4%; men 3.7% [95% confidence interval (CI) 3.5–3.8], women 2.4% [95% CI 2.3–2.5]) to high-burden multimorbidity (5.9%; men 17.8% [95% CI 16.8–18.8], women 12.6% [95% CI 11.9–13.3]), with substantial gradients across intermediate profiles. Profile composition varied substantially by gender, education, and race/ethnicity. The disease-free population declined by nearly 1% annually, replaced primarily by cardiometabolic and high-burden multimorbidity profiles. Most profiles experienced stagnating or increasing mortality after the mid-2000s. The decomposition shows that within-profile mortality improvement was the dominant driver of declining mortality; compositional shifts, mostly driven by the declining disease-free share, partially offset these gains. Conclusion Stagnating US mortality reflects both the growing prevalence of high-morbidity profiles and worsening or stagnating survival within them, highlighting the limited reach of prevention and disease-management efforts.</description>
     </item>
     <item>
       <title>Have Australians become more lonely and socially isolated? A longitudinal analysis of the Household, Income and Labour Dynamics in Australia study</title>
@@ -1296,19 +1316,6 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
 Abstract: Abstract Background Previous research on moderate-to-vigorous physical activity (MVPA) and ovarian cancer risk have shown inconsistent results. Most studies measured recreational MVPA once during late adulthood, which does not consider the way in which timing may differently influence risk or account for MVPA from other activities. Life-course epidemiology models (critical-period, sensitive-period, and accumulation) can evaluate whether the timing and cumulative burden of total MVPA across the lifespan influences risk. Here, we identify which model best describes the association between total MVPA, encompassing recreational, occupational, household, and transportation activities, and invasive ovarian cancer risk. Methods A population-based case–control study of ovarian cancer in Montreal, Canada (2011–16) included 268 invasive cases and 668 controls aged ≥52 years. Total MVPA was determined by using recalled information on the frequency and duration of various physical activities across adulthood. A Bayesian relevant life course exposure model was used to estimate the relative importance of total MVPA, represented as average energy expenditure in units of metabolic equivalent (MET)-hours/week, during three pre-specified periods (early reproductive years, late reproductive years/perimenopause, and postmenopause) on invasive ovarian cancer risk. Results The lifetime-effect odds ratio comparing ≥50 vs &amp;amp;lt;50 MET-hours/week across adulthood was 0.59 (95% credible interval: 0.35–0.93). MVPA during late reproductive years/perimenopause showed the highest relative importance, suggesting that this may be a sensitive period. Associations were similar for serous and non-serous subtypes. Conclusion Our results support that higher MVPA across the adult life course is associated with a reduced invasive ovarian cancer risk and mid-adulthood, represented by late reproductive years/perimenopause, may be a sensitive period.</description>
     </item>
     <item>
-      <title>Redefining the public health problem in epidemiology:
-                    &lt;i&gt;Clarifying operational boundaries for a post‑pandemic discipline&lt;/i&gt;</title>
-      <link>https://doi.org/10.1093/ije/dyag193</link>
-      <guid isPermaLink="false">10.1093/ije/dyag193</guid>
-
-      <dc:creator>Jose Leopoldo Ferreira Antunes</dc:creator>
-      <dc:creator>Marco A Peres</dc:creator>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jose Leopoldo Ferreira Antunes, Marco A Peres
-
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag193</description>
-    </item>
-    <item>
       <title>Data Resource Profile: Australia’s Person Level Integrated Data Asset (PLIDA)</title>
       <link>https://doi.org/10.1093/ije/dyag202</link>
       <guid isPermaLink="false">10.1093/ije/dyag202</guid>
@@ -1322,6 +1329,19 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
       <description>Authors: Carrie Samuels, Rosemary J Korda, Sergey Timonin, Phillip Gould, Jennifer Welsh
 
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag202</description>
+    </item>
+    <item>
+      <title>Redefining the public health problem in epidemiology:
+                    &lt;i&gt;Clarifying operational boundaries for a post‑pandemic discipline&lt;/i&gt;</title>
+      <link>https://doi.org/10.1093/ije/dyag193</link>
+      <guid isPermaLink="false">10.1093/ije/dyag193</guid>
+
+      <dc:creator>Jose Leopoldo Ferreira Antunes</dc:creator>
+      <dc:creator>Marco A Peres</dc:creator>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jose Leopoldo Ferreira Antunes, Marco A Peres
+
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag193</description>
     </item>
     <item>
       <title>Why epidemiology should not be automated: the case for slow epidemiology</title>
@@ -1634,23 +1654,6 @@ Abstract: Abstract Background Synthetic data hold substantial potential to addre
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag221</description>
     </item>
     <item>
-      <title>Cohort Profile Update: The Korean Genome and Epidemiology Study (KoGES)</title>
-      <link>https://doi.org/10.1093/ije/dyag192</link>
-      <guid isPermaLink="false">10.1093/ije/dyag192</guid>
-
-      <dc:creator>Jieun Lyu</dc:creator>
-      <dc:creator>Joong-Yeon Lim</dc:creator>
-      <dc:creator>Joong Won Lee</dc:creator>
-      <dc:creator>Hye-Kyoung Kwak</dc:creator>
-      <dc:creator>Hyun-Young Park</dc:creator>
-      <dc:creator>Jae-Pil Jeon</dc:creator>
-      <dc:creator>Chol Shin</dc:creator>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jieun Lyu, Joong-Yeon Lim, Joong Won Lee, Hye-Kyoung Kwak, Hyun-Young Park, Jae-Pil Jeon, Chol Shin, et al.
-
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag192</description>
-    </item>
-    <item>
       <title>Cohort Profile Update: Survey of Health, Ageing and Retirement in Europe—biomarker data for age-related health conditions</title>
       <link>https://doi.org/10.1093/ije/dyag161</link>
       <guid isPermaLink="false">10.1093/ije/dyag161</guid>
@@ -1687,18 +1690,21 @@ Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article nu
 Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag213</description>
     </item>
     <item>
-      <title>Planetary health and the developing brain: heat as a life course threat to human problem-solving capacity</title>
-      <link>https://doi.org/10.1093/ije/dyag195</link>
-      <guid isPermaLink="false">10.1093/ije/dyag195</guid>
+      <title>Cohort Profile Update: The Korean Genome and Epidemiology Study (KoGES)</title>
+      <link>https://doi.org/10.1093/ije/dyag192</link>
+      <guid isPermaLink="false">10.1093/ije/dyag192</guid>
 
-      <dc:creator>John S Ji</dc:creator>
-      <dc:creator>Karl-Heinz Smalla</dc:creator>
-      <dc:creator>Yong-Guan Zhu</dc:creator>
-      <dc:creator>Samuel S Myers</dc:creator>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Authors: John S Ji, Karl-Heinz Smalla, Yong-Guan Zhu, Samuel S Myers
+      <dc:creator>Jieun Lyu</dc:creator>
+      <dc:creator>Joong-Yeon Lim</dc:creator>
+      <dc:creator>Joong Won Lee</dc:creator>
+      <dc:creator>Hye-Kyoung Kwak</dc:creator>
+      <dc:creator>Hyun-Young Park</dc:creator>
+      <dc:creator>Jae-Pil Jeon</dc:creator>
+      <dc:creator>Chol Shin</dc:creator>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jieun Lyu, Joong-Yeon Lim, Joong Won Lee, Hye-Kyoung Kwak, Hyun-Young Park, Jae-Pil Jeon, Chol Shin, et al.
 
-Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag195</description>
+Journal: International Journal of Epidemiology; Volume: 55; Issue: 5; Article number: dyag192</description>
     </item>
   </channel>
 </rss>
