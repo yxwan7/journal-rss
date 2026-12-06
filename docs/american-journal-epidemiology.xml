@@ -5,7 +5,7 @@
     <link>https://academic.oup.com/aje</link>
     <description>Latest journal articles for American Journal of Epidemiology</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:38:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:39:52 +0000</lastBuildDate>
 
     <item>
       <title>Assessing equity in effects of nutritional supplementation for child growth, development, and anemia</title>
@@ -112,7 +112,7 @@ Journal: American Journal of Epidemiology; Article number: kwag306
 Abstract: Abstract The target trial framework enables causal inference from longitudinal observational data by emulating randomized trials initiated at multiple time points. Standard analyses typically pool information across trials via parametric models, defining the causal estimand implicitly as a regression coefficient. However, this practice presents several issues: it makes the target effect dependent on the estimation strategy; it obscures interpretation when noncollapsible estimands are used; it does not reflect a clear target population when pooling across heterogeneous trials. To address these challenges, this paper proposes an estimand-first strategy for sequential target trial emulation, centered around the choice of model-free estimands, rather than model specification. This ensures that treatment effects remain clearly interpretable for well-defined populations even under model misspecification. We propose estimands suitable for different study designs, and develop accompanying G-computation and inverse probability weighted estimators. Applications on simulations and real data on antimicrobial de-escalation in an intensive care unit setting demonstrate the greater clarity and reliability of the proposed methodology over traditional techniques.</description>
     </item>
     <item>
-      <title>Response to letter to the editor, “live-birth selection and the interpretation of hyperemesis gravidarum and adverse pregnancy outcomes”</title>
+      <title>Response to letter to the editor, “Live-birth selection and the interpretation of hyperemesis gravidarum and adverse pregnancy outcomes”</title>
       <link>https://doi.org/10.1093/aje/kwag304</link>
       <guid isPermaLink="false">10.1093/aje/kwag304</guid>
 
@@ -124,10 +124,10 @@ Abstract: Abstract The target trial framework enables causal inference from long
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>Authors: Rebecca M Gardner, Jonathan A Mayo, Virginia D Winn, Gary M Shaw, Julia F Simard
 
-Journal: American Journal of Epidemiology; Article number: kwag304</description>
+Journal: American Journal Of Epidemiology; Article number: kwag304</description>
     </item>
     <item>
-      <title>Re: “causal machine learning for treatment effect heterogeneity: interpretation, benchmarking, validation”</title>
+      <title>Re: “Causal machine learning for treatment effect heterogeneity: interpretation, benchmarking, validation”</title>
       <link>https://doi.org/10.1093/aje/kwag305</link>
       <guid isPermaLink="false">10.1093/aje/kwag305</guid>
 
@@ -135,7 +135,7 @@ Journal: American Journal of Epidemiology; Article number: kwag304</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>Authors: Miquel Serra-Burriel
 
-Journal: American Journal of Epidemiology; Article number: kwag305</description>
+Journal: American Journal Of Epidemiology; Article number: kwag305</description>
     </item>
     <item>
       <title>Longitudinal utility of the Berlin questionnaire to assess obstructive sleep apnea risk: a sequence analysis approach</title>
