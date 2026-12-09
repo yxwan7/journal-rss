@@ -5,8 +5,28 @@
     <link>https://academic.oup.com/aje</link>
     <description>Latest journal articles for American Journal of Epidemiology</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:27:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:58:57 +0000</lastBuildDate>
 
+    <item>
+      <title>Authentic Multinational Federated Time-to-Event Analyses Among People with HIV in Latin America</title>
+      <link>https://doi.org/10.1093/aje/kwag316</link>
+      <guid isPermaLink="false">10.1093/aje/kwag316</guid>
+
+      <dc:creator>Kaixing Liu</dc:creator>
+      <dc:creator>Zhuohui J Liang</dc:creator>
+      <dc:creator>Fabio Paredes</dc:creator>
+      <dc:creator>Ronaldo I Moreira</dc:creator>
+      <dc:creator>Yanink Caro-Vega</dc:creator>
+      <dc:creator>Jiayi Tong</dc:creator>
+      <dc:creator>Zhuohang Li</dc:creator>
+      <dc:creator>Carina Cesar</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Kaixing Liu, Zhuohui J Liang, Fabio Paredes, Ronaldo I Moreira, Yanink Caro-Vega, Jiayi Tong, Zhuohang Li, Carina Cesar, et al.
+
+Journal: American Journal of Epidemiology; Article number: kwag316
+
+Abstract: Abstract Multinational HIV cohort studies face regulatory barriers to cross-border sharing of individual participant data, limiting centralized pooled analyses. Federated statistical methods, which exchange only aggregated information, offer a privacy-preserving alternative but have rarely been examined in real-world distributed environments for HIV research. Here, we evaluate the feasibility and analytical performance of a communication-efficient federated framework within the Caribbean, Central, and South America Network for HIV epidemiology. Virologic failure and major regimen change after antiretroviral therapy initiation were analyzed as separate outcomes; for each, we estimated cumulative incidence functions (CIFs) and fit stratified cause-specific Cox proportional hazards models via a surrogate likelihood-based federated implementation. Each site imputed missing data, conducted local analysis, and shared only summary statistics according to a coordinated computation protocol. The federated approach exactly reproduced centralized CIFs and closely approximated centralized Cox regression estimates, outperforming conventional meta-analysis for both outcomes. These findings demonstrate that authentic federated analysis is feasible for multinational HIV research and can yield results closely aligned with centralized analysis while preserving data privacy. Post-hoc feedback from local analysts, however, indicated that broader adoption will require managing the logistical and coordination overhead and ensuring harmonized data collection and quality control across sites.</description>
+    </item>
     <item>
       <title>Re: Re: Science or Advocacy? The Global Rise of Policy Claims and Calls to Action in Population Health Research (1990-2024)</title>
       <link>https://doi.org/10.1093/aje/kwag313</link>
@@ -334,7 +354,7 @@ Abstract: Abstract Biological evidence suggests prenatal cannabis exposure may i
 
 Journal: American Journal of Epidemiology; Article number: kwag296
 
-Abstract: Abstract Allostatic load is an emerging stress biomarker capturing immune, cardiovascular, and metabolic dysregulations. We evaluated associations between allostatic load and mortality after colorectal cancer (CRC) diagnosis, comparing allostatic load to metabolic syndrome to determine if including additional domains beyond metabolism strengthens associations with mortality. Southern Community Cohort Study participants who developed incident CRC after enrollment (2002-2009) were included; most self-identified as Black (69%) and report &amp;amp;lt;$15,000 annual household income (55%). Enrollment samples were analyzed for immune, metabolic, and cardiovascular biomarkers. A standard metabolic syndrome definition was used (3/5 traits); most (N=1007) had available information to calculate metabolic syndrome. To calculate allostatic load, biomarkers above clinical risk cutoffs were summed; counts above median indicated high allostatic load (4/10 traits). A subsample of 303 had additional information to calculate allostatic load. Mortality was ascertained through 2020 via National Death Index linkage. Multivariate-adjusted Cox models estimated hazard ratios and 95% confidence intervals (HR[95%CI]). High allostatic load was associated with higher risk of all-cause (1.81[1.25-2.62]) and CRC-specific mortality (HR:1.81[1.07-3.07]). The latter attenuated after controlling for health behaviors (HR:1.57[0.91-2.70]). Metabolic syndrome was not associated with mortality (all-cause: 1.06[0.88-1.28]; CRC-specific: 1.08[0.83-1.40]). Allostatic load may be a clinically actionable biomarker to readily identify cancer patients with comorbidity.</description>
+Abstract: Abstract Allostatic load is an emerging stress biomarker capturing immune, cardiovascular, and metabolic dysregulations. We evaluated associations between allostatic load and mortality after colorectal cancer (CRC) diagnosis, comparing allostatic load to metabolic syndrome to determine if including additional domains beyond metabolism strengthens associations with mortality. Southern Community Cohort Study participants who developed incident CRC after enrollment (2002-2009) were included; most self-identified as Black (69%) and reported &amp;amp;lt;$15 000 annual household income (55%). Enrollment samples were analyzed for immune, metabolic, and cardiovascular biomarkers. A standard metabolic syndrome definition was used (3/5 traits); most (N = 1007) had available information to calculate metabolic syndrome. To calculate allostatic load, biomarkers above clinical risk cutoffs were summed; counts above the median indicated high allostatic load (4/10 traits). A subsample of 303 participants had additional information to calculate allostatic load. Mortality was ascertained through 2020 via National Death Index linkage. Multivariate-adjusted Cox models estimated hazard ratios (HRs) and 95% CIs. High allostatic load was associated with higher risk of all-cause (HR: 1.81 [1.25-2.62]) and CRC-specific mortality (HR: 1.81 [1.07-3.07]). The latter attenuated after controlling for health behaviors (HR: 1.57 [0.91-2.70]). Metabolic syndrome was not associated with mortality (all-cause: 1.06 [0.88-1.28]; CRC-specific: 1.08 [0.83-1.40]). Allostatic load may be a clinically actionable biomarker to readily identify cancer patients with comorbidity.</description>
     </item>
     <item>
       <title>Using probabilistic bias analysis to adjust for selection bias in retrospective case-control studies</title>
@@ -413,7 +433,9 @@ Abstract: Abstract The COVID-19 pandemic was marked by unequal disease burden ac
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
       <description>Authors: Gabrielle Jacob
 
-Journal: American Journal of Epidemiology; Article number: kwag286</description>
+Journal: American Journal of Epidemiology; Article number: kwag286
+
+Abstract: Abstract Intersectionality calls upon researchers to center their work on the critique and assessment of the role of structural systems of oppression in shaping health outcomes in order to enact social change. As multilevel analysis of individual heterogeneity and discriminatory accuracy (MAIHDA) is becoming increasingly used, it is paramount that its application honors intersectionality as a critical praxis. Using Merchant et al.’s study, Intersectional inequities in suicide ideation by race, sexual orientation, and gender among U.S. high school students in the pre- and post-2020 waves of the YRBSS: an application of random effects intersectional MAIHDA, as an illustrative example, three methodological issues are considered: the framing of MAIHDA research questions; how covariates are categorized and binned; and how results are interpreted. These considerations highlight that MAIHDA can be improved by explicitly acknowledging that health inequities are consequences of systemic oppression, ensuring identity-based categories are culturally relevant, and properly accounting for missing data and complex survey design. Including these considerations into future MAIHDA studies will ensure that MAIHDA is relevant public health practice and implementation.</description>
     </item>
     <item>
       <title>Assessing mediation of sexual orientation disparities in miscarriage by age at pregnancy, gravidity, and use of medically assisted reproduction in 4 national cohorts</title>
@@ -1004,7 +1026,7 @@ Abstract: Abstract Racial discrimination has been associated with an increased r
       <description>Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 3286-3286</description>
     </item>
     <item>
-      <title>A Law of Iterated Expectation Primer for Causal Inference</title>
+      <title>A law of iterated expectation primer for causal inference</title>
       <link>https://doi.org/10.1093/aje/kwag258</link>
       <guid isPermaLink="false">10.1093/aje/kwag258</guid>
 
@@ -1019,7 +1041,7 @@ Abstract: Abstract Racial discrimination has been associated with an increased r
 
 Journal: American Journal of Epidemiology; Article number: kwag258
 
-Abstract: Abstract The g-formula is a foundational tool for identifying causal effects in observational data. This tool is based on the law of iterated expectation, a key mathematical identity in statistics. However, the notation with which the law of iterated expectation and the g-formula is expressed can be opaque to those with little background in statistics. We provide a primer introducing the law of iterated expectation, the integration notation used to express it, and its role for causal effect identification via the g-formula. Combined with the assumptions of causal consistency, positivity, and conditional exchangeability, the law of iterated expectation yields a causal standardization formula (the g-formula) in two nonparametrically equivalent forms: a non-iterative conditional expectation (NICE) form involving a single weighted average of conditional outcome means, and an iterative conditional expectation (ICE) form involving nested expectations. We illustrate both forms using three progressively complex numerical examples: a time-fixed example with a single binary confounder, a time-fixed example with discrete and continuous confounders, and a time-varying example with two timepoints. We provide clarity on what the law of iterated expectation is, how it is related to the g-formula, and how to gain intuition of its mathematical formulations in actual data examples that can be generalized to a range of settings.</description>
+Abstract: Abstract The g-formula is a foundational tool for identifying causal effects in observational data. This tool is based on the law of iterated expectation, a key mathematical identity in statistics. However, the notation with which the law of iterated expectation and the g-formula are expressed can be opaque to those with little background in statistics. We provide a primer introducing the law of iterated expectation, the integration notation used to express it, and its role for causal effect identification via the g-formula. Combined with the assumptions of causal consistency, positivity, and conditional exchangeability, the law of iterated expectation yields a causal standardization formula (the g-formula) in two nonparametrically equivalent forms: a non-iterative conditional expectation form involving a single weighted average of conditional outcome means, and an iterative conditional expectation form involving nested expectations. We illustrate both forms using three progressively complex numerical examples: a time-fixed example with a single binary confounder, a time-fixed example with discrete and continuous confounders, and a time-varying example with two timepoints. We provide clarity on what the law of iterated expectation is, how it is related to the g-formula, and how to gain intuition of its mathematical formulations in actual data examples that can be generalized to a range of settings.</description>
     </item>
     <item>
       <title>Epidemiologic research questions are too often a ticket to nowhere</title>
@@ -1618,26 +1640,6 @@ Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 3281-3
       <description>Authors: Sita Lujintanon, Catherine R Lesko, Lorraine T Dean, John W Jackson, Harriett Telljohann, Enrique F Schisterman, on behalf of the Editorial Board
 
 Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 2991-2994</description>
-    </item>
-    <item>
-      <title>Gestational diabetes mellitus in second pregnancy by adverse outcomes of first pregnancy: a population-based historical cohort study</title>
-      <link>https://doi.org/10.1093/aje/kwag213</link>
-      <guid isPermaLink="false">10.1093/aje/kwag213</guid>
-
-      <dc:creator>Linn Marie Sørbye</dc:creator>
-      <dc:creator>Roy Miodini Nilsen</dc:creator>
-      <dc:creator>Kari Klungsøyr</dc:creator>
-      <dc:creator>Nils-Halvdan Morken</dc:creator>
-      <dc:creator>Liv Grimstvedt Kvalvik</dc:creator>
-      <dc:creator>Ellen Aagaard Nohr</dc:creator>
-      <dc:creator>Rolv Skjaerven</dc:creator>
-      <dc:creator>Janet Catov</dc:creator>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Linn Marie Sørbye, Roy Miodini Nilsen, Kari Klungsøyr, Nils-Halvdan Morken, Liv Grimstvedt Kvalvik, Ellen Aagaard Nohr, Rolv Skjaerven, Janet Catov
-
-Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 3054-3062
-
-Abstract: Abstract We investigated combinations of preterm birth, preeclampsia, and offspring birthweight by gestational age in a first pregnancy and cross-over risk of gestational diabetes mellitus (GDM) in a second pregnancy. The Medical Birth Registry of Norway provided data for 561 873 mothers with first and second births without diabetes prior to second pregnancy, 1985-2020. We combined first pregnancy preterm birth (&amp;amp;lt;37 weeks), preeclampsia, and birthweight by gestational age quartiles (Q1-Q4) into one exposure (16 categories). Relative risks with 95% CIs for GDM in second pregnancy were estimated, keeping mothers with first term birth without preeclampsia and offspring in Q1 as reference. Women with first offsprings in Q4 had high risk of subsequent GDM, however, in combinations with preterm birth and preeclampsia the risk of GDM progressively increased: Compared to 0.9% GDM risk in the reference group, the risk increased to 1.8% for Q4 term births without preeclampsia (adjusted relative risk [aRR] 2.1 [95% CI 2.0-2.3]), 2.5% for Q4 preterm births without preeclampsia (aRR 3.3 [2.8-3.8]), 4.2% for Q4 term birth with preeclampsia (aRR 5.6 [4.8-6.4]) and 7.8% for Q4 preterm birth with preeclampsia (aRR 10.1 [7.4-13.7]). Combinations of first pregnancy exposures were associated with a progressive cross-over risk of GDM in second pregnancy.</description>
     </item>
   </channel>
 </rss>
