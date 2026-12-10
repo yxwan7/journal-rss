@@ -5,8 +5,59 @@
     <link>https://www.nature.com/nm/</link>
     <description>Latest journal articles for Nature Medicine</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:59:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:45:55 +0000</lastBuildDate>
 
+    <item>
+      <title>Single-cell and spatial transcriptomic atlas of skin pathological niches</title>
+      <link>https://doi.org/10.1038/s41591-026-04738-3</link>
+      <guid isPermaLink="false">10.1038/s41591-026-04738-3</guid>
+
+      <dc:creator>Lloyd Steele</dc:creator>
+      <dc:creator>April R. Foster</dc:creator>
+      <dc:creator>Chloe Admane</dc:creator>
+      <dc:creator>Kenny Roberts</dc:creator>
+      <dc:creator>Sebastian Birk</dc:creator>
+      <dc:creator>Pavel V. Mazin</dc:creator>
+      <dc:creator>Amir Akbarnejad</dc:creator>
+      <dc:creator>Catherine Tudor</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Lloyd Steele, April R. Foster, Chloe Admane, Kenny Roberts, Sebastian Birk, Pavel V. Mazin, Amir Akbarnejad, Catherine Tudor, et al.
+
+Journal: Nature Medicine
+
+Abstract: Abstract Histopathological features are widely used for diagnostics in clinical practice. However, despite its widespread use, histopathology does not reveal the full cellular and molecular composition of known pathological niches. Here we generated a spatially resolved molecular atlas of approximately 3.7 million human skin cells to decode 26 skin niches in health and disease. Several disease-associated niches corresponded to known histopathological features, and we defined their cellular and molecular features, co-localizations and interactions. Additionally, we identify niches not recognized from standard histopathological analysis, including an immunologically active role for skin appendageal structures that potentially contribute to inflammatory memory and a resident memory T cell-rich niche in the sebaceous gland and a plasma cell-rich niche in the sweat gland. Finally, we illustrate how our atlas can be used to generate high-resolution representations using transfer learning. Overall, our study integrates histopathology, atlas-scale genomics and artificial intelligence to reveal insights into inflammatory disease pathogenesis and provides a rich resource for the community.</description>
+    </item>
+    <item>
+      <title>IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results</title>
+      <link>https://doi.org/10.1038/s41591-026-04780-1</link>
+      <guid isPermaLink="false">10.1038/s41591-026-04780-1</guid>
+
+      <dc:creator>Xin Hu</dc:creator>
+      <dc:creator>Matthew D. Park</dc:creator>
+      <dc:creator>Léa Montégut</dc:creator>
+      <dc:creator>Bo Zhu</dc:creator>
+      <dc:creator>Hui Li</dc:creator>
+      <dc:creator>Morteza Salehjahromi</dc:creator>
+      <dc:creator>Chao Zhang</dc:creator>
+      <dc:creator>Shao-Wei Lu</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Xin Hu, Matthew D. Park, Léa Montégut, Bo Zhu, Hui Li, Morteza Salehjahromi, Chao Zhang, Shao-Wei Lu, et al.
+
+Journal: Nature Medicine</description>
+    </item>
+    <item>
+      <title>Targeting inflammation to intercept lung precancers</title>
+      <link>https://doi.org/10.1038/s41591-026-04753-4</link>
+      <guid isPermaLink="false">10.1038/s41591-026-04753-4</guid>
+
+      <dc:creator>Laurence Zitvogel</dc:creator>
+      <dc:creator>David Boulate</dc:creator>
+      <dc:creator>Guido Kroemer</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Laurence Zitvogel, David Boulate, Guido Kroemer
+
+Journal: Nature Medicine</description>
+    </item>
     <item>
       <title>A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial</title>
       <link>https://doi.org/10.1038/s41591-026-04765-0</link>
@@ -703,24 +754,6 @@ Journal: Nature Medicine
 Abstract: Abstract A barrier to precision medicine for ulcerative colitis (UC) is the inability to predict and mechanistically explain treatment responses. Using patient-reported outcomes (PROs) from a phase 3b comparative trial of 768 participants, we identified four distinct patient response-trajectory groups for vedolizumab (anti-integrin) and adalimumab (antitumor necrosis factor). Validation in a second phase 3 trial of 576 participants linked PRO-defined vedolizumab trajectories to long-term disease complications. Bulk, single cell, and spatial transcriptomics and proteomics identified vascular inflammation as associated with vedolizumab nonresponse through interactions between SPP1 + macrophages and endothelial cells. In two separate real-world cohorts of 4,981 and 3,854 patients with UC, concomitant use of renin–angiotensin system inhibitors (modulators of vascular inflammation) was associated with reduced long-term complications for vedolizumab but not anticytokine therapies. These findings define a response-trajectory-based taxonomy that requires prospective validation for clinical utility and applications for selecting vedolizumab combination therapy in UC.</description>
     </item>
     <item>
-      <title>Effects of semaglutide on cardiac structure and function in heart failure with preserved ejection fraction and obesity: a pre-specified cardiac magnetic resonance substudy of the CAMEO-SEMA trial</title>
-      <link>https://doi.org/10.1038/s41591-026-04787-8</link>
-      <guid isPermaLink="false">10.1038/s41591-026-04787-8</guid>
-
-      <dc:creator>Fahime Ghanbari</dc:creator>
-      <dc:creator>Yogesh N. V. Reddy</dc:creator>
-      <dc:creator>Milton Packer</dc:creator>
-      <dc:creator>Arnold Ng</dc:creator>
-      <dc:creator>Rickey Carter</dc:creator>
-      <dc:creator>Michael D. Jensen</dc:creator>
-      <dc:creator>Tim Leiner</dc:creator>
-      <dc:creator>Barry A. Borlaug</dc:creator>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Fahime Ghanbari, Yogesh N. V. Reddy, Milton Packer, Arnold Ng, Rickey Carter, Michael D. Jensen, Tim Leiner, Barry A. Borlaug
-
-Journal: Nature Medicine</description>
-    </item>
-    <item>
       <title>Hemodynamic effects of semaglutide in individuals with heart failure with preserved ejection fraction and obesity: a placebo-controlled randomized clinical trial</title>
       <link>https://doi.org/10.1038/s41591-026-04762-3</link>
       <guid isPermaLink="false">10.1038/s41591-026-04762-3</guid>
@@ -735,6 +768,24 @@ Journal: Nature Medicine</description>
       <dc:creator>Rickey E. Carter</dc:creator>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <description>Authors: Barry A. Borlaug, Michael D. Jensen, Milton Packer, Yogesh N. V. Reddy, Tomonari Harada, Fahime Ghanbari, Patrick W. Johnson, Rickey E. Carter
+
+Journal: Nature Medicine</description>
+    </item>
+    <item>
+      <title>Effects of semaglutide on cardiac structure and function in heart failure with preserved ejection fraction and obesity: a pre-specified cardiac magnetic resonance substudy of the CAMEO-SEMA trial</title>
+      <link>https://doi.org/10.1038/s41591-026-04787-8</link>
+      <guid isPermaLink="false">10.1038/s41591-026-04787-8</guid>
+
+      <dc:creator>Fahime Ghanbari</dc:creator>
+      <dc:creator>Yogesh N. V. Reddy</dc:creator>
+      <dc:creator>Milton Packer</dc:creator>
+      <dc:creator>Arnold Ng</dc:creator>
+      <dc:creator>Rickey Carter</dc:creator>
+      <dc:creator>Michael D. Jensen</dc:creator>
+      <dc:creator>Tim Leiner</dc:creator>
+      <dc:creator>Barry A. Borlaug</dc:creator>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Fahime Ghanbari, Yogesh N. V. Reddy, Milton Packer, Arnold Ng, Rickey Carter, Michael D. Jensen, Tim Leiner, Barry A. Borlaug
 
 Journal: Nature Medicine</description>
     </item>
@@ -780,7 +831,7 @@ Journal: Nature Medicine</description>
       <description>Journal: Nature Medicine</description>
     </item>
     <item>
-      <title>Global temperature-related mortality associated with El-Nino Southern Oscillation</title>
+      <title>Global temperature-related mortality associated with El Niño–Southern Oscillation</title>
       <link>https://doi.org/10.1038/s41591-026-04793-w</link>
       <guid isPermaLink="false">10.1038/s41591-026-04793-w</guid>
 
@@ -1537,47 +1588,6 @@ Journal: Nature Medicine; Volume: 32; Issue: 11; Pages: 3933-3933</description>
       <description>Authors: Marianne Guenot
 
 Journal: Nature Medicine; Volume: 32; Issue: 11; Pages: 3916-3918</description>
-    </item>
-    <item>
-      <title>Only time will tell</title>
-      <link>https://doi.org/10.1038/s41591-026-04699-7</link>
-      <guid isPermaLink="false">10.1038/s41591-026-04699-7</guid>
-
-      <dc:creator>Natalie Healey</dc:creator>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Natalie Healey
-
-Journal: Nature Medicine; Volume: 32; Issue: 11; Pages: 3919-3922</description>
-    </item>
-    <item>
-      <title>Conversational brain AI for adaptive epilepsy care</title>
-      <link>https://doi.org/10.1038/s41591-026-04719-6</link>
-      <guid isPermaLink="false">10.1038/s41591-026-04719-6</guid>
-
-      <dc:creator>Samden Lhatoo</dc:creator>
-      <dc:creator>Vladimir Vashin</dc:creator>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Samden Lhatoo, Vladimir Vashin
-
-Journal: Nature Medicine; Volume: 32; Issue: 11; Pages: 3957-3959</description>
-    </item>
-    <item>
-      <title>EGFR-targeted antibody−toxin conjugate in recurrent glioma: a phase 1 trial</title>
-      <link>https://doi.org/10.1038/s41591-026-04715-w</link>
-      <guid isPermaLink="false">10.1038/s41591-026-04715-w</guid>
-
-      <dc:creator>Vidyalakshmi Chandramohan</dc:creator>
-      <dc:creator>James E. Herndon</dc:creator>
-      <dc:creator>Anjali Barnwal</dc:creator>
-      <dc:creator>Katayoun Ayasoufi</dc:creator>
-      <dc:creator>Weixuan Yan</dc:creator>
-      <dc:creator>Kevin Stevenson</dc:creator>
-      <dc:creator>Michelle L. Bowie</dc:creator>
-      <dc:creator>Michael C. Brown</dc:creator>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Vidyalakshmi Chandramohan, James E. Herndon, Anjali Barnwal, Katayoun Ayasoufi, Weixuan Yan, Kevin Stevenson, Michelle L. Bowie, Michael C. Brown, et al.
-
-Journal: Nature Medicine</description>
     </item>
   </channel>
 </rss>
