@@ -5,8 +5,44 @@
     <link>https://academic.oup.com/aje</link>
     <description>Latest journal articles for American Journal of Epidemiology</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:44:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:31:22 +0000</lastBuildDate>
 
+    <item>
+      <title>Chronic Loneliness from Adolescence to Young Adulthood and Prescriptions for Physical Health-Related Medications: A Population-Based Cohort Study</title>
+      <link>https://doi.org/10.1093/aje/kwag319</link>
+      <guid isPermaLink="false">10.1093/aje/kwag319</guid>
+
+      <dc:creator>Libor Potočár</dc:creator>
+      <dc:creator>Hedvig Nordeng</dc:creator>
+      <dc:creator>Tomáš Formánek</dc:creator>
+      <dc:creator>Tilmann von Soest</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Libor Potočár, Hedvig Nordeng, Tomáš Formánek, Tilmann von Soest
+
+Journal: American Journal Of Epidemiology; Article number: kwag319
+
+Abstract: Abstract Most evidence linking loneliness to poor physical health relies on single assessments of loneliness in older adults. Using linked Norwegian population-based cohort and national prescription registry data (n = 2,602), we applied marginal structural modelling to examine the effects of chronic loneliness on prescriptions for physical health-related medications. Chronic loneliness was defined as one standard deviation above the mean across three occasions from adolescence to young adulthood. Outcomes included use of antibiotics and analgesics, as well as medications for chronic conditions, comprising metabolic, cardiovascular, gastrointestinal, and autoimmune conditions, and migraine, recorded over a 10-year follow-up. We found no effects of chronic loneliness on antibiotic or analgesic use (mean differences ranging from -5.59, 95% confidence interval -20.19–9.00 to 1.32, -6.24–8.88) or on prescriptions for chronic health conditions (hazard ratios ranging from 0.80, 0.37–1.73 to 1.54, 0.78–3.06). In contrast, a positive control analysis revealed a detrimental effect on antidepressant use (1.81, 1.28–2.56), supporting the robustness of our analytical approach. Overall, we found no evidence that chronic loneliness causally increases prescriptions for physical health conditions in young adulthood. Loneliness may thus serve as a correlate rather than a driver of physical health during this early life stage.</description>
+    </item>
+    <item>
+      <title>Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease</title>
+      <link>https://doi.org/10.1093/aje/kwag321</link>
+      <guid isPermaLink="false">10.1093/aje/kwag321</guid>
+
+      <dc:creator>Yi-Pin Lai</dc:creator>
+      <dc:creator>Giorgio E M Melloni</dc:creator>
+      <dc:creator>Sabina A Murphy</dc:creator>
+      <dc:creator>Marc S Sabatine</dc:creator>
+      <dc:creator>Benjamin M Scirica</dc:creator>
+      <dc:creator>Christian T Ruff</dc:creator>
+      <dc:creator>Nicholas A Marston</dc:creator>
+      <dc:creator>Andrea Bellavia</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Yi-Pin Lai, Giorgio E M Melloni, Sabina A Murphy, Marc S Sabatine, Benjamin M Scirica, Christian T Ruff, Nicholas A Marston, Andrea Bellavia
+
+Journal: American Journal Of Epidemiology; Article number: kwag321
+
+Abstract: Abstract Polygenic risk scores (PRS) may improve risk stratification by identifying clinical contexts in which genetic susceptibility has greater impact on disease risk. However, conventional interaction analyses are constrained by model assumptions, pre-specification requirements, and multiple-testing burden in high-dimensional settings. We developed a two-stage framework integrating machine learning (ML)-based interaction screening, interpretable ML, and regression-based testing to identify clinically relevant PRS interactions in large-scale population datasets. Using the UK Biobank, we studied interactions between a coronary artery disease (CAD) PRS and conventional risk factors for incident myocardial infarction (MI: n=4,598) among 323,267 individuals of European ancestry free of atherosclerotic cardiovascular disease at baseline (median follow-up, 12.1 years). Candidate interactions were prioritized using XGBoost, Friedman's H-statistics and SHAP values, then evaluated using Cox models adjusting for multiplicity using False Discovery Rate. Regression analyses supported interactions between CAD PRS and age, estimated glomerular filtration rate (eGFR-CysC), and systolic blood pressure (SBP) (q-values &amp;amp;lt;0.001, 0.0073, and 0.0077, respectively), with stronger relative associations observed among younger individuals, those with higher eGFR-CysC, and lower SBP. These findings support the concept that polygenic risk is context-dependent and illustrate how ML and epidemiologic validation can be integrated to identify clinically relevant effect modification in large-scale population studies.</description>
+    </item>
     <item>
       <title>Authentic Multinational Federated Time-to-Event Analyses Among People with HIV in Latin America</title>
       <link>https://doi.org/10.1093/aje/kwag316</link>
@@ -1607,39 +1643,6 @@ Abstract: Abstract Participants who continue across the full duration of longitu
 Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 3080-3089
 
 Abstract: Abstract As one of the most disruptive life events, layoffs are pervasive in the US labor market, while little is known about cumulative layoff experience across adulthood in relation to subsequent cognitive function. We investigated the association between cumulative layoffs spanning 41 years of adulthood and subsequent domain-specific cognition among US working-age adults. Data were from 6421 adults in the National Longitudinal Survey of Youth 1979. Cumulative layoff experience was defined as the number of jobs ending in a layoff from 1979 to 2020: 0 (never, n = 4503), 1 (n = 1402), and ≥2 (n = 516). Domain-specific latent cognitive factor scores were assessed in 2020 using confirmatory factor analysis. Multivariable-adjusted linear regression models were fit to investigate the association of interest. Results suggest that cumulative layoff experience was associated with lower latent factor scores in episodic memory (β = −0.045, 95% CI, −0.100 to 0.010, 1 layoff vs. never; β = −0.086, 95% CI, −0.171 to −0.001, ≥2 layoffs vs. never; P trend = 0.037), but not in attention, orientation, or language domains. Given its ubiquity in the US labor market, layoffs may represent an important and understudied risk factor for episodic memory function among US adults.</description>
-    </item>
-    <item>
-      <title>In memoriam: Roger Allen Feldman 1931-2026</title>
-      <link>https://doi.org/10.1093/aje/kwag216</link>
-      <guid isPermaLink="false">10.1093/aje/kwag216</guid>
-
-      <dc:creator>David N Taylor</dc:creator>
-      <dc:creator>Claire V Broome</dc:creator>
-      <dc:creator>Martin J Blaser</dc:creator>
-      <dc:creator>David W Fraser</dc:creator>
-      <dc:creator>Paul A Blake</dc:creator>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: David N Taylor, Claire V Broome, Martin J Blaser, David W Fraser, Paul A Blake
-
-Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 3281-3284</description>
-    </item>
-    <item>
-      <title>What happens to your manuscript: characteristics of papers published in volume 194 of the
-                    &lt;i&gt;American Journal of Epidemiology&lt;/i&gt;</title>
-      <link>https://doi.org/10.1093/aje/kwag212</link>
-      <guid isPermaLink="false">10.1093/aje/kwag212</guid>
-
-      <dc:creator>Sita Lujintanon</dc:creator>
-      <dc:creator>Catherine R Lesko</dc:creator>
-      <dc:creator>Lorraine T Dean</dc:creator>
-      <dc:creator>John W Jackson</dc:creator>
-      <dc:creator>Harriett Telljohann</dc:creator>
-      <dc:creator>Enrique F Schisterman</dc:creator>
-      <dc:creator>on behalf of the Editorial Board</dc:creator>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Sita Lujintanon, Catherine R Lesko, Lorraine T Dean, John W Jackson, Harriett Telljohann, Enrique F Schisterman, on behalf of the Editorial Board
-
-Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 2991-2994</description>
     </item>
   </channel>
 </rss>
