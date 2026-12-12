@@ -5,8 +5,19 @@
     <link>https://www.nature.com/nature/</link>
     <description>Latest journal articles for Nature</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:31:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:10:32 +0000</lastBuildDate>
 
+    <item>
+      <title>US lawmakers block controversial White House science overhaul</title>
+      <link>https://doi.org/10.1038/d41586-026-04068-x</link>
+      <guid isPermaLink="false">10.1038/d41586-026-04068-x</guid>
+
+      <dc:creator>Dan Garisto</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Dan Garisto
+
+Journal: Nature</description>
+    </item>
     <item>
       <title>Surge in delayed grant renewals at NIH linked to political screening</title>
       <link>https://doi.org/10.1038/d41586-026-04062-3</link>
@@ -353,17 +364,6 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 387-392</description>
 Journal: Nature</description>
     </item>
     <item>
-      <title>Breakthrough ‘metalens’ tech could transform medicine — and your phone</title>
-      <link>https://doi.org/10.1038/d41586-026-03962-8</link>
-      <guid isPermaLink="false">10.1038/d41586-026-03962-8</guid>
-
-      <dc:creator>Katherine Bourzac</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Katherine Bourzac
-
-Journal: Nature; Volume: 660; Issue: 8144; Pages: 326-328</description>
-    </item>
-    <item>
       <title>Attosecond interferometry of electron recollision in solutions</title>
       <link>https://doi.org/10.1038/s41586-026-11387-6</link>
       <guid isPermaLink="false">10.1038/s41586-026-11387-6</guid>
@@ -382,6 +382,17 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 326-328</description>
 Journal: Nature
 
 Abstract: Abstract High-harmonic spectroscopy (HHS) in liquids promises real-time access to ultrafast electronic dynamics in the native environment of chemical and biological processes 1–7 . Although electron recollision has been established as the dominant mechanism of high-harmonic generation (HHG) in liquids, resolving the underlying electron dynamics has remained elusive. Here we demonstrate attosecond-resolved measurements of recolliding electron wave packets, extending HHS from neat liquids to aqueous solutions. Using phase-controlled two-colour fields, we observe a linear scaling with photon energy of the two-colour delay that maximizes even-harmonic emission, yielding slopes of 208 ± 55 as eV −1 in ethanol and 124 ± 42 as eV −1 in water, the latter matching ab initio simulations (125 ± 48 as eV −1 ). In aqueous salt solutions, we uncover interference minima whose appearance depends on solute type and concentration, arising from destructive interference between solute and solvent emission. By measuring the relative phase of solvent and solute HHG, we retrieve a variation of electron transit time by 113 ± 32 as eV −1 , consistent with our neat-liquid results. These findings establish HHS as an attosecond-resolved probe of electron dynamics in liquids and solutions.</description>
+    </item>
+    <item>
+      <title>Breakthrough ‘metalens’ tech could transform medicine — and your phone</title>
+      <link>https://doi.org/10.1038/d41586-026-03962-8</link>
+      <guid isPermaLink="false">10.1038/d41586-026-03962-8</guid>
+
+      <dc:creator>Katherine Bourzac</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Katherine Bourzac
+
+Journal: Nature; Volume: 660; Issue: 8144; Pages: 326-328</description>
     </item>
     <item>
       <title>The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them</title>
@@ -540,6 +551,24 @@ Journal: Nature</description>
 Journal: Nature; Volume: 660; Issue: 8144; Pages: 353-361</description>
     </item>
     <item>
+      <title>Gene therapy improves phenotypes in a SHANK3 marmoset model of autism</title>
+      <link>https://doi.org/10.1038/s41586-026-11397-4</link>
+      <guid isPermaLink="false">10.1038/s41586-026-11397-4</guid>
+
+      <dc:creator>William Menegas</dc:creator>
+      <dc:creator>Xian Gao</dc:creator>
+      <dc:creator>Erin Corbett</dc:creator>
+      <dc:creator>Kimberly Beliard</dc:creator>
+      <dc:creator>Kirsten Levandowski</dc:creator>
+      <dc:creator>Ken Y. Chan</dc:creator>
+      <dc:creator>Atsushi Takahashi</dc:creator>
+      <dc:creator>Haoran Xu</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: William Menegas, Xian Gao, Erin Corbett, Kimberly Beliard, Kirsten Levandowski, Ken Y. Chan, Atsushi Takahashi, Haoran Xu, et al.
+
+Journal: Nature</description>
+    </item>
+    <item>
       <title>Rapid global growth and intensification of dengue since 1990</title>
       <link>https://doi.org/10.1038/s41586-026-11419-1</link>
       <guid isPermaLink="false">10.1038/s41586-026-11419-1</guid>
@@ -558,24 +587,6 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 353-361</description>
 Journal: Nature
 
 Abstract: Abstract Dengue is an expanding infectious disease of growing global importance, yet incomplete surveillance has limited our ability to quantify its global expansion and changing epidemic dynamics. Here we reconstructed monthly reported dengue case counts for 143 countries from 1990 to 2024 by expanding the OpenDengue database 1 with additional surveillance data and applying Bayesian imputation and temporal disaggregation. We estimate that 74.0 million (95% uncertainty interval (UI) 73.8–74.5 million) dengue cases were reported in 1990–2024, including 10.7 million not captured in World Health Organization digitized databases. Dengue cases increased 33.9-fold (95% UI 17.7–43.0), or an annual growth rate of 9.0% (95% confidence interval (CI) 6.8–11.3%), approximately 60% higher than the previous global estimate 2 . Growth was fastest in recently affected regions, including Africa (24.4%), the Middle East (19.0%) and South Asia (15.3%), and was slower in long-established endemic regions such as Southeast Asia (4.4%). Across countries, growth rates were 1.1 percentage points lower per additional year since first reporting (95% CI 0.8–1.4), consistent with a trajectory from rapid growth following emergence towards slower growth once endemic. Annual and multiannual epidemic cycles became increasingly synchronized globally, with the largest multiannual epidemics spanning both hemispheres. Together, these findings show that dengue is expanding faster and with greater global synchrony than previously recognized. This reconstructed record provides a basis for investigating the drivers of these changes, evaluating interventions and improving projections of future dengue burden.</description>
-    </item>
-    <item>
-      <title>Gene therapy improves phenotypes in a SHANK3 marmoset model of autism</title>
-      <link>https://doi.org/10.1038/s41586-026-11397-4</link>
-      <guid isPermaLink="false">10.1038/s41586-026-11397-4</guid>
-
-      <dc:creator>William Menegas</dc:creator>
-      <dc:creator>Xian Gao</dc:creator>
-      <dc:creator>Erin Corbett</dc:creator>
-      <dc:creator>Kimberly Beliard</dc:creator>
-      <dc:creator>Kirsten Levandowski</dc:creator>
-      <dc:creator>Ken Y. Chan</dc:creator>
-      <dc:creator>Atsushi Takahashi</dc:creator>
-      <dc:creator>Haoran Xu</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: William Menegas, Xian Gao, Erin Corbett, Kimberly Beliard, Kirsten Levandowski, Ken Y. Chan, Atsushi Takahashi, Haoran Xu, et al.
-
-Journal: Nature</description>
     </item>
     <item>
       <title>Young donor extracellular vesicles enhance mRNA vaccination in aged mice</title>
@@ -722,6 +733,17 @@ Abstract: Abstract Mutations reflect the net effects of myriad damage types, rep
 Journal: Nature</description>
     </item>
     <item>
+      <title>Breakthrough in self-assembly process could usher in next-generation displays</title>
+      <link>https://doi.org/10.1038/d41586-026-03688-7</link>
+      <guid isPermaLink="false">10.1038/d41586-026-03688-7</guid>
+
+      <dc:creator>Massimo Mastrangeli</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Massimo Mastrangeli
+
+Journal: Nature; Volume: 660; Issue: 8145; Pages: 651-652</description>
+    </item>
+    <item>
       <title>Reaction-generated Zn3(OH)3–Cu interfaces for CO2 hydrogenation to methanol</title>
       <link>https://doi.org/10.1038/s41586-026-11307-8</link>
       <guid isPermaLink="false">10.1038/s41586-026-11307-8</guid>
@@ -756,17 +778,6 @@ Journal: Nature</description>
       <description>Authors: Vipul Patel, Silvia Lutucuta, Apolineo Paxi, Felix Direito, Kenneth Palmer, Cathy Corder, Jeff Marquinez, Peter Carnegie, et al.
 
 Journal: Nature</description>
-    </item>
-    <item>
-      <title>Breakthrough in self-assembly process could usher in next-generation displays</title>
-      <link>https://doi.org/10.1038/d41586-026-03688-7</link>
-      <guid isPermaLink="false">10.1038/d41586-026-03688-7</guid>
-
-      <dc:creator>Massimo Mastrangeli</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Massimo Mastrangeli
-
-Journal: Nature; Volume: 660; Issue: 8145; Pages: 651-652</description>
     </item>
     <item>
       <title>These are the top wild creatures living in people’s homes</title>
@@ -826,24 +837,6 @@ Abstract: Abstract Next-generation semiconductor technologies increasingly deman
 Journal: Nature</description>
     </item>
     <item>
-      <title>Superbubble breakout shapes the Milky Way and the Radcliffe Wave</title>
-      <link>https://doi.org/10.1038/s41586-026-11364-z</link>
-      <guid isPermaLink="false">10.1038/s41586-026-11364-z</guid>
-
-      <dc:creator>Tao Wang</dc:creator>
-      <dc:creator>Haibo Yuan</dc:creator>
-      <dc:creator>Bingqiu Chen</dc:creator>
-      <dc:creator>Bowen Huang</dc:creator>
-      <dc:creator>Jifeng Liu</dc:creator>
-      <dc:creator>Chao-Wei Tsai</dc:creator>
-      <dc:creator>Shuaicong Wang</dc:creator>
-      <dc:creator>Ruoyi Zhang</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Tao Wang, Haibo Yuan, Bingqiu Chen, Bowen Huang, Jifeng Liu, Chao-Wei Tsai, Shuaicong Wang, Ruoyi Zhang, et al.
-
-Journal: Nature; Volume: 660; Issue: 8144; Pages: 362-367</description>
-    </item>
-    <item>
       <title>High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure</title>
       <link>https://doi.org/10.1038/s41586-026-11385-8</link>
       <guid isPermaLink="false">10.1038/s41586-026-11385-8</guid>
@@ -862,20 +855,22 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 362-367</description>
 Journal: Nature</description>
     </item>
     <item>
-      <title>Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu</title>
-      <link>https://doi.org/10.1038/s41586-026-11444-0</link>
-      <guid isPermaLink="false">10.1038/s41586-026-11444-0</guid>
+      <title>Superbubble breakout shapes the Milky Way and the Radcliffe Wave</title>
+      <link>https://doi.org/10.1038/s41586-026-11364-z</link>
+      <guid isPermaLink="false">10.1038/s41586-026-11364-z</guid>
 
-      <dc:creator>Frédéric Moynier</dc:creator>
-      <dc:creator>Jiubin Chen</dc:creator>
-      <dc:creator>Paul S. Savage</dc:creator>
-      <dc:creator>Julien Siebert</dc:creator>
-      <dc:creator>Zhen Shi</dc:creator>
-      <dc:creator>James M. D. Day</dc:creator>
+      <dc:creator>Tao Wang</dc:creator>
+      <dc:creator>Haibo Yuan</dc:creator>
+      <dc:creator>Bingqiu Chen</dc:creator>
+      <dc:creator>Bowen Huang</dc:creator>
+      <dc:creator>Jifeng Liu</dc:creator>
+      <dc:creator>Chao-Wei Tsai</dc:creator>
+      <dc:creator>Shuaicong Wang</dc:creator>
+      <dc:creator>Ruoyi Zhang</dc:creator>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Frédéric Moynier, Jiubin Chen, Paul S. Savage, Julien Siebert, Zhen Shi, James M. D. Day
+      <description>Authors: Tao Wang, Haibo Yuan, Bingqiu Chen, Bowen Huang, Jifeng Liu, Chao-Wei Tsai, Shuaicong Wang, Ruoyi Zhang, et al.
 
-Journal: Nature</description>
+Journal: Nature; Volume: 660; Issue: 8144; Pages: 362-367</description>
     </item>
     <item>
       <title>AMOC weakening unlikely to cool large parts of Europe in a warming climate</title>
@@ -892,6 +887,22 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 435-441
 Abstract: Abstract The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate 1,2 . A widely discussed impact of AMOC weakening is European cooling 3–5 . However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.</description>
     </item>
     <item>
+      <title>Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu</title>
+      <link>https://doi.org/10.1038/s41586-026-11444-0</link>
+      <guid isPermaLink="false">10.1038/s41586-026-11444-0</guid>
+
+      <dc:creator>Frédéric Moynier</dc:creator>
+      <dc:creator>Jiubin Chen</dc:creator>
+      <dc:creator>Paul S. Savage</dc:creator>
+      <dc:creator>Julien Siebert</dc:creator>
+      <dc:creator>Zhen Shi</dc:creator>
+      <dc:creator>James M. D. Day</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Frédéric Moynier, Jiubin Chen, Paul S. Savage, Julien Siebert, Zhen Shi, James M. D. Day
+
+Journal: Nature</description>
+    </item>
+    <item>
       <title>Global warming will weaken ocean currents — could this make Europe colder?</title>
       <link>https://doi.org/10.1038/d41586-026-03617-8</link>
       <guid isPermaLink="false">10.1038/d41586-026-03617-8</guid>
@@ -901,6 +912,18 @@ Abstract: Abstract The Atlantic Meridional Overturning Circulation (AMOC) regula
       <description>Authors: Oliver Mehling
 
 Journal: Nature; Volume: 660; Issue: 8144; Pages: 348-350</description>
+    </item>
+    <item>
+      <title>Cut marks and a smashed skull reveal evidence of ancient elephant butchery</title>
+      <link>https://doi.org/10.1038/d41586-026-04029-4</link>
+      <guid isPermaLink="false">10.1038/d41586-026-04029-4</guid>
+
+      <dc:creator>Benjamin Thompson</dc:creator>
+      <dc:creator>Nick Petrić Howe</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Benjamin Thompson, Nick Petrić Howe
+
+Journal: Nature</description>
     </item>
     <item>
       <title>Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer</title>
@@ -917,18 +940,6 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 348-350</description>
       <dc:creator>Jelena Tošović</dc:creator>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Authors: Jie Luo, Jianzhang Yang, Jean Ching-Yi Tien, Mi Wang, Sumit Das, Xiaoju Wang, Eleanor Young, Jelena Tošović, et al.
-
-Journal: Nature</description>
-    </item>
-    <item>
-      <title>Cut marks and a smashed skull reveal evidence of ancient elephant butchery</title>
-      <link>https://doi.org/10.1038/d41586-026-04029-4</link>
-      <guid isPermaLink="false">10.1038/d41586-026-04029-4</guid>
-
-      <dc:creator>Benjamin Thompson</dc:creator>
-      <dc:creator>Nick Petrić Howe</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Benjamin Thompson, Nick Petrić Howe
 
 Journal: Nature</description>
     </item>
@@ -1049,6 +1060,17 @@ Journal: Nature</description>
 Journal: Nature; Volume: 660; Issue: 8144; Pages: 345-346</description>
     </item>
     <item>
+      <title>The world is facing a critical shortage of metals — these rock-eating microbes could help</title>
+      <link>https://doi.org/10.1038/d41586-026-03961-9</link>
+      <guid isPermaLink="false">10.1038/d41586-026-03961-9</guid>
+
+      <dc:creator>James Dinneen</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: James Dinneen
+
+Journal: Nature; Volume: 660; Issue: 8144; Pages: 324-325</description>
+    </item>
+    <item>
       <title>How to advance universal health coverage in the poorest countries</title>
       <link>https://doi.org/10.1038/d41586-026-03965-5</link>
       <guid isPermaLink="false">10.1038/d41586-026-03965-5</guid>
@@ -1065,17 +1087,6 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 345-346</description>
       <description>Authors: Fabian Moser, Kalipso Chalkidou, Polydor Kabila, Anurag Kumar, Catherine Kyobutungi, Kelechi Ohiri, Kumanan Rasanathan, Beck Smith, et al.
 
 Journal: Nature; Volume: 660; Issue: 8144; Pages: 337-340</description>
-    </item>
-    <item>
-      <title>The world is facing a critical shortage of metals — these rock-eating microbes could help</title>
-      <link>https://doi.org/10.1038/d41586-026-03961-9</link>
-      <guid isPermaLink="false">10.1038/d41586-026-03961-9</guid>
-
-      <dc:creator>James Dinneen</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: James Dinneen
-
-Journal: Nature; Volume: 660; Issue: 8144; Pages: 324-325</description>
     </item>
     <item>
       <title>Festive wishes from Nature</title>
@@ -1145,14 +1156,6 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 610-610</description>
 Journal: Nature; Volume: 660; Issue: 8144; Pages: 610-610</description>
     </item>
     <item>
-      <title>Found: supervolcano’s secret magma stash</title>
-      <link>https://doi.org/10.1038/d41586-026-03983-3</link>
-      <guid isPermaLink="false">10.1038/d41586-026-03983-3</guid>
-
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Journal: Nature</description>
-    </item>
-    <item>
       <title>One-step azetidine synthesis by C(sp3)–H amination of free amines</title>
       <link>https://doi.org/10.1038/s41586-026-11516-1</link>
       <guid isPermaLink="false">10.1038/s41586-026-11516-1</guid>
@@ -1164,6 +1167,14 @@ Journal: Nature; Volume: 660; Issue: 8144; Pages: 610-610</description>
       <description>Authors: Yu-Kun Lin, Mike Donohoe, Jin-Quan Yu
 
 Journal: Nature</description>
+    </item>
+    <item>
+      <title>Found: supervolcano’s secret magma stash</title>
+      <link>https://doi.org/10.1038/d41586-026-03983-3</link>
+      <guid isPermaLink="false">10.1038/d41586-026-03983-3</guid>
+
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Journal: Nature</description>
     </item>
     <item>
       <title>Nature’s 10: Ten people who helped to shape science in 2026</title>
@@ -1329,17 +1340,6 @@ Journal: Nature; Volume: 660; Issue: 8146; Pages: 969-969</description>
 
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>Journal: Nature; Volume: 660; Issue: 8144; Pages: 313-313</description>
-    </item>
-    <item>
-      <title>The vaccine champion who filled a science void left by the US government</title>
-      <link>https://doi.org/10.1038/d41586-026-03738-0</link>
-      <guid isPermaLink="false">10.1038/d41586-026-03738-0</guid>
-
-      <dc:creator>Mariana Lenharo</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Mariana Lenharo
-
-Journal: Nature; Volume: 660; Issue: 8146; Pages: 978-979</description>
     </item>
   </channel>
 </rss>
