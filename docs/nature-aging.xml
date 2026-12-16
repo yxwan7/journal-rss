@@ -5,8 +5,27 @@
     <link>https://www.nature.com/nataging/</link>
     <description>Latest journal articles for Nature Aging</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:48:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:21:59 +0000</lastBuildDate>
 
+    <item>
+      <title>Fusing depth and breadth in plasma proteomics to scale deep Alzheimer’s phenotyping to global cohorts</title>
+      <link>https://doi.org/10.1038/s43587-026-01280-2</link>
+      <guid isPermaLink="false">10.1038/s43587-026-01280-2</guid>
+
+      <dc:creator>Shinya Tasaki</dc:creator>
+      <dc:creator>Katia de Paiva Lopes</dc:creator>
+      <dc:creator>Ricardo A. Vialle</dc:creator>
+      <dc:creator>Bernard Ng</dc:creator>
+      <dc:creator>Chris Gaiteri</dc:creator>
+      <dc:creator>Shinya Tasaki</dc:creator>
+      <dc:creator>David A. Bennett</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Shinya Tasaki, Katia de Paiva Lopes, Ricardo A. Vialle, Bernard Ng, Chris Gaiteri, Shinya Tasaki, David A. Bennett
+
+Journal: Nature Aging
+
+Abstract: Abstract Large-scale plasma proteomics from global cohorts can advance understanding of Alzheimerʼs disease (AD), yet most analyses remain limited to identifying AD-associated proteins without connecting them to clinical meaning. Here we address this gap by transferring rich phenotyping from deeply characterized cohorts to large-scale proteomic datasets. Using Religious Orders Study and Memory and Aging Project (ROSMAP) cohorts ( n = 1,611), we trained models to predict approximately 100 clinical and neuropathological phenotypes from plasma proteomics and applied them to the Global Neurodegeneration Proteomics Consortium ( n = 18,925). This predicted phenotype layer enables protein-based findings to be clinically interpreted across cohorts, revealing APOE ε4-associated disease progression and accelerated tau accumulation in females. An AD classifier using predicted phenotypes achieved 17.8% higher precision-recall performance than protein levels alone on average while decomposing individual risk into interpretable phenotypic components. By combining phenotypic depth with consortium-scale breadth, this framework makes proteomic resources more clinically interpretable toward precision medicine approaches in neurodegeneration.</description>
+    </item>
     <item>
       <title>Bone marrow spatiotemporal metabolome identifies disrupted lipid homeostasis as contributory to hematopoietic stem cell aging</title>
       <link>https://doi.org/10.1038/s43587-026-01281-1</link>
@@ -554,6 +573,14 @@ Journal: Nature Aging; Volume: 6; Issue: 11; Pages: 2349-2366</description>
 Journal: Nature Aging; Volume: 6; Issue: 11; Pages: 2379-2392</description>
     </item>
     <item>
+      <title>Social factors shape health as we age</title>
+      <link>https://doi.org/10.1038/s43587-026-01291-z</link>
+      <guid isPermaLink="false">10.1038/s43587-026-01291-z</guid>
+
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Journal: Nature Aging; Volume: 6; Issue: 11; Pages: 2269-2270</description>
+    </item>
+    <item>
       <title>Social determinants of health and the exposome shape aging and dementia across global populations</title>
       <link>https://doi.org/10.1038/s43587-026-01246-4</link>
       <guid isPermaLink="false">10.1038/s43587-026-01246-4</guid>
@@ -570,14 +597,6 @@ Journal: Nature Aging; Volume: 6; Issue: 11; Pages: 2379-2392</description>
       <description>Authors: Joaquin Migeot, Natalia Vilor-Tejedor, Sol Fittipaldi, Tavia E. Evans, Eileen M. Crimmins, Olivia Wen, Arcadi Navarro, Arline T. Geronimus, et al.
 
 Journal: Nature Aging; Volume: 6; Issue: 11; Pages: 2315-2336</description>
-    </item>
-    <item>
-      <title>Social factors shape health as we age</title>
-      <link>https://doi.org/10.1038/s43587-026-01291-z</link>
-      <guid isPermaLink="false">10.1038/s43587-026-01291-z</guid>
-
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Journal: Nature Aging; Volume: 6; Issue: 11; Pages: 2269-2270</description>
     </item>
     <item>
       <title>A retinol–SREBP1–ELOVL6 lipogenic axis remodels NK cell biomechanics and constrains immune surveillance during aging</title>
@@ -1545,24 +1564,6 @@ Journal: Nature Aging; Volume: 6; Issue: 9; Pages: 1928-1945</description>
       <description>Authors: Xiaoyong Lu, Jun Ping, Zichu Han, Shuo Zhang, Lixiao Liu, Muzhao Xiong, Yanling Fan, Jiaming Li, et al.
 
 Journal: Nature Aging; Volume: 6; Issue: 9; Pages: 1946-1966</description>
-    </item>
-    <item>
-      <title>cGAS-deficient mice display premature aging associated with derepression of LINE1 elements and inflammation</title>
-      <link>https://doi.org/10.1038/s43587-026-01206-y</link>
-      <guid isPermaLink="false">10.1038/s43587-026-01206-y</guid>
-
-      <dc:creator>John C. Martinez</dc:creator>
-      <dc:creator>Francesco Morandini</dc:creator>
-      <dc:creator>Cheyenne Rechsteiner</dc:creator>
-      <dc:creator>Lucinda Fitzgibbons</dc:creator>
-      <dc:creator>Natasha Sieczkiewicz</dc:creator>
-      <dc:creator>Xiaoyan Liao</dc:creator>
-      <dc:creator>Weijie He</dc:creator>
-      <dc:creator>Sung Jae Bae</dc:creator>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Authors: John C. Martinez, Francesco Morandini, Cheyenne Rechsteiner, Lucinda Fitzgibbons, Natasha Sieczkiewicz, Xiaoyan Liao, Weijie He, Sung Jae Bae, et al.
-
-Journal: Nature Aging; Volume: 6; Issue: 9; Pages: 1849-1865</description>
     </item>
   </channel>
 </rss>
