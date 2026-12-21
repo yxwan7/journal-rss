@@ -5,8 +5,39 @@
     <link>https://pophealthmetrics.biomedcentral.com/</link>
     <description>Latest journal articles for Population Health Metrics</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:18:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:23:11 +0000</lastBuildDate>
 
+    <item>
+      <title>A methodology for identifying people with disability in linked administrative data: strengths, limitations and opportunities for improvement</title>
+      <link>https://doi.org/10.1186/s12963-026-00538-6</link>
+      <guid isPermaLink="false">10.1186/s12963-026-00538-6</guid>
+
+      <dc:creator>Zoe Aitken</dc:creator>
+      <dc:creator>Glenda M. Bishop</dc:creator>
+      <dc:creator>Sarah Walmsley</dc:creator>
+      <dc:creator>Nicola Fortune</dc:creator>
+      <dc:creator>Samia Badji</dc:creator>
+      <dc:creator>Anne M. Kavanagh</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Zoe Aitken, Glenda M. Bishop, Sarah Walmsley, Nicola Fortune, Samia Badji, Anne M. Kavanagh
+
+Journal: Population Health Metrics
+
+Abstract: Abstract Background People with disability experience profound inequalities in health and wellbeing and are increasingly being recognised as a priority population in public health research. These differences in health outcomes are largely due to avoidable and modifiable factors – driven by socioeconomic disadvantage, social exclusion and barriers to accessing high-quality healthcare. Inadequate disability data risk perpetuating these health inequalities. Linked administrative data can strengthen disability research and policy by producing more comprehensive and representative evidence, which is fundamental to progressing towards health equity. Methods We used data from the Australian Person Level Integrated Data Asset, which brings together individual-level linked data from various administrative sources, to identify disability items within linked data collections that aligned with a functional conceptualisation of disability. We created two algorithms to derive Linked Disability Indicators (LDIs) and conducted a comprehensive validation, evaluating the sensitivity and specificity of each LDI against the Survey of Disability, Ageing and Carers (SDAC). Results We used data items from social services, disability supports, medical services, and prescription medicines datasets that met defined inclusion criteria. The LDIs had high specificity and moderate sensitivity. Compared to SDAC, we found that working aged people and people with moderate-to-high family income were underrepresented in the LDIs and that specificity decreased substantially for ages 65 + years. Conclusions LDIs in linked administrative data increase the visibility of people with disability in data and have the potential to advance disability research. This is critical for conducting research and generating evidence to improve health outcomes, advance equity, realise human rights, and design effective policy. However, when interpreting findings using the LDIs, it is important to understand the disability cohort identified and which subgroups are systematically underrepresented.</description>
+    </item>
+    <item>
+      <title>Persistent social isolation and all-cause mortality in CHARLS: evaluating follow-up KDM biological age acceleration</title>
+      <link>https://doi.org/10.1186/s12963-026-00539-5</link>
+      <guid isPermaLink="false">10.1186/s12963-026-00539-5</guid>
+
+      <dc:creator>Yuan Xue</dc:creator>
+      <dc:creator>Xichen Fan</dc:creator>
+      <dc:creator>Yibing Liu</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Yuan Xue, Xichen Fan, Yibing Liu
+
+Journal: Population Health Metrics</description>
+    </item>
     <item>
       <title>Socioeconomic-related inequality in activity limitations among middle-aged adults in China: a decomposition analysis</title>
       <link>https://doi.org/10.1186/s12963-026-00533-x</link>
@@ -293,7 +324,7 @@ Abstract: Abstract Background Low Birth Weight (LBW) – or weight at birth &amp
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
       <description>Authors: Alpha Umaru Bai-Sesay, Daniel Karim Dauda Sesay, Rosetta Doreen Jones, Regina Ama Nicol, Chizaram Anselm Onyeaghala
 
-Journal: Population Health Metrics</description>
+Journal: Population Health Metrics; Volume: 24; Issue: 1; Article number: 71</description>
     </item>
     <item>
       <title>Automating narrative analysis to enhance computer-coded verbal autopsies: a scoping review</title>
@@ -1562,43 +1593,6 @@ Journal: Population Health Metrics; Volume: 23; Issue: 1; Article number: 70</de
 Journal: Population Health Metrics; Volume: 23; Issue: S2; Article number: 69
 
 Abstract: Abstract Background There is contradicting information regarding the effect of COVID-19 on mortality in African settings. Knowledge of the complete direct and indirect burden of COVID-19 on mortality is heavily reliant on the availability of a population-based surveillance system. Here we provide robust data on the effect of COVID-19 on mortality trends in a rural, coastal, Kenyan community. Methods A historical cohort study using data from the Kaloleni Rabai Health and Demographic Surveillance System was conducted with special focus on two discernible time periods representing the pre-COVID-19 (2018–2019) and COVID-19 (2020–2021) periods. Mortality rates were estimated as the total number of deaths divided by the person-time (years) at risk, accounting for attrition, and calculated separately for the two periods. A cox proportional hazards model was used to estimate the impact of COVID-19 on mortality. Results 1191 deaths occurred between 2018 and 2021. There was no significant change in overall mortality rates between pre-COVID-19 and COVID-19 periods (3.7 and 3.6 per 1000 person years at risk respectively, p = 0.74). Older age was significantly associated with mortality (a_HR: 1.05, 95% CI: 1.05–1.06; p &amp;lt; 0.001). However, an interaction term between age and time-period appeared to reverse this association (a_HR: 0.99, 95% CI: 0.99–1.00; p &amp;lt; 0.001). Conclusions Our findings suggest that although overall COVID-19 did not directly impact mortality rates within this rural population, the onset of the pandemic did appear to reverse and/or attenuate the impact of several risk factors on mortality. It is possible that COVID-19 brought health and wellness into sharp focus, making people more vigilant about their health, hygiene and associated preventive measures.</description>
-    </item>
-    <item>
-      <title>Modelling excess mortality from non-communicable diseases during wartime: application to the Gaza Strip, occupied Palestinian territories</title>
-      <link>https://doi.org/10.1186/s12963-025-00426-5</link>
-      <guid isPermaLink="false">10.1186/s12963-025-00426-5</guid>
-
-      <dc:creator>Hanan Abukmail</dc:creator>
-      <dc:creator>Zhixi Chen</dc:creator>
-      <dc:creator>Zeina Jamaluddine</dc:creator>
-      <dc:creator>Sarah Aly</dc:creator>
-      <dc:creator>Takeru Igusa</dc:creator>
-      <dc:creator>Paul B. Spiegel</dc:creator>
-      <dc:creator>Francesco Checchi</dc:creator>
-      <pubDate>Wed, 26 Nov 2025 00:00:00 +0000</pubDate>
-      <description>Authors: Hanan Abukmail, Zhixi Chen, Zeina Jamaluddine, Sarah Aly, Takeru Igusa, Paul B. Spiegel, Francesco Checchi
-
-Journal: Population Health Metrics; Volume: 23; Issue: 1; Article number: 68
-
-Abstract: Abstract Background Patients with non-communicable diseases (NCDs) face multiple risks of excess mortality during wars. The Gaza Strip’s health services have been severely disrupted by Israel’s campaign since October 2023. We developed a modelling approach to project NCD excess mortality under three defined scenarios. Methods We projected excess mortality from cancer (lung, colorectal, and breast), cardiovascular disease, diabetes mellitus type 1 patients, and chronic kidney disease requiring haemodialysis from February 2024 to August 2024. We defined three scenarios of treatment coverage: (i) ceasefire, (ii) status quo, and (iii) escalation. We used pre-war incidence and prevalence data to probabilistically simulate deaths among patient cohorts exposed to varying time-dependent mortality depending on their treatment status. We subtracted the expected non-crisis mortality based on pre-war data to compute excess deaths. Results We projected 1,680, 2,480 and 2,680 excess deaths under the ceasefire, status quo and escalation scenarios, respectively, from February till August 2024, plus 1489 in the war’s earlier phase. Most deaths were projected among individuals aged &amp;gt;50 years old and from ischaemic heart disease. Conclusion To our knowledge this is the first attempt to project NCD mortality in a live war setting, demonstrating potential impacts on NCD burden, particularly due to cardiovascular causes. The model focusses only on a subset of NCDs and neglects the impact of the crisis on disease progression, thereby plausibly underestimating actual mortality. It could inform better humanitarian resource allocation and service planning but requires refinement and improved parameterisation.</description>
-    </item>
-    <item>
-      <title>QALY loss associated with unhealthy behaviors: evidence from a multi-center cross-sectional study in Iran</title>
-      <link>https://doi.org/10.1186/s12963-025-00428-3</link>
-      <guid isPermaLink="false">10.1186/s12963-025-00428-3</guid>
-
-      <dc:creator>Satar Rezaei</dc:creator>
-      <dc:creator>Nasim Badiee</dc:creator>
-      <dc:creator>Hedayat Salari</dc:creator>
-      <dc:creator>Mohammad Bazyar</dc:creator>
-      <dc:creator>Mohammad Ranjbar</dc:creator>
-      <dc:creator>Eshagh Barfar</dc:creator>
-      <dc:creator>Seyed Fahim Irandoost</dc:creator>
-      <dc:creator>Javad Moghri</dc:creator>
-      <pubDate>Mon, 24 Nov 2025 00:00:00 +0000</pubDate>
-      <description>Authors: Satar Rezaei, Nasim Badiee, Hedayat Salari, Mohammad Bazyar, Mohammad Ranjbar, Eshagh Barfar, Seyed Fahim Irandoost, Javad Moghri, et al.
-
-Journal: Population Health Metrics; Volume: 23; Issue: 1; Article number: 66</description>
     </item>
   </channel>
 </rss>
