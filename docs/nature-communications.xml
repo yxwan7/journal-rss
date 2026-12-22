@@ -5,8 +5,483 @@
     <link>https://www.nature.com/ncomms/</link>
     <description>Latest journal articles for Nature Communications</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:24:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:09:45 +0000</lastBuildDate>
 
+    <item>
+      <title>Computer vision and the promise of a new era of data-driven planetary science</title>
+      <link>https://doi.org/10.1038/s41467-026-80542-4</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80542-4</guid>
+
+      <dc:creator>Valentin T. Bickel</dc:creator>
+      <dc:creator>Alfred S. McEwen</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Valentin T. Bickel, Alfred S. McEwen
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12517</description>
+    </item>
+    <item>
+      <title>Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis</title>
+      <link>https://doi.org/10.1038/s41467-026-79343-6</link>
+      <guid isPermaLink="false">10.1038/s41467-026-79343-6</guid>
+
+      <dc:creator>Ruohan Zhong</dc:creator>
+      <dc:creator>Chris W. Seidel</dc:creator>
+      <dc:creator>Anna M. L. Klompen</dc:creator>
+      <dc:creator>Matthew C. Gibson</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Ruohan Zhong, Chris W. Seidel, Anna M. L. Klompen, Matthew C. Gibson
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12366</description>
+    </item>
+    <item>
+      <title>SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation</title>
+      <link>https://doi.org/10.1038/s41467-026-80864-3</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80864-3</guid>
+
+      <dc:creator>Stefan Prodic</dc:creator>
+      <dc:creator>Alice Cleynen</dc:creator>
+      <dc:creator>Shafi Mahmud</dc:creator>
+      <dc:creator>Akanksha Srivastava</dc:creator>
+      <dc:creator>Agin Ravindran</dc:creator>
+      <dc:creator>Madhu Kanchi</dc:creator>
+      <dc:creator>Arash Hajizadeh Dastjerdi</dc:creator>
+      <dc:creator>Aditya J. Sethi</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Stefan Prodic, Alice Cleynen, Shafi Mahmud, Akanksha Srivastava, Agin Ravindran, Madhu Kanchi, Arash Hajizadeh Dastjerdi, Aditya J. Sethi, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract Nanopore direct RNA sequencing promises to decode the epitranscriptome by detecting multiple modifications on individual RNA molecules, but its potential for biological discovery is hampered by high false-positive rates. We present SWARM, an AI-based framework designed to overcome this fundamental limitation. A central feature is a crosstalk-aware training strategy that incorporates non-target modifications and orthogonally validated cellular signals, enabling high-precision detection of m6A, pseudouridine (Ψ), and m5C at single-nucleotide and single-molecule resolution. Using independent in vitro and cellular RNA benchmarks, SWARM outperforms existing tools and maintains strong agreement with orthogonal methods. Applying SWARM across mammalian tissues reveals thousands of additional modification sites with confirmed motifs and localisation patterns. Our high-resolution multi-tissue modification map revealed no evidence of widespread m6A-Ψ interplay in predominant writer contexts. We also discovered a splicing-shaped mode of Ψ deposition, in which TRUB1-mediated pseudouridylation preferentially occurs after exon-exon ligation, consistent with local RNA structure stabilisation. SWARM provides a robust, universally applicable tool for epitranscriptome discovery.</description>
+    </item>
+    <item>
+      <title>Dissecting the PARP11 interaction network reveals ADP-ribosylation-linked ubiquitylation</title>
+      <link>https://doi.org/10.1038/s41467-026-81254-5</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81254-5</guid>
+
+      <dc:creator>J. Wirtz</dc:creator>
+      <dc:creator>V. C. Ribeiro</dc:creator>
+      <dc:creator>J. Mutabdzija</dc:creator>
+      <dc:creator>S. Brendler</dc:creator>
+      <dc:creator>T. Hermanns</dc:creator>
+      <dc:creator>P. Pfelzer</dc:creator>
+      <dc:creator>J. W. Lackmann</dc:creator>
+      <dc:creator>R. Žaja</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: J. Wirtz, V. C. Ribeiro, J. Mutabdzija, S. Brendler, T. Hermanns, P. Pfelzer, J. W. Lackmann, R. Žaja, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract ADP-ribosyl-linked ubiquitylation (ADPr-Ub) is a composite modification in which DELTEX E3 ligases ubiquitylate ADP-ribose, generating a signal that is extended by RNF114/RNF166. Yet its conjugation chemistry, targets and interactome remain poorly defined. Here, we show that PARP11 can undergo ADPr-Ub modification, providing direct evidence for glutamate-linked ADPr-Ub in cells and cysteine-linked ADPr-Ub on a recombinant PARP enzyme. We establish a proteomic strategy combining interaction profiling with selective enzymatic dissection to resolve binders of individual ADPr-Ub components. Applying this approach to PARP11, we define proteins whose association depends on ADPr-Ub and show that RNF114 loss increases DTX2 binding to PARP11. We further demonstrate that DTX2 and DTX3L catalyse ADPr-Ub formation through partially overlapping activities, and that loss of ADPr-Ub increases PARP11 abundance. Together, these findings expand the chemical and substrate scope of ADPr-Ub and provide a framework for investigating its modification-dependent interaction networks and functional consequences across the PARP family.</description>
+    </item>
+    <item>
+      <title>The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit</title>
+      <link>https://doi.org/10.1038/s41467-026-80334-w</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80334-w</guid>
+
+      <dc:creator>Maimaitiaili Abudunasier</dc:creator>
+      <dc:creator>Shuhan Si</dc:creator>
+      <dc:creator>Shiqi Zhu</dc:creator>
+      <dc:creator>Junhua Geng</dc:creator>
+      <dc:creator>Ding Qiu</dc:creator>
+      <dc:creator>Yang Yu</dc:creator>
+      <dc:creator>Chengqi Lin</dc:creator>
+      <dc:creator>Wei Xie</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Maimaitiaili Abudunasier, Shuhan Si, Shiqi Zhu, Junhua Geng, Ding Qiu, Yang Yu, Chengqi Lin, Wei Xie, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Sociodemographic disparities and childhood correlates of loneliness across 22 countries</title>
+      <link>https://doi.org/10.1038/s41467-026-81274-1</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81274-1</guid>
+
+      <dc:creator>Koichiro Shiba</dc:creator>
+      <dc:creator>Renae Wilkinson</dc:creator>
+      <dc:creator>Eric S. Kim</dc:creator>
+      <dc:creator>Brendan W. Case</dc:creator>
+      <dc:creator>Sakurako S. Okuzono</dc:creator>
+      <dc:creator>Richard G. Cowden</dc:creator>
+      <dc:creator>Craig Gundersen</dc:creator>
+      <dc:creator>Ying Chen</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Koichiro Shiba, Renae Wilkinson, Eric S. Kim, Brendan W. Case, Sakurako S. Okuzono, Richard G. Cowden, Craig Gundersen, Ying Chen, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>An intelligent vision sensor for hyperspectral imaging and computing</title>
+      <link>https://doi.org/10.1038/s41467-026-79883-x</link>
+      <guid isPermaLink="false">10.1038/s41467-026-79883-x</guid>
+
+      <dc:creator>Fakun Wang</dc:creator>
+      <dc:creator>Chong Wang</dc:creator>
+      <dc:creator>Yue Zhang</dc:creator>
+      <dc:creator>Jianbo Yu</dc:creator>
+      <dc:creator>Shi Fang</dc:creator>
+      <dc:creator>Wenduo Chen</dc:creator>
+      <dc:creator>Bihan Wen</dc:creator>
+      <dc:creator>Qi Jie Wang</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Fakun Wang, Chong Wang, Yue Zhang, Jianbo Yu, Shi Fang, Wenduo Chen, Bihan Wen, Qi Jie Wang
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from Bacillus thuringiensis</title>
+      <link>https://doi.org/10.1038/s41467-026-81372-0</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81372-0</guid>
+
+      <dc:creator>Ting Zhao</dc:creator>
+      <dc:creator>Ying Zhang</dc:creator>
+      <dc:creator>Zheng Liu</dc:creator>
+      <dc:creator>Liru Chen</dc:creator>
+      <dc:creator>Jie Zhang</dc:creator>
+      <dc:creator>Lili Geng</dc:creator>
+      <dc:creator>Peng Chen</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Ting Zhao, Ying Zhang, Zheng Liu, Liru Chen, Jie Zhang, Lili Geng, Peng Chen
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Robust pinning of liquid metal on textile fibrous yarns for on-demand wearable electronic applications</title>
+      <link>https://doi.org/10.1038/s41467-026-81201-4</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81201-4</guid>
+
+      <dc:creator>Chang Zhai</dc:creator>
+      <dc:creator>Yizhuo Xu</dc:creator>
+      <dc:creator>Jinyang Ren</dc:creator>
+      <dc:creator>Binhan Wang</dc:creator>
+      <dc:creator>Peng Chen</dc:creator>
+      <dc:creator>Zhigang Xia</dc:creator>
+      <dc:creator>Bin Su</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Chang Zhai, Yizhuo Xu, Jinyang Ren, Binhan Wang, Peng Chen, Zhigang Xia, Bin Su
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibiotic development</title>
+      <link>https://doi.org/10.1038/s41467-026-81100-8</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81100-8</guid>
+
+      <dc:creator>Madeline S. McRae</dc:creator>
+      <dc:creator>Patrick W. Carlos</dc:creator>
+      <dc:creator>Toby Passioura</dc:creator>
+      <dc:creator>Jasmine Webb</dc:creator>
+      <dc:creator>Jameel Abduljalil</dc:creator>
+      <dc:creator>Nicolas Z. Y. Cheah</dc:creator>
+      <dc:creator>Jennifer Zhao</dc:creator>
+      <dc:creator>Anthony P. Duff</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Madeline S. McRae, Patrick W. Carlos, Toby Passioura, Jasmine Webb, Jameel Abduljalil, Nicolas Z. Y. Cheah, Jennifer Zhao, Anthony P. Duff, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Biphasic plasma p-tau217 and eMTBR-tau243 framework for tau PET topography and prognosis in alzheimer’s disease</title>
+      <link>https://doi.org/10.1038/s41467-026-81356-0</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81356-0</guid>
+
+      <dc:creator>Jun Pyo Kim</dc:creator>
+      <dc:creator>Hyunwoo Lee</dc:creator>
+      <dc:creator>Sohyun Yim</dc:creator>
+      <dc:creator>Eun Hye Lee</dc:creator>
+      <dc:creator>Yuna Gu</dc:creator>
+      <dc:creator>Daeun Shin</dc:creator>
+      <dc:creator>Heekyoung Kang</dc:creator>
+      <dc:creator>Hee Kyung Park</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jun Pyo Kim, Hyunwoo Lee, Sohyun Yim, Eun Hye Lee, Yuna Gu, Daeun Shin, Heekyoung Kang, Hee Kyung Park, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract Biomarkers that rise early in Alzheimer’s disease may change little at advanced pathological burdens, limiting their later prognostic value. Plasma phosphorylated tau 217 (p-tau217) increases early, whereas endogenous microtubule-binding region tau243 (eMTBR-tau243), a marker associated with tau aggregation, may increase later. We evaluated a biphasic plasma framework integrating these biomarkers in relation to tau positron emission tomography (PET) topography and longitudinal cognitive decline. Across a primary cohort ( n = 1,769) and validation cohort ( n = 2,870), with subsets undergoing eMTBR-tau243 measurement and tau PET, baseline profiles defined two operational cross-sectional states: a phosphorylation state and an aggregation-associated state. eMTBR-tau243 increased more steeply at advanced tau burden and may provide complementary prognostic information beyond p-tau217 alone. The aggregation-associated state was associated with neocortical tau PET positivity and faster cognitive decline than the phosphorylation state. These findings support further evaluation of combined p-tau217 and eMTBR-tau243 profiles for prognostic stratification in tau-targeted trials.</description>
+    </item>
+    <item>
+      <title>Replication initiation by the origin-binding protein UL9 in herpes simplex</title>
+      <link>https://doi.org/10.1038/s41467-026-80597-3</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80597-3</guid>
+
+      <dc:creator>Pep Cunill-Subiranas</dc:creator>
+      <dc:creator>Eva Kummer</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Pep Cunill-Subiranas, Eva Kummer
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Maternal tissue polarity guides asymmetric division across generations during Ceratopteris embryogenesis</title>
+      <link>https://doi.org/10.1038/s41467-026-80645-y</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80645-y</guid>
+
+      <dc:creator>Sjoerd Woudenberg</dc:creator>
+      <dc:creator>Andrew R. G. Plackett</dc:creator>
+      <dc:creator>Zhaodong Hao</dc:creator>
+      <dc:creator>Yuki Hata</dc:creator>
+      <dc:creator>Hidemasa Suzuki</dc:creator>
+      <dc:creator>Luis Alonso Baez</dc:creator>
+      <dc:creator>Cecilia Borassi</dc:creator>
+      <dc:creator>Thorsten Hamann</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Sjoerd Woudenberg, Andrew R. G. Plackett, Zhaodong Hao, Yuki Hata, Hidemasa Suzuki, Luis Alonso Baez, Cecilia Borassi, Thorsten Hamann, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract For sexually reproducing organisms to pass on their genetic information, progeny must successfully establish. Various life history strategies have evolved, using either dispersal of large numbers of progeny or intensive nurturing of a few. Most plants use the former strategy, but ferns generally generate a single embryo in the exact same location as the mother, and it is unknown how this mode of embryogenesis relates to the well-studied seed plants. By studying Ceratopteris richardii embryogenesis, we find that maternal tissues guide orientation of the early embryo body axis, thus aligning its root pole towards the homologous maternal rhizoids. We find that axis polarity inheritance is associated with mechanical patterns in maternal tissue, suggesting a potential mechanism for progeny establishment that may represent a nurturing strategy in plants.</description>
+    </item>
+    <item>
+      <title>Direct carbon quantification and multielemental profiling of nanoplastics and their environmental interactions</title>
+      <link>https://doi.org/10.1038/s41467-026-80365-3</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80365-3</guid>
+
+      <dc:creator>Agil Azimzada</dc:creator>
+      <dc:creator>Björn Meermann</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Agil Azimzada, Björn Meermann
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12572
+
+Abstract: Abstract Plastic pollution is a pervasive threat to ecosystems, biodiversity, and human health. Nanoplastics (NPLs), tiny plastic particles that can cross biological barriers, are of particular concern but remain largely elusive for analytical detection. Existing methods fall short in nanoscale sensitivity and specificity or rely on lengthy, complex pre-treatment, yielding at best semi-quantitative, non-size-resolved data. Here we show a method for direct, high-throughput quantification of NPLs by particle size, based on precise carbon analysis combined with simultaneous multi-element profiling. In a single run, the method separates smallest dissolved species, size-resolves colloidal particles, and distinguishes NPLs from other carbon sources, such as natural organic matter. We demonstrate its robustness in high-salt solutions, river water, and sediments, and show its ability to quantify size- and polymer-specific NPL interactions in a complex natural system, such as sediments. The approach provides opportunities to investigate NPL sources, transport, and role as contaminant carriers.</description>
+    </item>
+    <item>
+      <title>Heterophase tungsten oxide supports regulate interfacial oxygen reactivity for stable acidic oxygen evolution</title>
+      <link>https://doi.org/10.1038/s41467-026-81345-3</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81345-3</guid>
+
+      <dc:creator>Shaoxiong Li</dc:creator>
+      <dc:creator>Yueshuai Wang</dc:creator>
+      <dc:creator>Luqi Wang</dc:creator>
+      <dc:creator>Yicheng Li</dc:creator>
+      <dc:creator>Sung-Fu Hung</dc:creator>
+      <dc:creator>Zexuan Zheng</dc:creator>
+      <dc:creator>Liming Deng</dc:creator>
+      <dc:creator>Kang-Shun Peng</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Shaoxiong Li, Yueshuai Wang, Luqi Wang, Yicheng Li, Sung-Fu Hung, Zexuan Zheng, Liming Deng, Kang-Shun Peng, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension</title>
+      <link>https://doi.org/10.1038/s41467-026-80539-z</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80539-z</guid>
+
+      <dc:creator>Seohyun Park</dc:creator>
+      <dc:creator>Hayoung Ryu</dc:creator>
+      <dc:creator>Seohyeon Lee</dc:creator>
+      <dc:creator>Lian Yoo</dc:creator>
+      <dc:creator>Jihye Jeon</dc:creator>
+      <dc:creator>M. Justin Kim</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Seohyun Park, Hayoung Ryu, Seohyeon Lee, Lian Yoo, Jihye Jeon, M. Justin Kim
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Flexible sensitive PtSe2 photodetector array with GHz bandwidth and wide operational temperature range</title>
+      <link>https://doi.org/10.1038/s41467-026-80742-y</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80742-y</guid>
+
+      <dc:creator>Zhiyong Zhu</dc:creator>
+      <dc:creator>Hon Ki Tsang</dc:creator>
+      <dc:creator>Yi Wang</dc:creator>
+      <dc:creator>Sheng Wang</dc:creator>
+      <dc:creator>Haoyu Zhang</dc:creator>
+      <dc:creator>Hui Wang</dc:creator>
+      <dc:creator>Dehui Li</dc:creator>
+      <dc:creator>Chenchen Ma</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Zhiyong Zhu, Hon Ki Tsang, Yi Wang, Sheng Wang, Haoyu Zhang, Hui Wang, Dehui Li, Chenchen Ma, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Unravelling the processes controlling pollen formation and functions with cross-species comparative analysis</title>
+      <link>https://doi.org/10.1038/s41467-026-80148-w</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80148-w</guid>
+
+      <dc:creator>Jooa Moon</dc:creator>
+      <dc:creator>Eugene Koh</dc:creator>
+      <dc:creator>Zhenping Sun</dc:creator>
+      <dc:creator>Wenyu Pei</dc:creator>
+      <dc:creator>Shilin Du</dc:creator>
+      <dc:creator>Zixin Wang</dc:creator>
+      <dc:creator>Rohan Shawn Sunil</dc:creator>
+      <dc:creator>Jhing Yein Tan</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jooa Moon, Eugene Koh, Zhenping Sun, Wenyu Pei, Shilin Du, Zixin Wang, Rohan Shawn Sunil, Jhing Yein Tan, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Synchrony of the Wrangellia large igneous province and the Carnian Pluvial Episode</title>
+      <link>https://doi.org/10.1038/s41467-026-80581-x</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80581-x</guid>
+
+      <dc:creator>Andrea Boscaini</dc:creator>
+      <dc:creator>Maria Ovtcharova</dc:creator>
+      <dc:creator>Jacopo Dal Corso</dc:creator>
+      <dc:creator>Thomas Blanchet-Gavouyère</dc:creator>
+      <dc:creator>Luke Ootes</dc:creator>
+      <dc:creator>Martyn L. Golding</dc:creator>
+      <dc:creator>Kate M. Grosswiler</dc:creator>
+      <dc:creator>Brian M. Kelley</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Andrea Boscaini, Maria Ovtcharova, Jacopo Dal Corso, Thomas Blanchet-Gavouyère, Luke Ootes, Martyn L. Golding, Kate M. Grosswiler, Brian M. Kelley, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract The emplacement of the Late Triassic Wrangellia large igneous province (W-LIP) is widely considered the primary driver of the Carnian Pluvial Episode (CPE), an interval of major environmental perturbations marked by extinctions and biotic turnovers in terrestrial and marine systems, including the explosive diversification of dinosaurs. However, this link has remained speculative due to limited temporal constraints on either event. Here, we present high-precision zircon U-Pb geochronological data for the W-LIP. The ages were obtained from high-Ti gabbroic sills in British Columbia (Canada), which were generated during the most voluminous (≥85%) phase of magmatism, and constrain the W-LIP intrusive activity to ~232.2–230.6 Ma. Integration of these data with available multi-proxy stratigraphic records and radio-isotopic ages indicates that W-LIP emplacement overlaps with the CPE interval. Our results therefore support a temporal and causal connection between large igneous province magmatism and the Carnian climate and biotic change.</description>
+    </item>
+    <item>
+      <title>Generating and manipulating multipoles in a magnetic Van der Waals heterointerface</title>
+      <link>https://doi.org/10.1038/s41467-026-80786-0</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80786-0</guid>
+
+      <dc:creator>Yu Dong</dc:creator>
+      <dc:creator>Akimitsu Kirikoshi</dc:creator>
+      <dc:creator>Abdul Ahad</dc:creator>
+      <dc:creator>Tomohiro Ishii</dc:creator>
+      <dc:creator>Miuko Tanaka</dc:creator>
+      <dc:creator>Shingo Toyoda</dc:creator>
+      <dc:creator>Ziqian Wang</dc:creator>
+      <dc:creator>Feng Qin</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Yu Dong, Akimitsu Kirikoshi, Abdul Ahad, Tomohiro Ishii, Miuko Tanaka, Shingo Toyoda, Ziqian Wang, Feng Qin, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract Realizing and manipulating multipoles, ordered charge and spin configurations such as dipoles, quadrupoles and higher-rank moments in solids, is central to accessing emergent physical properties and functionalities. However, engineering multipoles in bulk materials is generally challenging because their three-dimensional crystal structures impose rigid symmetry constraints and allow only limited tunability. Here, we demonstrate a simple method to realize multipoles in a magnetic van der Waals heterointerface. The distinct magnetic anisotropies of two van der Waals magnets stabilize a spontaneous non-collinear spin structure in the heterostructure, which generates multipolar responses including a spin-induced electric polarization and a magnetic toroidal moment. These multipoles can be independently controlled by spin manipulation and are revealed through their characteristic second harmonic generation responses. In addition, we observe signatures of higher-rank multipoles associated with magnetic symmetry change under in-plane spin manipulation, underscoring the versatility of van der Waals magnets for multipole engineering. Our findings establish two-dimensional magnet heterostructure as a promising platform for engineering and controlling multipoles, opening avenues to explore a wide spectrum of multipolar orders in magnetic van der Waals heterostructures.</description>
+    </item>
+    <item>
+      <title>Gene-targeted inducers of proximity that engage CBP/EP300 utilize their protein scaffolding and catalytic functions</title>
+      <link>https://doi.org/10.1038/s41467-026-81224-x</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81224-x</guid>
+
+      <dc:creator>Adithi Danda</dc:creator>
+      <dc:creator>Qi Liu</dc:creator>
+      <dc:creator>Bruce Hayward</dc:creator>
+      <dc:creator>Lei Han</dc:creator>
+      <dc:creator>Wojciech Rosikiewicz</dc:creator>
+      <dc:creator>Vernon J. Ebegboni</dc:creator>
+      <dc:creator>Bryan Glazer</dc:creator>
+      <dc:creator>Walter H. Lang</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Adithi Danda, Qi Liu, Bruce Hayward, Lei Han, Wojciech Rosikiewicz, Vernon J. Ebegboni, Bryan Glazer, Walter H. Lang, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis</title>
+      <link>https://doi.org/10.1038/s41467-026-81371-1</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81371-1</guid>
+
+      <dc:creator>Yang Xu</dc:creator>
+      <dc:creator>Bingyue Geng</dc:creator>
+      <dc:creator>Jiaxing Sun</dc:creator>
+      <dc:creator>Yingtang Ma</dc:creator>
+      <dc:creator>Xiao Liu</dc:creator>
+      <dc:creator>Mingming Guan</dc:creator>
+      <dc:creator>Hongze Liao</dc:creator>
+      <dc:creator>Dingrong Jin</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Yang Xu, Bingyue Geng, Jiaxing Sun, Yingtang Ma, Xiao Liu, Mingming Guan, Hongze Liao, Dingrong Jin, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Mapping the exposure of global Pandemic Sciences Research to US public funding contraction and cuts</title>
+      <link>https://doi.org/10.1038/s41467-026-80614-5</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80614-5</guid>
+
+      <dc:creator>Rodrigo Furst</dc:creator>
+      <dc:creator>Emilia Antonio</dc:creator>
+      <dc:creator>Susan Khader Ibrahim</dc:creator>
+      <dc:creator>Thomas Mendy</dc:creator>
+      <dc:creator>Margaux Chavardes</dc:creator>
+      <dc:creator>Derek Fleming</dc:creator>
+      <dc:creator>Adrian Bucher</dc:creator>
+      <dc:creator>Angela K. Ulrich</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Rodrigo Furst, Emilia Antonio, Susan Khader Ibrahim, Thomas Mendy, Margaux Chavardes, Derek Fleming, Adrian Bucher, Angela K. Ulrich, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract The United States (US) is a major global funder of infectious disease research, including support to low- and middle-income countries. Recent reductions in US public funding are impacting the global health research ecosystem. We examine the scale and consequences of these cuts by analysing US funding for infectious disease research captured in the Pandemic PACT Grant Tracker. Terminated awards were identified using the US Health and Human Services Tracking Accountability in Government Grants System and the National Science Foundation database, and linked publications were reviewed to assess research locations and collaborations. Between 2020 and 2025, Pandemic PACT captured 23,154 awards, of which 33.6% were funded by US-based entities, representing $6.2 billion in investment. For several diseases, US funders accounted for the majority of global research funding. Of 2,446 terminated awards, 293 focused on infectious diseases—primarily HIV and COVID-19—and two-thirds focused on public health policy, disease control, or community resilience. Although 93% of terminated awards were already in their final year, sustained funding contraction threatens the long-term infectious diseases research pipeline in areas dominated by US funding, which, alongside concurrent cuts in foreign aid by other countries, risks exacerbating the burden of infectious diseases in the most vulnerable settings.</description>
+    </item>
+    <item>
+      <title>Decoding autosomal random monoallelic expression in mouse olfactory sensory neurons by allele-specific single-cell multi-omic sequencing</title>
+      <link>https://doi.org/10.1038/s41467-026-80637-y</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80637-y</guid>
+
+      <dc:creator>Tingting Huang</dc:creator>
+      <dc:creator>Jing Tan</dc:creator>
+      <dc:creator>Jiawen Yang</dc:creator>
+      <dc:creator>Peiyu Shi</dc:creator>
+      <dc:creator>Weixing Zhang</dc:creator>
+      <dc:creator>Wasiyu Yuan</dc:creator>
+      <dc:creator>Yage Nie</dc:creator>
+      <dc:creator>Yicong Xu</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Tingting Huang, Jing Tan, Jiawen Yang, Peiyu Shi, Weixing Zhang, Wasiyu Yuan, Yage Nie, Yicong Xu, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Tree mortality increases with temperature across elevation gradients of Neotropical mountain forests</title>
+      <link>https://doi.org/10.1038/s41467-026-80326-w</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80326-w</guid>
+
+      <dc:creator>Jenny C. Ordoñez</dc:creator>
+      <dc:creator>David Bauman</dc:creator>
+      <dc:creator>Daniel Zuleta</dc:creator>
+      <dc:creator>Gabriel Arellano</dc:creator>
+      <dc:creator>Cecilia Blundo</dc:creator>
+      <dc:creator>James W. Dalling</dc:creator>
+      <dc:creator>Álvaro Duque</dc:creator>
+      <dc:creator>Bryan Finegan</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jenny C. Ordoñez, David Bauman, Daniel Zuleta, Gabriel Arellano, Cecilia Blundo, James W. Dalling, Álvaro Duque, Bryan Finegan, et al.
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12492
+
+Abstract: Abstract Tree mortality shapes forest turnover, structure, and carbon balance, yet its dynamics in tropical mountain forests remain poorly understood. Here, we estimate the effects of elevation, climatic and edaphic gradients, and plant functional strategies on tree mortality in Neotropical mountain forests. We hypothesize mortality declines with elevation due to shifts in functional composition, with low-elevation, warmer, and higher-fertility forests favoring fast-growing, competitive species and high-elevation, colder, and lower-fertility forests favoring long-lived species that invest more in resource conservation. We analyze forest census and trait data from 180 permanent plots spanning census intervals from 1991–2024 (n= 420 plots x census intervals), across multiple elevational gradients (440–3,511 m a.s.l.) in seven Neotropical countries. We combine a causal analytical framework with Bayesian multilevel models to estimate the causal effects on mortality of elevation, temperature, precipitation deficit, soil fertility proxies, and resource acquisition-related functional traits. Warmer, low-elevation forests exhibit higher mortality, associated with communities dominated by acquisitive strategies. In contrast, cooler, high-elevation forests characterized by resource conservation strategies show greater survival. These findings suggest that high-elevation Neotropical montane forests may act as more stable carbon reservoirs than their low-elevation counterparts, as conservative strategies and lower mortality might promote longer biomass residence times.</description>
+    </item>
+    <item>
+      <title>Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea</title>
+      <link>https://doi.org/10.1038/s41467-026-81227-8</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81227-8</guid>
+
+      <dc:creator>Hong Wu</dc:creator>
+      <dc:creator>Hsi-Yuan Huang</dc:creator>
+      <dc:creator>Liwen Yang</dc:creator>
+      <dc:creator>Leiye Yu</dc:creator>
+      <dc:creator>Ludmila Rizhsky</dc:creator>
+      <dc:creator>Geng Ding</dc:creator>
+      <dc:creator>Rezwan Tanvir</dc:creator>
+      <dc:creator>Wenguang Zheng</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Hong Wu, Hsi-Yuan Huang, Liwen Yang, Leiye Yu, Ludmila Rizhsky, Geng Ding, Rezwan Tanvir, Wenguang Zheng, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Beyond methodological gaps, financial and societal barriers to aquatic eDNA deployment need to be addressed</title>
+      <link>https://doi.org/10.1038/s41467-026-80379-x</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80379-x</guid>
+
+      <dc:creator>Opale Coutant</dc:creator>
+      <dc:creator>Vincent Prié</dc:creator>
+      <dc:creator>Manuel Lopes-Lima</dc:creator>
+      <dc:creator>Pedro Beja</dc:creator>
+      <dc:creator>Sébastien Brosse</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Opale Coutant, Vincent Prié, Manuel Lopes-Lima, Pedro Beja, Sébastien Brosse
+
+Journal: Nature Communications</description>
+    </item>
     <item>
       <title>Predicting unprecedented hot temperature extreme occurrences up to a year in advance</title>
       <link>https://doi.org/10.1038/s41467-026-80888-9</link>
@@ -42,24 +517,24 @@ Abstract: Abstract Unprecedented hot temperature extremes (UTEx) severely stress
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12420</description>
     </item>
     <item>
-      <title>Developing a sensory representation of an artificial body part</title>
-      <link>https://doi.org/10.1038/s41467-026-79436-2</link>
-      <guid isPermaLink="false">10.1038/s41467-026-79436-2</guid>
+      <title>Reduced global atmospheric microplastic emissions from size-harmonized observations</title>
+      <link>https://doi.org/10.1038/s41467-026-80615-4</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80615-4</guid>
 
-      <dc:creator>Lucy Dowdall</dc:creator>
-      <dc:creator>Maria Molina-Sanchez</dc:creator>
-      <dc:creator>Giulia Dominijanni</dc:creator>
-      <dc:creator>Edmund da Silva</dc:creator>
-      <dc:creator>Viktorija Pavalkyte</dc:creator>
-      <dc:creator>Ema Jugovic</dc:creator>
-      <dc:creator>Matteo Bianchi</dc:creator>
-      <dc:creator>Fumiya Iida</dc:creator>
+      <dc:creator>Ian Hough</dc:creator>
+      <dc:creator>Hélène Angot</dc:creator>
+      <dc:creator>Ruth Price</dc:creator>
+      <dc:creator>Nela Dobiasova</dc:creator>
+      <dc:creator>Théo Segur</dc:creator>
+      <dc:creator>Erfan Jahangir</dc:creator>
+      <dc:creator>Lucas Bastien</dc:creator>
+      <dc:creator>Yanxu Zhang</dc:creator>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Lucy Dowdall, Maria Molina-Sanchez, Giulia Dominijanni, Edmund da Silva, Viktorija Pavalkyte, Ema Jugovic, Matteo Bianchi, Fumiya Iida, et al.
+      <description>Authors: Ian Hough, Hélène Angot, Ruth Price, Nela Dobiasova, Théo Segur, Erfan Jahangir, Lucas Bastien, Yanxu Zhang, et al.
 
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12353
+Journal: Nature Communications
 
-Abstract: Abstract Somatosensory feedback is crucial for motor control, yet artificial limbs are thought to lack such feedback. We investigated whether indirect feedback from a wearable motor augmentation device (a robotic extra digit) can inform the somatosensory system to support a distinct artificial limb representation. We first assessed whether participants can perceive somatosensory information through the device. Participants could discriminate haptic properties across spatial and temporal dimensions, demonstrating versatile, intuitive interpretation of indirect somatosensory signals. Using fMRI, we next studied the emergence of the extra digit’s neural representation. Representational similarity analysis revealed a distinct, topographically-organised representation of the robotic digit. Following seven days of training to use the device, this representation refined to become more similar to the biological fingers, converging with experiential somatosensory integration of the extra digit. By probing the boundaries of brain plasticity through adaptation to an artificial limb, we have demonstrated the malleability of our sensory body representation. Understanding this seamless integration across the brain and body is crucial for our future relationship with technology.</description>
+Abstract: Abstract High-fidelity models are essential to constrain the role of the atmosphere in the global cycle of microplastics, including emissions, atmospheric transport, and deposition. Inconsistencies in the representation of microplastics’ particle size distribution has blocked progress in the ability to understand the atmospheric lifecycle of microplastics. Observations report microplastic number concentrations and deposition across varying size ranges, while models simulate discrete and often small size ranges. As a result, data comparisons generally fail to account for mismatches in particle size distributions. In this study, we address these challenges using a top-down framework by size-harmonizing observational and modeled data and integrating observed particle size distributions in microplastic emissions. Our results reveal global atmospheric microplastic emissions of 14.5 (7.4-30.9) Gg yr −1 over the 0.1-100 µm particle size range, a 22-fold reduction compared to previous global GEOS-Chem estimates due to physically consistent comparisons between observations and the model. Land emissions (10.5 [5.4-19.4] Gg yr −1 ) are higher than oceanic emissions (4.0 [2.0-11.5] Gg yr −1 ), but both are lower than prior top-down estimates. This work bridges the gap between top-down and bottom-up microplastic emissions estimates, converging on substantially lower microplastic emissions from both oceans and land.</description>
     </item>
     <item>
       <title>Climate and taxonomic drivers of global forest growth resilience synchrony</title>
@@ -80,6 +555,26 @@ Abstract: Abstract Somatosensory feedback is crucial for motor control, yet arti
 Journal: Nature Communications
 
 Abstract: Abstract Forest growth components, especially growth resilience and its synchrony, are important predictors of future forest productivity and carbon storage potential under climate warming, as they reflect how trees cope with and recover from climate stressors. However, the global spatiotemporal dynamics and main drivers of resilience synchrony remain unclear. To address this question, we analyze 2,233 global tree-ring records and evaluate potential drivers, including functional and hydraulic traits, stand features (age and density), growth variability, climate synchrony, and taxonomic and geographic factors. Resilience synchrony is 28.6% higher in arid than humid regions (0.464 ± 0.007 vs. 0.361 ± 0.004) and 55.1% higher among angiosperms than gymnosperms (weighted means of 0.028 and 0.018, respectively, p &amp;lt; 0.05). Since the 1950s, resilience synchrony increased in arid regions, particularly across North America and Asia (0.002 yr −1 ). Growth and climate variability contribute greatly to resilience synchrony. Higher resilience synchrony in xeric angiosperm forests may reflect synchronized responses to climate extremes, such as hotter droughts driven by elevated evaporative demand, whereas changes in gymnosperm resilience synchrony depend more on precipitation. Under future warming and aridification, increasing resilience synchrony may enhance spatially coherent growth responses to climate stress, with potential implications for forest productivity and carbon uptake.</description>
+    </item>
+    <item>
+      <title>Developing a sensory representation of an artificial body part</title>
+      <link>https://doi.org/10.1038/s41467-026-79436-2</link>
+      <guid isPermaLink="false">10.1038/s41467-026-79436-2</guid>
+
+      <dc:creator>Lucy Dowdall</dc:creator>
+      <dc:creator>Maria Molina-Sanchez</dc:creator>
+      <dc:creator>Giulia Dominijanni</dc:creator>
+      <dc:creator>Edmund da Silva</dc:creator>
+      <dc:creator>Viktorija Pavalkyte</dc:creator>
+      <dc:creator>Ema Jugovic</dc:creator>
+      <dc:creator>Matteo Bianchi</dc:creator>
+      <dc:creator>Fumiya Iida</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Lucy Dowdall, Maria Molina-Sanchez, Giulia Dominijanni, Edmund da Silva, Viktorija Pavalkyte, Ema Jugovic, Matteo Bianchi, Fumiya Iida, et al.
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12353
+
+Abstract: Abstract Somatosensory feedback is crucial for motor control, yet artificial limbs are thought to lack such feedback. We investigated whether indirect feedback from a wearable motor augmentation device (a robotic extra digit) can inform the somatosensory system to support a distinct artificial limb representation. We first assessed whether participants can perceive somatosensory information through the device. Participants could discriminate haptic properties across spatial and temporal dimensions, demonstrating versatile, intuitive interpretation of indirect somatosensory signals. Using fMRI, we next studied the emergence of the extra digit’s neural representation. Representational similarity analysis revealed a distinct, topographically-organised representation of the robotic digit. Following seven days of training to use the device, this representation refined to become more similar to the biological fingers, converging with experiential somatosensory integration of the extra digit. By probing the boundaries of brain plasticity through adaptation to an artificial limb, we have demonstrated the malleability of our sensory body representation. Understanding this seamless integration across the brain and body is crucial for our future relationship with technology.</description>
     </item>
     <item>
       <title>Human adaptation to climate change drives increased pathogen spillover risk</title>
@@ -153,6 +648,21 @@ Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12264
 Abstract: Abstract Direct identification of physically interacting cells in vivo remains challenging because conventional interactome analyses infer signaling partners from transcriptomes without revealing direct cellular contacts. In pressure-overload-induced cardiac remodeling, VEGF-A is essential for the maintenance of vascular integrity and cardiac function. However, the cellular sources and mechanisms of its delivery to endothelial cells remain unclear. Here, we developed a genetically encoded platform combining REFLEX mice with HUNTERuni-seq to identify and transcriptionally profile cells physically interacting with vascular endothelial cells. This approach identified Vegfa -positive monocytes/macrophages, which we named perivascular angiogenic monocytes/macrophages (PVAMs). Despite their small contribution to cardiac VEGF-A, loss of PVAM-derived VEGF-A impaired angiogenesis and systolic function during pressure overload. Direct contact between PVAMs and endothelial cells was critical for VEGF-A delivery to the latter. Conventional interactome analysis predicted that cardiomyocytes were the dominant sources of VEGF-A, but cardiomyocyte Vegfa deletion did not affect capillary density or systolic function in a model of heart failure. These results suggest that VEGF-A signaling relies not simply on free diffusion but on cellular proximity and physical contact between PVAMs and endothelial cells. REFLEX and HUNTERuni-seq provide a versatile platform for uncovering biologically critical cell-to-cell interactions and gaining insight into intercellular communication in pathological contexts.</description>
     </item>
     <item>
+      <title>Coexpression between gene families improves prediction of stress response across angiosperms</title>
+      <link>https://doi.org/10.1038/s41467-026-81181-5</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81181-5</guid>
+
+      <dc:creator>Michael John Passalacqua</dc:creator>
+      <dc:creator>Ahmed Sallam</dc:creator>
+      <dc:creator>Jesse Gillis</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Michael John Passalacqua, Ahmed Sallam, Jesse Gillis
+
+Journal: Nature Communications
+
+Abstract: Abstract Recent advances in sequencing technology have dramatically expanded our access to genetic and expression data from diverse species. To leverage this expanding diversity of data, we identify conserved patterns of family-level coexpression that better predict regulatory responses to perturbations. We demonstrate that family-level coexpression networks are more stable across evolutionary distances than traditional gene-level networks. Investigating these family-level relationships by predicting stress responses across 7 different pairs of species, we show that family-level comparisons accurately capture and predict robust patterns of regulatory conservation, improving predictions of perturbation by up to 700% between highly diverged species compared to gene-level comparisons. This work provides a simple and robust approach for making coexpression comparisons among complex genomes, bridging the gap between model and non-model species, and paving the way for revealing new insights into the evolution of regulatory networks.</description>
+    </item>
+    <item>
       <title>Synchronization in coherently and dissipatively coupled spinor polariton time crystals</title>
       <link>https://doi.org/10.1038/s41467-026-79765-2</link>
       <guid isPermaLink="false">10.1038/s41467-026-79765-2</guid>
@@ -191,6 +701,42 @@ Abstract: Abstract The spinor degree of freedom associated with exciton-polarito
 Journal: Nature Communications
 
 Abstract: Abstract Colon cancer (CC) arises at the intestinal mucosa, yet current vaccines predominantly elicit systemic rather than mucosal immunity. Oral vaccines can harness the extensive gut-associated lymphoid tissues to elicit mucosal immunity. However, oral adjuvants that simultaneously orchestrate mucosal and systemic immune responses remain lacking. Here we develop a naturally derived particulate adjuvant, the silk fibroin/sericin (SF/SS) complex, which activates both mucosal and systemic immunity. When incorporated into dendritic cell (DC)-targeting mulberry lipid nanoparticles that facilitate intestinal lymphatic transport after oral administration, SF/SS complexes activate DC innate immunity through TLR2 via MAPK and NF-κB pathways, promoting antigen-specific immune responses. Co-administration with tumour antigens promotes IgA⁺ plasma-cell homing to the colon and secretory IgA (sIgA) production. sIgA further binds gut microbiota, modulates bacterial compositions and metabolites, and enhances systemic antitumour surveillance, suppressing primary tumours and distant metastases. This oral vaccine provides a strategy for coordinated mucosal and systemic immunity against CC.</description>
+    </item>
+    <item>
+      <title>Custom-synthesized corannulene supramolecular dimer as a multifunctional interlayer for scalable n-i-p perovskite solar modules</title>
+      <link>https://doi.org/10.1038/s41467-026-80709-z</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80709-z</guid>
+
+      <dc:creator>Jiefeng Luo</dc:creator>
+      <dc:creator>Chao Wang</dc:creator>
+      <dc:creator>Enlong Hou</dc:creator>
+      <dc:creator>Hui Zhang</dc:creator>
+      <dc:creator>Mingwei An</dc:creator>
+      <dc:creator>Zuochang Chen</dc:creator>
+      <dc:creator>Xinjing Zhao</dc:creator>
+      <dc:creator>Yang Wang</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Jiefeng Luo, Chao Wang, Enlong Hou, Hui Zhang, Mingwei An, Zuochang Chen, Xinjing Zhao, Yang Wang, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Versatile mammalian genome editing with an engineered TnpB system for in vivo therapeutic rescue and multiplex gene-edited pigs</title>
+      <link>https://doi.org/10.1038/s41467-026-80589-3</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80589-3</guid>
+
+      <dc:creator>Zhiyong He</dc:creator>
+      <dc:creator>Jingyou Tan</dc:creator>
+      <dc:creator>Zhao Ma</dc:creator>
+      <dc:creator>Yongyue Wang</dc:creator>
+      <dc:creator>Pan Li</dc:creator>
+      <dc:creator>Honglin Huang</dc:creator>
+      <dc:creator>Zhaoyu Zhang</dc:creator>
+      <dc:creator>Yuyang Xie</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Zhiyong He, Jingyou Tan, Zhao Ma, Yongyue Wang, Pan Li, Honglin Huang, Zhaoyu Zhang, Yuyang Xie, et al.
+
+Journal: Nature Communications</description>
     </item>
     <item>
       <title>A zoning scheme for multiple environmental needs in a changing climate</title>
@@ -260,6 +806,24 @@ Journal: Nature Communications</description>
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12468
 
 Abstract: Abstract Understanding how biodiverse environments influence children’s health is critical for reducing allergies and related disorders. This cross-sectional study investigated how green schoolyards and associated bacteria relate to well-being and allergies in over 520 children across 37 Belgian schools. Using 16S rRNA gene amplicon sequencing of environmental and cheek skin microbiota, participatory environmental sampling, natural elements scoring, and questionnaires, we found context-dependent patterns in children from schools with green schoolyards: weak trends toward better well-being and clearer reductions in allergy symptoms, most evident in urban contexts. Rather than microbial diversity, these associations reflected specific schoolyard bacteria prevalent on children’s skin and negatively associated with allergy symptoms, including Bacillus , Microbacteriaceae, and Pseudomonas . These bacteria adhered to skin cells and showed immunomodulatory activity, including interleukin-10 induction. Their abundance correlated with schoolyard biodiversity and landscape type. Our work reveals how green schoolyards and associated bacteria may support children’s health and guide microbiome-informed greening interventions.</description>
+    </item>
+    <item>
+      <title>An ultrasound-driven biphasic stimulator based on acoustic gratings for biomedical applications</title>
+      <link>https://doi.org/10.1038/s41467-026-81256-3</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81256-3</guid>
+
+      <dc:creator>Tao Zhang</dc:creator>
+      <dc:creator>Yaqi Huang</dc:creator>
+      <dc:creator>Hongyu Ma</dc:creator>
+      <dc:creator>Zhen Wang</dc:creator>
+      <dc:creator>Jiang Liu</dc:creator>
+      <dc:creator>Yulong Chen</dc:creator>
+      <dc:creator>Zeqing Liu</dc:creator>
+      <dc:creator>Guoyi Yu</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Tao Zhang, Yaqi Huang, Hongyu Ma, Zhen Wang, Jiang Liu, Yulong Chen, Zeqing Liu, Guoyi Yu, et al.
+
+Journal: Nature Communications</description>
     </item>
     <item>
       <title>A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites</title>
@@ -366,22 +930,24 @@ Journal: Nature Communications</description>
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12390</description>
     </item>
     <item>
-      <title>Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators</title>
-      <link>https://doi.org/10.1038/s41467-026-80584-8</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80584-8</guid>
+      <title>Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration</title>
+      <link>https://doi.org/10.1038/s41467-026-80518-4</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80518-4</guid>
 
-      <dc:creator>Min Li</dc:creator>
-      <dc:creator>Yaowu Li</dc:creator>
-      <dc:creator>Shan Cong</dc:creator>
-      <dc:creator>Jing Zhang</dc:creator>
-      <dc:creator>Huifang Li</dc:creator>
-      <dc:creator>Taoyang Zhang</dc:creator>
-      <dc:creator>Dongmei Hu</dc:creator>
-      <dc:creator>Zhenzhong Yong</dc:creator>
+      <dc:creator>Maria-Teresa Mühlhofer</dc:creator>
+      <dc:creator>Sophie Robinson</dc:creator>
+      <dc:creator>Marvin Reich</dc:creator>
+      <dc:creator>Katrin Buschmann</dc:creator>
+      <dc:creator>Eline Wauters</dc:creator>
+      <dc:creator>Quirin Mühlhofer</dc:creator>
+      <dc:creator>Georg Werner</dc:creator>
+      <dc:creator>Andrea Ahles</dc:creator>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Min Li, Yaowu Li, Shan Cong, Jing Zhang, Huifang Li, Taoyang Zhang, Dongmei Hu, Zhenzhong Yong, et al.
+      <description>Authors: Maria-Teresa Mühlhofer, Sophie Robinson, Marvin Reich, Katrin Buschmann, Eline Wauters, Quirin Mühlhofer, Georg Werner, Andrea Ahles, et al.
 
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12546</description>
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12558
+
+Abstract: Abstract Loss-of-function mutations in the GRN gene locus are a major cause of frontotemporal lobar degeneration (FTLD) with TDP-43-positive inclusions. Progranulin (PGRN) loss leads to lysosomal dysfunction, microglial hyperactivation, and TDP-43 deposition, yet the underlying pathomechanisms remain elusive. Here, we demonstrate that PGRN slows the maturation and limits the proteolytic activity of the lysosomal protease legumain (LGMN). Accordingly, LGMN activity is strongly elevated in Grn knockout (ko) mice, in human induced pluripotent stem cell-derived GRN ko microglia (hiMGL), and in brain tissue of FTLD- GRN patients. Cell culture studies reveal enhanced cytoplasmic mature LGMN and TDP-43 processing. In line with these findings, AAV-mediated overexpression of LGMN in mouse brain promotes TDP-43 processing, aggregation of phosphorylated TDP-43, microglia activation, and motor deficits. As a result, plasma neurofilament light chain (NfL), a marker for neuronal loss, is elevated. Our findings identify LGMN as a link between PGRN deficiency and TDP-43 pathology in FTLD- GRN and suggest LGMN as a therapeutic target.</description>
     </item>
     <item>
       <title>Effective regulation of Ca2+-dependent resistance to Fusarium crown rot through lipid remodeling in wheat</title>
@@ -400,6 +966,42 @@ Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12546</des
       <description>Authors: Xingxuan Bai, Jia Chen, Zeting Liu, Jia Guo, Shuai Liu, Lefan Pu, Xuewei Cai, Peng Liu, et al.
 
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12419</description>
+    </item>
+    <item>
+      <title>Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators</title>
+      <link>https://doi.org/10.1038/s41467-026-80584-8</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80584-8</guid>
+
+      <dc:creator>Min Li</dc:creator>
+      <dc:creator>Yaowu Li</dc:creator>
+      <dc:creator>Shan Cong</dc:creator>
+      <dc:creator>Jing Zhang</dc:creator>
+      <dc:creator>Huifang Li</dc:creator>
+      <dc:creator>Taoyang Zhang</dc:creator>
+      <dc:creator>Dongmei Hu</dc:creator>
+      <dc:creator>Zhenzhong Yong</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Min Li, Yaowu Li, Shan Cong, Jing Zhang, Huifang Li, Taoyang Zhang, Dongmei Hu, Zhenzhong Yong, et al.
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12546</description>
+    </item>
+    <item>
+      <title>WNT/β-catenin signalling is required for human epiblast morphogenesis and affects metabolic programmes during implantation</title>
+      <link>https://doi.org/10.1038/s41467-026-80251-y</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80251-y</guid>
+
+      <dc:creator>Ashley Abel</dc:creator>
+      <dc:creator>Irem Beyza Uralcan</dc:creator>
+      <dc:creator>Blaine Harlan</dc:creator>
+      <dc:creator>Tyler Jensen</dc:creator>
+      <dc:creator>Tova M. Finkelstein</dc:creator>
+      <dc:creator>Dominica Cao</dc:creator>
+      <dc:creator>Goli Ardestani</dc:creator>
+      <dc:creator>Liangwen Zhong</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Ashley Abel, Irem Beyza Uralcan, Blaine Harlan, Tyler Jensen, Tova M. Finkelstein, Dominica Cao, Goli Ardestani, Liangwen Zhong, et al.
+
+Journal: Nature Communications</description>
     </item>
     <item>
       <title>Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants</title>
@@ -491,6 +1093,24 @@ Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12548</des
 Journal: Nature Communications</description>
     </item>
     <item>
+      <title>Genome-wide profiling of RNA 2’-O-methylation in neurons and identification of putative orphan snoRNA targets</title>
+      <link>https://doi.org/10.1038/s41467-026-80735-x</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80735-x</guid>
+
+      <dc:creator>Xuan Ye</dc:creator>
+      <dc:creator>Yaling Liu</dc:creator>
+      <dc:creator>Yinzhou Zhu</dc:creator>
+      <dc:creator>Sarah A. Alshawi</dc:creator>
+      <dc:creator>Sara Olson</dc:creator>
+      <dc:creator>Brittany A. Elliott</dc:creator>
+      <dc:creator>Christopher L. Holley</dc:creator>
+      <dc:creator>Jean-Denis Beaudoin</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Xuan Ye, Yaling Liu, Yinzhou Zhu, Sarah A. Alshawi, Sara Olson, Brittany A. Elliott, Christopher L. Holley, Jean-Denis Beaudoin, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
       <title>Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis</title>
       <link>https://doi.org/10.1038/s41467-026-80020-x</link>
       <guid isPermaLink="false">10.1038/s41467-026-80020-x</guid>
@@ -508,20 +1128,20 @@ Journal: Nature Communications</description>
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12453</description>
     </item>
     <item>
-      <title>Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries</title>
-      <link>https://doi.org/10.1038/s41467-026-81318-6</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81318-6</guid>
+      <title>Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection</title>
+      <link>https://doi.org/10.1038/s41467-026-80840-x</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80840-x</guid>
 
-      <dc:creator>Tao Feng</dc:creator>
-      <dc:creator>Zishuai Zhang</dc:creator>
-      <dc:creator>Yili Guo</dc:creator>
-      <dc:creator>Lin Wang</dc:creator>
-      <dc:creator>Kefeng Ouyang</dc:creator>
-      <dc:creator>Yanhong Yang</dc:creator>
-      <dc:creator>Shidong Li</dc:creator>
-      <dc:creator>Jun Fan</dc:creator>
+      <dc:creator>Qiyang Xiong</dc:creator>
+      <dc:creator>Shiyong Huang</dc:creator>
+      <dc:creator>Keizo Fujimoto</dc:creator>
+      <dc:creator>Zhigang Yuan</dc:creator>
+      <dc:creator>Yinan Liu</dc:creator>
+      <dc:creator>Kui Jiang</dc:creator>
+      <dc:creator>Honghong Wu</dc:creator>
+      <dc:creator>Lin Yu</dc:creator>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Tao Feng, Zishuai Zhang, Yili Guo, Lin Wang, Kefeng Ouyang, Yanhong Yang, Shidong Li, Jun Fan, et al.
+      <description>Authors: Qiyang Xiong, Shiyong Huang, Keizo Fujimoto, Zhigang Yuan, Yinan Liu, Kui Jiang, Honghong Wu, Lin Yu
 
 Journal: Nature Communications</description>
     </item>
@@ -544,6 +1164,24 @@ Journal: Nature Communications</description>
 Journal: Nature Communications</description>
     </item>
     <item>
+      <title>Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries</title>
+      <link>https://doi.org/10.1038/s41467-026-81318-6</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81318-6</guid>
+
+      <dc:creator>Tao Feng</dc:creator>
+      <dc:creator>Zishuai Zhang</dc:creator>
+      <dc:creator>Yili Guo</dc:creator>
+      <dc:creator>Lin Wang</dc:creator>
+      <dc:creator>Kefeng Ouyang</dc:creator>
+      <dc:creator>Yanhong Yang</dc:creator>
+      <dc:creator>Shidong Li</dc:creator>
+      <dc:creator>Jun Fan</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Tao Feng, Zishuai Zhang, Yili Guo, Lin Wang, Kefeng Ouyang, Yanhong Yang, Shidong Li, Jun Fan, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
       <title>Spectral insights into grain boundary self-diffusivity in polycrystals</title>
       <link>https://doi.org/10.1038/s41467-026-81328-4</link>
       <guid isPermaLink="false">10.1038/s41467-026-81328-4</guid>
@@ -553,6 +1191,79 @@ Journal: Nature Communications</description>
       <dc:creator>Christopher A. Schuh</dc:creator>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Authors: Xinyuan Song, Srikanth Patala, Christopher A. Schuh
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Antibody-mediated human coronavirus HKU1 neutralization by glycan receptor mimicry</title>
+      <link>https://doi.org/10.1038/s41467-026-81179-z</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81179-z</guid>
+
+      <dc:creator>Ziqi Feng</dc:creator>
+      <dc:creator>Nurgun Kose</dc:creator>
+      <dc:creator>Fernando R. Moreira</dc:creator>
+      <dc:creator>Anne L. M. Kimpel</dc:creator>
+      <dc:creator>Nathaniel S. Chapman</dc:creator>
+      <dc:creator>Nicholas J. Catanzaro</dc:creator>
+      <dc:creator>Jeffrey Copps</dc:creator>
+      <dc:creator>Naveenchandra Suryadevara</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Ziqi Feng, Nurgun Kose, Fernando R. Moreira, Anne L. M. Kimpel, Nathaniel S. Chapman, Nicholas J. Catanzaro, Jeffrey Copps, Naveenchandra Suryadevara, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract Entry of seasonal human coronavirus HKU1 (HCoV-HKU1) into host cells is facilitated by sequential binding to sialoglycans and transmembrane serine protease 2 (TMPRSS2) receptors. However, the neutralizing capacity of antibodies disrupting these receptor interactions has not been examined. Here, we describe the isolation and characterization of a human monoclonal antibody (mAb) HKU1-2 that recognizes the HCoV-HKU1 spike protein and exhibits dose-dependent neutralization of the virus. Epitope mapping and structural analysis reveal that HKU1-2 mAb targets the sialoglycan binding site in the N-terminal domain of the spike protein. A cryo-electron microscopy (cryo-EM) structure of the spike-Fab complex further demonstrates the ability of HKU1-2 to mimic sialic acid binding thereby effectively blocking sialoglycan receptor engagement. HKU1-2 binding is primarily mediated by CDRH3 recognition of N-terminal domain residues K80 and W89 that are known to be critical for sialic acid engagement. Overall, our results demonstrate antibody recognition and neutralization of HCoV-HKU1 by receptor mimicry.</description>
+    </item>
+    <item>
+      <title>RE-AIM evaluation of the Ghana Heart Initiative for hypertension and cardiovascular disease care</title>
+      <link>https://doi.org/10.1038/s41467-026-81266-1</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81266-1</guid>
+
+      <dc:creator>Manuela De Allegri</dc:creator>
+      <dc:creator>Kavita Singh</dc:creator>
+      <dc:creator>Elom Hillary Otchi</dc:creator>
+      <dc:creator>Emilia Asuquo Udofia</dc:creator>
+      <dc:creator>Valerie R. Louis</dc:creator>
+      <dc:creator>Isaac Adomako</dc:creator>
+      <dc:creator>Nana Ayegua Hagan Senadza</dc:creator>
+      <dc:creator>Afua Akowuah Owusu</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Manuela De Allegri, Kavita Singh, Elom Hillary Otchi, Emilia Asuquo Udofia, Valerie R. Louis, Isaac Adomako, Nana Ayegua Hagan Senadza, Afua Akowuah Owusu, et al.
+
+Journal: Nature Communications
+
+Abstract: Abstract Health-system constraints continue to limit hypertension and cardiovascular disease care in sub-Saharan Africa. The Ghana Heart Initiative, launched in 2019 in Greater Accra, is a multicomponent health-system strengthening program. We evaluate its early implementation using a mixed-methods, quasi-experimental design (propensity-score-weighted analyses) structured along the Reach, Effectiveness, Adoption, Implementation and Maintenance framework. We compare 41 intervention and 55 control facilities using facility assessments, provider and patient surveys, and qualitative interviews. Intervention facilities show greater provider confidence and more favourable patient-reported care processes, while adjusted blood-pressure control does not differ significantly between groups. Qualitative findings indicate strong national ownership and perceived value of training and equipment, alongside staff turnover, uneven use of digital guidance and call-center support, and persistent resource constraints. Overall, the initiative strengthens several dimensions of cardiovascular care delivery, although sustained scale-up will require continued health-system investment. Study Registration : RIDIE-STUDY-ID-6375e5614fd49.</description>
+    </item>
+    <item>
+      <title>Maternal MAPK/Erk signaling regulates embryonic dorsal organizer formation in zebrafish</title>
+      <link>https://doi.org/10.1038/s41467-026-80428-5</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80428-5</guid>
+
+      <dc:creator>Tong Lv</dc:creator>
+      <dc:creator>Yaping Meng</dc:creator>
+      <dc:creator>Jing Chen</dc:creator>
+      <dc:creator>Fangjie Cao</dc:creator>
+      <dc:creator>Yaqi Li</dc:creator>
+      <dc:creator>Shunji Jia</dc:creator>
+      <dc:creator>Weimin Shen</dc:creator>
+      <dc:creator>Xiaotong Wu</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Tong Lv, Yaping Meng, Jing Chen, Fangjie Cao, Yaqi Li, Shunji Jia, Weimin Shen, Xiaotong Wu, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations</title>
+      <link>https://doi.org/10.1038/s41467-026-80672-9</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80672-9</guid>
+
+      <dc:creator>Wei Zhou</dc:creator>
+      <dc:creator>Xiaohui Cui</dc:creator>
+      <dc:creator>Bingyan Qiao</dc:creator>
+      <dc:creator>Sile Wang</dc:creator>
+      <dc:creator>Yanchao Bi</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Wei Zhou, Xiaohui Cui, Bingyan Qiao, Sile Wang, Yanchao Bi
 
 Journal: Nature Communications</description>
     </item>
@@ -647,6 +1358,24 @@ Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12410</des
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12266
 
 Abstract: Abstract Multiple sclerosis (MS) is strongly linked to Epstein-Barr Virus (EBV) infection, yet how antiviral immunity contributes to disease pathogenesis remains unclear. Here, we delineate EBV-specific CD8 + T cell responses at antigen and single-cell resolution in treatment-naïve people with MS. Using antigen-resolved single-cell transcriptomics and paired TCR profiling, we identify a selective expansion of CD8 + T cells directed to EBV-encoded latent antigens, including EBNA3A and EBNA1. These antigen-specific T cells display enhanced cytotoxicity, a distinct T cell receptor repertoire, and, upon engagement with autologous EBV-transformed B cells, adopt a type I interferon-dominated transcriptional state. Most importantly, these MS-specific transcriptional signatures correlate with high EBNA1 IgG levels and exhibit shared genetic architecture with MS susceptibility genes, supported by enrichment in MS and EBV genome-wise association studies and brain-derived expression quantitative trait loci datasets. Thus, our findings reframe EBV-specific immunity in MS as a state of antigen-specific dysregulation and implicate aberrant surveillance of latently infected B cells as a central pathogenic mechanism, uncovering latent EBV-specific CD8⁺ T cells as targets for therapeutic intervention.</description>
+    </item>
+    <item>
+      <title>Gap-intercalated contacts enable high-gain two-dimensional analog transistors</title>
+      <link>https://doi.org/10.1038/s41467-026-81301-1</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81301-1</guid>
+
+      <dc:creator>Zhihong Cao</dc:creator>
+      <dc:creator>Huihui Yu</dc:creator>
+      <dc:creator>Yanzhe Zhang</dc:creator>
+      <dc:creator>Shucao Lu</dc:creator>
+      <dc:creator>Jinsen Shang</dc:creator>
+      <dc:creator>Hang Zhao</dc:creator>
+      <dc:creator>Xiaofu Wei</dc:creator>
+      <dc:creator>Jiankun Xiao</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Zhihong Cao, Huihui Yu, Yanzhe Zhang, Shucao Lu, Jinsen Shang, Hang Zhao, Xiaofu Wei, Jiankun Xiao, et al.
+
+Journal: Nature Communications</description>
     </item>
     <item>
       <title>Synergistic catalysis enables chemoselective asymmetric carbene N–H insertion of functionalized anilines</title>
@@ -761,6 +1490,35 @@ Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12389
 Abstract: Abstract A central question in protein synthesis-dependent synaptic plasticity is how translation of neuronal mRNAs is dynamically regulated in time and space. Here, we develop Opto-CLIP, integrating optogenetic stimulation with cell-type-specific crosslinking immunoprecipitation (CLIP) of the RNA binding protein, FMRP, in CA1 neurons to define activity-dependent RNA regulation. Following patterned neuronal activation, we identify dynamic changes in FMRP-mediated RNA regulation at minute-scale resolution. Within five minutes, FMRP is released from synaptic function-related transcripts, accompanied by increased ribosome association. By 30 minutes, FMRP dissociates from transcripts encoding nuclear factors, also accompanied by increased ribosome association. At this stage, despite a marked reduction in protein levels, FMRP selectively reassociates with transcripts involved in synaptic functions, coincident with reduced ribosome association. These coordinated shifts define a biphasic program of FMRP neuronal function that couples rapid and delayed regulation of transcripts associated with synaptic and nuclear functions, respectively, providing a mechanistic framework for understanding activity-dependent RNA regulation and its disruption in Fragile X syndrome.</description>
     </item>
     <item>
+      <title>Structural and evolutionary insights into FcαμR recognition of polymeric immunoglobulins</title>
+      <link>https://doi.org/10.1038/s41467-026-81373-z</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81373-z</guid>
+
+      <dc:creator>Mai Zhang</dc:creator>
+      <dc:creator>Ruixue Zhang</dc:creator>
+      <dc:creator>Yuxin Wang</dc:creator>
+      <dc:creator>Junyu Xiao</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Mai Zhang, Ruixue Zhang, Yuxin Wang, Junyu Xiao
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture</title>
+      <link>https://doi.org/10.1038/s41467-026-80780-6</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80780-6</guid>
+
+      <dc:creator>Qingshuo Li</dc:creator>
+      <dc:creator>Bincheng Xu</dc:creator>
+      <dc:creator>Yahui Li</dc:creator>
+      <dc:creator>Jinli Fan</dc:creator>
+      <dc:creator>Ying Wang</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Qingshuo Li, Bincheng Xu, Yahui Li, Jinli Fan, Ying Wang
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
       <title>Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein</title>
       <link>https://doi.org/10.1038/s41467-026-78750-z</link>
       <guid isPermaLink="false">10.1038/s41467-026-78750-z</guid>
@@ -779,17 +1537,20 @@ Abstract: Abstract A central question in protein synthesis-dependent synaptic pl
 Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12545</description>
     </item>
     <item>
-      <title>Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture</title>
-      <link>https://doi.org/10.1038/s41467-026-80780-6</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80780-6</guid>
+      <title>Rheb trafficking along the endosome-to-lysosome network mediates Group I mGluR activation of mTORC1 in neuronal dendrites</title>
+      <link>https://doi.org/10.1038/s41467-026-81171-7</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81171-7</guid>
 
-      <dc:creator>Qingshuo Li</dc:creator>
-      <dc:creator>Bincheng Xu</dc:creator>
-      <dc:creator>Yahui Li</dc:creator>
-      <dc:creator>Jinli Fan</dc:creator>
-      <dc:creator>Ying Wang</dc:creator>
+      <dc:creator>Alexander J. Platero</dc:creator>
+      <dc:creator>Alex Maya-Romero</dc:creator>
+      <dc:creator>Shuo Li</dc:creator>
+      <dc:creator>Kyungdo Kim</dc:creator>
+      <dc:creator>Snehal Raskar</dc:creator>
+      <dc:creator>Santosh Renuse</dc:creator>
+      <dc:creator>Chan Hyun Na</dc:creator>
+      <dc:creator>Shigeki Watanabe</dc:creator>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Qingshuo Li, Bincheng Xu, Yahui Li, Jinli Fan, Ying Wang
+      <description>Authors: Alexander J. Platero, Alex Maya-Romero, Shuo Li, Kyungdo Kim, Snehal Raskar, Santosh Renuse, Chan Hyun Na, Shigeki Watanabe, et al.
 
 Journal: Nature Communications</description>
     </item>
@@ -825,24 +1586,6 @@ Journal: Nature Communications</description>
 Journal: Nature Communications</description>
     </item>
     <item>
-      <title>PI(4,5)P2-dependence of GABAA receptor channel function revealed by optogenetic manipulation of a binding site</title>
-      <link>https://doi.org/10.1038/s41467-026-80407-w</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80407-w</guid>
-
-      <dc:creator>Risa Mori-Kreiner</dc:creator>
-      <dc:creator>Rizki Tsari Andriani</dc:creator>
-      <dc:creator>Tobias Strasdeit</dc:creator>
-      <dc:creator>Junxian Zhou</dc:creator>
-      <dc:creator>Naoyuki Miyashita</dc:creator>
-      <dc:creator>Yasushige Yonezawa</dc:creator>
-      <dc:creator>Takafumi Kawai</dc:creator>
-      <dc:creator>Nikolaj Klöcker</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Risa Mori-Kreiner, Rizki Tsari Andriani, Tobias Strasdeit, Junxian Zhou, Naoyuki Miyashita, Yasushige Yonezawa, Takafumi Kawai, Nikolaj Klöcker, et al.
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12415</description>
-    </item>
-    <item>
       <title>Comprehensive analysis of complete Asian wild boar genome provides insight into domestication</title>
       <link>https://doi.org/10.1038/s41467-026-80718-y</link>
       <guid isPermaLink="false">10.1038/s41467-026-80718-y</guid>
@@ -859,6 +1602,42 @@ Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12415</des
       <description>Authors: Peng-Xiang Xue, Cheng-Wan Zha, Ya-Biao Luo, Ning Huang, Feng-Hua Lv, Xue-Yan Zhao, Fan Yang, Shu-Min Zhang, et al.
 
 Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>A disordered region of human poly(A) polymerase plays a key role in the selection of mRNA polyadenylation sites</title>
+      <link>https://doi.org/10.1038/s41467-026-81293-y</link>
+      <guid isPermaLink="false">10.1038/s41467-026-81293-y</guid>
+
+      <dc:creator>Marah Saad</dc:creator>
+      <dc:creator>Elise Delaforge</dc:creator>
+      <dc:creator>Abby L. Manning</dc:creator>
+      <dc:creator>Guillaume Hoffmann</dc:creator>
+      <dc:creator>Aiswarya Balakrishnan</dc:creator>
+      <dc:creator>Francesco S. Ielasi</dc:creator>
+      <dc:creator>Kai-Lieh Huang</dc:creator>
+      <dc:creator>Luciano G. Dolce</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Marah Saad, Elise Delaforge, Abby L. Manning, Guillaume Hoffmann, Aiswarya Balakrishnan, Francesco S. Ielasi, Kai-Lieh Huang, Luciano G. Dolce, et al.
+
+Journal: Nature Communications</description>
+    </item>
+    <item>
+      <title>PI(4,5)P2-dependence of GABAA receptor channel function revealed by optogenetic manipulation of a binding site</title>
+      <link>https://doi.org/10.1038/s41467-026-80407-w</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80407-w</guid>
+
+      <dc:creator>Risa Mori-Kreiner</dc:creator>
+      <dc:creator>Rizki Tsari Andriani</dc:creator>
+      <dc:creator>Tobias Strasdeit</dc:creator>
+      <dc:creator>Junxian Zhou</dc:creator>
+      <dc:creator>Naoyuki Miyashita</dc:creator>
+      <dc:creator>Yasushige Yonezawa</dc:creator>
+      <dc:creator>Takafumi Kawai</dc:creator>
+      <dc:creator>Nikolaj Klöcker</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Risa Mori-Kreiner, Rizki Tsari Andriani, Tobias Strasdeit, Junxian Zhou, Naoyuki Miyashita, Yasushige Yonezawa, Takafumi Kawai, Nikolaj Klöcker, et al.
+
+Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12415</description>
     </item>
     <item>
       <title>Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage</title>
@@ -932,6 +1711,24 @@ Journal: Nature Communications</description>
 Journal: Nature Communications</description>
     </item>
     <item>
+      <title>Catalytic Z-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation</title>
+      <link>https://doi.org/10.1038/s41467-026-80847-4</link>
+      <guid isPermaLink="false">10.1038/s41467-026-80847-4</guid>
+
+      <dc:creator>Yiwen Guan</dc:creator>
+      <dc:creator>Xinyu Tan</dc:creator>
+      <dc:creator>Haowen Shi</dc:creator>
+      <dc:creator>Shengjie Jiang</dc:creator>
+      <dc:creator>Gen Luo</dc:creator>
+      <dc:creator>Xin Xu</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Authors: Yiwen Guan, Xinyu Tan, Haowen Shi, Shengjie Jiang, Gen Luo, Xin Xu
+
+Journal: Nature Communications
+
+Abstract: Abstract Selective semi-hydrogenation of alkynes serves as a pivotal method for alkene synthesis, but challenges persist in precise control over diastereoselectivity and eradication of parasitic side reactions. Here, we synthesize a series of rare-earth phosphinite complexes Cp* 2 REOP(NRCH 2 ) 2 (RE = Sc, Y; Cp* = C 5 Me 5 ; R = Me, t Bu), which are capable of activating H 2 reversibly. Among them, the scandium complex is proved to be an efficient catalyst for Z -selective semi-hydrogenation of alkynes with H 2 under mild conditions. This system accommodates excellent chemo- and stereoselectivity, as well as broad substrate scope. Remarkably, terminal alkynes undergo tandem dimerization/semi-hydrogenation process to afford Z −1,3-dienes, providing a straightforward route to stereodefined dienes. Experimental and computational investigations corroborate a cooperative mechanism, involving Sc/P-facilitated H 2 activation followed by a concerted hydride and proton transfer process, which differs from the prevailing σ -bond metathesis mechanism. This work not only establishes a robust platform for selective semi-hydrogenation, but also unveils a new mechanistic approach to rare-earth catalysis.</description>
+    </item>
+    <item>
       <title>Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women</title>
       <link>https://doi.org/10.1038/s41467-026-80490-z</link>
       <guid isPermaLink="false">10.1038/s41467-026-80490-z</guid>
@@ -950,24 +1747,6 @@ Journal: Nature Communications</description>
 Journal: Nature Communications
 
 Abstract: Abstract Maternal immune recognition of fetal extravillous trophoblasts is essential for placental development. This interaction is modulated by maternal natural killer cells expressing KIRs that bind HLA-C. KIRs and HLA-C are polymorphic, and KIRs display diversity in gene content and copy number. The KIR-A haplotype, which encodes two inhibitory and one activating receptor for HLA-C, is common to all populations. Women homozygous for the KIR-A haplotype have the greatest risk of developing preeclampsia, but studies focusing on non-African populations have been unable to identify the causative risk alleles. Here, we sequence maternal KIRs and maternal and fetal HLA-C, in a case-control study of 874 preeclamptic and 1,192 normotensive pregnancies in Uganda, where preeclampsia incidence is high. We localize preeclampsia risk to the two inhibitory KIRs specific for HLA-C. KIR2DL1*00302 and KIR2DL3*00101 are more frequent in preeclamptic pregnancies and confer greatest risk in homozygous mothers. Preeclampsia risk increases when maternal inhibitory KIRs are paired with their cognate fetal ligands. By contrast, the number of maternal activating KIRs specific for HLA-C positively correlates with protection from preeclampsia. We also identify an independent association with preeclampsia when maternal and fetal HLA-C allotypes are mismatched. These findings show allele-specific KIR-HLA effects that influence preeclampsia risk.</description>
-    </item>
-    <item>
-      <title>Catalytic Z-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation</title>
-      <link>https://doi.org/10.1038/s41467-026-80847-4</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80847-4</guid>
-
-      <dc:creator>Yiwen Guan</dc:creator>
-      <dc:creator>Xinyu Tan</dc:creator>
-      <dc:creator>Haowen Shi</dc:creator>
-      <dc:creator>Shengjie Jiang</dc:creator>
-      <dc:creator>Gen Luo</dc:creator>
-      <dc:creator>Xin Xu</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Yiwen Guan, Xinyu Tan, Haowen Shi, Shengjie Jiang, Gen Luo, Xin Xu
-
-Journal: Nature Communications
-
-Abstract: Abstract Selective semi-hydrogenation of alkynes serves as a pivotal method for alkene synthesis, but challenges persist in precise control over diastereoselectivity and eradication of parasitic side reactions. Here, we synthesize a series of rare-earth phosphinite complexes Cp* 2 REOP(NRCH 2 ) 2 (RE = Sc, Y; Cp* = C 5 Me 5 ; R = Me, t Bu), which are capable of activating H 2 reversibly. Among them, the scandium complex is proved to be an efficient catalyst for Z -selective semi-hydrogenation of alkynes with H 2 under mild conditions. This system accommodates excellent chemo- and stereoselectivity, as well as broad substrate scope. Remarkably, terminal alkynes undergo tandem dimerization/semi-hydrogenation process to afford Z −1,3-dienes, providing a straightforward route to stereodefined dienes. Experimental and computational investigations corroborate a cooperative mechanism, involving Sc/P-facilitated H 2 activation followed by a concerted hydride and proton transfer process, which differs from the prevailing σ -bond metathesis mechanism. This work not only establishes a robust platform for selective semi-hydrogenation, but also unveils a new mechanistic approach to rare-earth catalysis.</description>
     </item>
     <item>
       <title>AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale</title>
@@ -1002,800 +1781,6 @@ Journal: Nature Communications</description>
       <dc:creator>Zheng Wang</dc:creator>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <description>Authors: Dan Wang, Liqin Hu, Yuhang Li, Weiting Li, Tengfeng Yan, Hongxin Shu, Qin Zhang, Zheng Wang
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink</title>
-      <link>https://doi.org/10.1038/s41467-026-80697-0</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80697-0</guid>
-
-      <dc:creator>Jarel Elgin Tolentino</dc:creator>
-      <dc:creator>Victoria A. Jefferson</dc:creator>
-      <dc:creator>Nicholas J. Catanzaro</dc:creator>
-      <dc:creator>Shusuke Kawakubo</dc:creator>
-      <dc:creator>Anfal Abdelgadir</dc:creator>
-      <dc:creator>Ralph S. Baric</dc:creator>
-      <dc:creator>Michael Letko</dc:creator>
-      <dc:creator>Spyros Lytras</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jarel Elgin Tolentino, Victoria A. Jefferson, Nicholas J. Catanzaro, Shusuke Kawakubo, Anfal Abdelgadir, Ralph S. Baric, Michael Letko, Spyros Lytras, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology</title>
-      <link>https://doi.org/10.1038/s41467-026-81268-z</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81268-z</guid>
-
-      <dc:creator>Hao Wang</dc:creator>
-      <dc:creator>Yao-Qi Yan</dc:creator>
-      <dc:creator>Chao Huang</dc:creator>
-      <dc:creator>Shi-Tou Wu</dc:creator>
-      <dc:creator>Yue-Heng Yang</dc:creator>
-      <dc:creator>Lei Xu</dc:creator>
-      <dc:creator>Lie-Wen Xie</dc:creator>
-      <dc:creator>Jin-Hui Yang</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Hao Wang, Yao-Qi Yan, Chao Huang, Shi-Tou Wu, Yue-Heng Yang, Lei Xu, Lie-Wen Xie, Jin-Hui Yang
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides</title>
-      <link>https://doi.org/10.1038/s41467-026-80546-0</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80546-0</guid>
-
-      <dc:creator>Colin Stok</dc:creator>
-      <dc:creator>Diana O. Rios-Szwed</dc:creator>
-      <dc:creator>Hồ Mỹ Phúc Võ</dc:creator>
-      <dc:creator>Olga Murina</dc:creator>
-      <dc:creator>Paula L. Carroll</dc:creator>
-      <dc:creator>Andrea Leitch</dc:creator>
-      <dc:creator>Sirli Anniko</dc:creator>
-      <dc:creator>David A. Parry</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Colin Stok, Diana O. Rios-Szwed, Hồ Mỹ Phúc Võ, Olga Murina, Paula L. Carroll, Andrea Leitch, Sirli Anniko, David A. Parry, et al.
-
-Journal: Nature Communications
-
-Abstract: Abstract Ribonucleotides are frequently incorporated into the genome and are an important source of endogenous DNA damage linked to the cancer mutational signature ID4. Their removal by RNase H2-mediated ribonucleotide excision repair (RER) provides a first line of defence against genome instability. DNA damage is largely due to generation of non-ligatable blocked single-strand breaks (SSBs) by Topoisomerase 1 (TOP1) cleavage at embedded ribonucleotides. As SSBs can be converted to double-strand breaks (DSBs), both SSB and DSB repair pathways form additional layers of protection. To discover novel mechanisms protecting against ribonucleotides incorporated in DNA, we performed a genome-wide CRISPR screen in RER-deficient cells. Among the top hits were APEX2/APE2 and EXO1. We show that synthetic lethality between EXO1 and RER deficiency is independent from established EXO1 functions in DSB repair. We propose that EXO1 and APE2 act sequentially at TOP1-induced SSBs, with EXO1 generating a single-strand DNA (ssDNA) gap that promotes APE2-mediated processing of 3’-blocked ends, facilitated by its Zf-GRF ssDNA-binding domain. Together, our findings identify EXO1 as a key factor in the repair of endogenous ssDNA breaks at embedded ribonucleotides.</description>
-    </item>
-    <item>
-      <title>Direct visualisation of post-replication gap formation at the bacterial RRS</title>
-      <link>https://doi.org/10.1038/s41467-026-80596-4</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80596-4</guid>
-
-      <dc:creator>Nicholas Kusi-Appauh</dc:creator>
-      <dc:creator>Phuong Pham</dc:creator>
-      <dc:creator>Elise M. Wilkinson</dc:creator>
-      <dc:creator>Michael M. Cox</dc:creator>
-      <dc:creator>Jacob S. Lewis</dc:creator>
-      <dc:creator>Myron F. Goodman</dc:creator>
-      <dc:creator>Lisanne M. Spenkelink</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Nicholas Kusi-Appauh, Phuong Pham, Elise M. Wilkinson, Michael M. Cox, Jacob S. Lewis, Myron F. Goodman, Lisanne M. Spenkelink
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>MACE-MDP: a general dipole and polarizability model for organic molecules and materials</title>
-      <link>https://doi.org/10.1038/s41467-026-80460-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80460-5</guid>
-
-      <dc:creator>Nils Gönnheimer</dc:creator>
-      <dc:creator>Karsten Reuter</dc:creator>
-      <dc:creator>Venkat Kapil</dc:creator>
-      <dc:creator>Johannes T. Margraf</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Nils Gönnheimer, Karsten Reuter, Venkat Kapil, Johannes T. Margraf
-
-Journal: Nature Communications
-
-Abstract: Abstract Molecular electronic response properties, including dipole moments and polarizabilities, govern vibrational spectroscopy and interactions with electric fields, thereby providing important insight into structure, intermolecular interactions, and function. While first-principles evaluation of these properties carries substantial computational overhead, predicting them with machine learning remains challenging because large-scale training data spanning molecular and condensed-phase environments are scarce. In this work, we introduce SPICE- α , a dataset comprising over 1.8 million electric-field response calculations across molecular and condensed-phase environments, and MACE-MDP, a model trained to jointly predict molecular dipole moments and fully anisotropic polarizability tensors. MACE-MDP achieves first-principles accuracy at substantially reduced computational cost and exhibits transferability from small molecules and dimers to oligomers and molecular crystals, including accurate prediction of infrared and Raman spectra as well as reliable polymorph identification. This opens the door to high-throughput spectroscopic screening, accelerated molecular discovery, and rapid identification of crystal polymorphs in complex chemical environments.</description>
-    </item>
-    <item>
-      <title>Ultrasonically controlled hydrogen therapy of myocardial infarction via heterojunction-enhanced piezocatalysis</title>
-      <link>https://doi.org/10.1038/s41467-026-81262-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81262-5</guid>
-
-      <dc:creator>Chaojie Yu</dc:creator>
-      <dc:creator>Tao Wang</dc:creator>
-      <dc:creator>Ruimin Xue</dc:creator>
-      <dc:creator>Shibo Wang</dc:creator>
-      <dc:creator>Yanfang Zhu</dc:creator>
-      <dc:creator>Wanning Jin</dc:creator>
-      <dc:creator>Yajie Zhang</dc:creator>
-      <dc:creator>Tingting Hu</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Chaojie Yu, Tao Wang, Ruimin Xue, Shibo Wang, Yanfang Zhu, Wanning Jin, Yajie Zhang, Tingting Hu, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Molecular basis of glucosinolate binding and translocation in plant GTR1/NPF2.10</title>
-      <link>https://doi.org/10.1038/s41467-026-79936-1</link>
-      <guid isPermaLink="false">10.1038/s41467-026-79936-1</guid>
-
-      <dc:creator>Ga-Yeon Yoon</dc:creator>
-      <dc:creator>Uijin Kim</dc:creator>
-      <dc:creator>Christa Kanstrup</dc:creator>
-      <dc:creator>Andrea Pasquadibisceglie</dc:creator>
-      <dc:creator>Jonas Hyld Steffen</dc:creator>
-      <dc:creator>Victor de Prado Parralejo</dc:creator>
-      <dc:creator>Christoph Crocoll</dc:creator>
-      <dc:creator>Osman Mirza</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Ga-Yeon Yoon, Uijin Kim, Christa Kanstrup, Andrea Pasquadibisceglie, Jonas Hyld Steffen, Victor de Prado Parralejo, Christoph Crocoll, Osman Mirza, et al.
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12524
-
-Abstract: Abstract Plants rely on specialized metabolites as chemical defenses, and conversely, accumulation of defense molecules can compromise crop quality, underscoring the need to clarify how the distribution of such compounds is established. Although several transporter families have been implicated, the molecular basis of substrate recognition and translocation remains unclear. Here, we present three cryo-EM structures of a key member of the Nitrate and Peptide transporter Family (NPF), GTR1, which is essential for cellular import of glucosinolate (GLS) defense compounds in the Brassicales plant order. The structures capture distinct conformations consistent with an alternating-access mechanism to a vestibule between the N- and C-terminal bundles, with the latter remaining largely static. Combined with in vitro and in silico studies, we define the GLS-binding pocket and identify protonation events likely required for transport. These insights establish a framework for understanding the mechanistic principles and a foundation for dissecting substrate recognition of the NPF.</description>
-    </item>
-    <item>
-      <title>Genome sequencing and interspecies complementation tests uncover genetic bases of pigment pattern diversity in Danio fishes</title>
-      <link>https://doi.org/10.1038/s41467-026-81037-y</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81037-y</guid>
-
-      <dc:creator>Jianguo Lu</dc:creator>
-      <dc:creator>Marco Podobnik</dc:creator>
-      <dc:creator>Junrou Huang</dc:creator>
-      <dc:creator>Braedan M. McCluskey</dc:creator>
-      <dc:creator>Shane A. McCarthy</dc:creator>
-      <dc:creator>Jonathan Wood</dc:creator>
-      <dc:creator>Joanna Collins</dc:creator>
-      <dc:creator>James Torrance</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jianguo Lu, Marco Podobnik, Junrou Huang, Braedan M. McCluskey, Shane A. McCarthy, Jonathan Wood, Joanna Collins, James Torrance, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Structural change in the global maritime network 1880-2020</title>
-      <link>https://doi.org/10.1038/s41467-026-81236-7</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81236-7</guid>
-
-      <dc:creator>César Ducruet</dc:creator>
-      <dc:creator>Dimitrios Tsiotas</dc:creator>
-      <dc:creator>Bruno Marnot</dc:creator>
-      <dc:creator>Bárbara Polo-Martín</dc:creator>
-      <dc:creator>Hidekazu Itoh</dc:creator>
-      <dc:creator>Elyass Sayd</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: César Ducruet, Dimitrios Tsiotas, Bruno Marnot, Bárbara Polo-Martín, Hidekazu Itoh, Elyass Sayd
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons</title>
-      <link>https://doi.org/10.1038/s41467-026-80275-4</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80275-4</guid>
-
-      <dc:creator>Tyne L. M. McHugh</dc:creator>
-      <dc:creator>Nikola T. Markov</dc:creator>
-      <dc:creator>Joanna Bons</dc:creator>
-      <dc:creator>Long Wu</dc:creator>
-      <dc:creator>Carlos Galicia Aguirre</dc:creator>
-      <dc:creator>Brian Rossmiller</dc:creator>
-      <dc:creator>Cristian Geronimo-Olvera</dc:creator>
-      <dc:creator>Sally K. Mak</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Tyne L. M. McHugh, Nikola T. Markov, Joanna Bons, Long Wu, Carlos Galicia Aguirre, Brian Rossmiller, Cristian Geronimo-Olvera, Sally K. Mak, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Polymeric electron donor-acceptor complex-catalysis</title>
-      <link>https://doi.org/10.1038/s41467-026-80604-7</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80604-7</guid>
-
-      <dc:creator>Anthony J. Fernandes</dc:creator>
-      <dc:creator>Harry Lecomte</dc:creator>
-      <dc:creator>Michel G. Metzger</dc:creator>
-      <dc:creator>Quentin Ordan</dc:creator>
-      <dc:creator>Maximilian Horn</dc:creator>
-      <dc:creator>Natalie Banerji</dc:creator>
-      <dc:creator>K. N. Houk</dc:creator>
-      <dc:creator>Dmitry Katayev</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Anthony J. Fernandes, Harry Lecomte, Michel G. Metzger, Quentin Ordan, Maximilian Horn, Natalie Banerji, K. N. Houk, Dmitry Katayev
-
-Journal: Nature Communications
-
-Abstract: Abstract Electron donor–acceptor complexes enable photocatalyst-free access to reactive radical intermediates, yet their synthetic utility is often constrained by weak, highly substrate-dependent donor–acceptor interactions. We report a polymer-based electron donor–acceptor catalysis platform that overcomes these limitations by replacing small-molecule donors with a polymeric framework. Leveraging the intrinsic electron-rich character and optoelectronic properties of poly(vinyl)carbazole donor catalysts, together with the electron-deficient nature of the saccharin acceptor scaffold, the in situ generated electron donor–acceptor complex undergoes visible-light-induced charge transfer to form a radical ion pair. In this long-lived species, the radical cation is stabilized through charge delocalization and electron hopping along the polymer side chains, thereby unlocking reactivity beyond that accessible with conventional monomeric donors. Comprehensive mechanistic investigations, including NMR spectroscopy, UV-Vis absorption, transient absorption spectroscopy, X-ray diffraction, and Density Functional Theory calculations, support this mechanistic picture. The reaction exhibits high functional group tolerance and it is amenable to late-stage functionalization. This work establishes a general design principle for electron donor–acceptor photochemistry, in which reactivity is encoded at the material level via the polymeric donor architecture.</description>
-    </item>
-    <item>
-      <title>Meta-analysis reveals that phylogenetic constraints influence the conservative C:N:P stoichiometry of global forest ecosystems</title>
-      <link>https://doi.org/10.1038/s41467-026-80707-1</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80707-1</guid>
-
-      <dc:creator>Peng Zhang</dc:creator>
-      <dc:creator>Yibo Wu</dc:creator>
-      <dc:creator>Zhili Liu</dc:creator>
-      <dc:creator>Jordi Sardans</dc:creator>
-      <dc:creator>Guangze Jin</dc:creator>
-      <dc:creator>Josep Peñuelas</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Peng Zhang, Yibo Wu, Zhili Liu, Jordi Sardans, Guangze Jin, Josep Peñuelas
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.</title>
-      <link>https://doi.org/10.1038/s41467-026-81329-3</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81329-3</guid>
-
-      <dc:creator>Guanghu He</dc:creator>
-      <dc:creator>Hang Luo</dc:creator>
-      <dc:creator>Deng Hu</dc:creator>
-      <dc:creator>Yuan Liu</dc:creator>
-      <dc:creator>Yuting Wan</dc:creator>
-      <dc:creator>Xiaona Li</dc:creator>
-      <dc:creator>Min Zhong</dc:creator>
-      <dc:creator>Ru Guo</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Guanghu He, Hang Luo, Deng Hu, Yuan Liu, Yuting Wan, Xiaona Li, Min Zhong, Ru Guo, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Lewis acidity engineering on catalyst surfaces promotes electrochemical hydrogenation of α-H-free aromatic aldehydes</title>
-      <link>https://doi.org/10.1038/s41467-026-81307-9</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81307-9</guid>
-
-      <dc:creator>Wenfei Zhang</dc:creator>
-      <dc:creator>Lei Dong</dc:creator>
-      <dc:creator>Zhiwei Hu</dc:creator>
-      <dc:creator>Yin Wang</dc:creator>
-      <dc:creator>Chong Peng</dc:creator>
-      <dc:creator>Hongliang Jiang</dc:creator>
-      <dc:creator>Chunzhong Li</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Wenfei Zhang, Lei Dong, Zhiwei Hu, Yin Wang, Chong Peng, Hongliang Jiang, Chunzhong Li
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Longitudinal machine learning and snRNA-seq reveal stroke-specific behavioral and transcriptional signatures in mice</title>
-      <link>https://doi.org/10.1038/s41467-026-80964-0</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80964-0</guid>
-
-      <dc:creator>Atharv Panditrao</dc:creator>
-      <dc:creator>Vanessa W. Y. Kan</dc:creator>
-      <dc:creator>Ángel Cruz-Lociel</dc:creator>
-      <dc:creator>Kaili Gefen-Vlassopoulos</dc:creator>
-      <dc:creator>Maria del Mar Sanchez-Martin</dc:creator>
-      <dc:creator>Elsa Gonzalez-Cubero</dc:creator>
-      <dc:creator>Marta D’Ambra</dc:creator>
-      <dc:creator>Refugio J. Lara</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Atharv Panditrao, Vanessa W. Y. Kan, Ángel Cruz-Lociel, Kaili Gefen-Vlassopoulos, Maria del Mar Sanchez-Martin, Elsa Gonzalez-Cubero, Marta D’Ambra, Refugio J. Lara, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Behavioral state dynamically scales innate defense behavior through an antagonistic midbrain circuit</title>
-      <link>https://doi.org/10.1038/s41467-026-81239-4</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81239-4</guid>
-
-      <dc:creator>Jinxing Wei</dc:creator>
-      <dc:creator>Cuiyu Xiao</dc:creator>
-      <dc:creator>Guang-Wei Zhang</dc:creator>
-      <dc:creator>Can Tao</dc:creator>
-      <dc:creator>Haifu Li</dc:creator>
-      <dc:creator>Junxiang J. Huang</dc:creator>
-      <dc:creator>Yuan E. Zhang</dc:creator>
-      <dc:creator>Huizhong W. Tao</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Jinxing Wei, Cuiyu Xiao, Guang-Wei Zhang, Can Tao, Haifu Li, Junxiang J. Huang, Yuan E. Zhang, Huizhong W. Tao, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>A framework for assessing distributive justice and fairness in energy systems</title>
-      <link>https://doi.org/10.1038/s41467-026-80113-7</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80113-7</guid>
-
-      <dc:creator>Benoit Couraud</dc:creator>
-      <dc:creator>Valentin Robu</dc:creator>
-      <dc:creator>Erwin Franquet</dc:creator>
-      <dc:creator>Merlinda Andoni</dc:creator>
-      <dc:creator>Ümit Cali</dc:creator>
-      <dc:creator>Zoya Pourmirza</dc:creator>
-      <dc:creator>Ahmad Taha</dc:creator>
-      <dc:creator>Si Chen</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Benoit Couraud, Valentin Robu, Erwin Franquet, Merlinda Andoni, Ümit Cali, Zoya Pourmirza, Ahmad Taha, Si Chen, et al.
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12553
-
-Abstract: Abstract Ensuring that the costs and benefits of the energy transition are allocated fairly across society is a key challenge for energy system design. This paper introduces a framework to assess distributive justice in energy systems, combining a methodological structure with quantitative indices. The framework is applied to several energy systems and market solutions, including dynamic retail tariffs, local energy markets, residential flexibility schemes, wholesale electricity markets, and international financial flows supporting clean energy. For each case, the framework evaluates how the resulting outcomes align with fairness principles, including equality, equity, contribution-based fairness, and utilitarian fairness. Results show that egalitarian outcomes are promoted by national pricing, retail fixed tariffs, and water-filling allocation mechanisms in wholesale, retail, and local energy markets, respectively. In contrast, equity can be improved through flexibility schemes in areas where renewable generation coincides with higher levels of deprivation. Finally, we discuss how solutions across cyber-physical social energy systems can support distributive energy justice outcomes.</description>
-    </item>
-    <item>
-      <title>Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility</title>
-      <link>https://doi.org/10.1038/s41467-026-80814-z</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80814-z</guid>
-
-      <dc:creator>Xin Cheng</dc:creator>
-      <dc:creator>Wenjie Liu</dc:creator>
-      <dc:creator>Yiqing Niu</dc:creator>
-      <dc:creator>Deao Xu</dc:creator>
-      <dc:creator>Hai Qian</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Xin Cheng, Wenjie Liu, Yiqing Niu, Deao Xu, Hai Qian
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election</title>
-      <link>https://doi.org/10.1038/s41467-026-80223-2</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80223-2</guid>
-
-      <dc:creator>Ross Dahlke</dc:creator>
-      <dc:creator>Ryan C. Moore</dc:creator>
-      <dc:creator>Jeffrey T. Hancock</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Ross Dahlke, Ryan C. Moore, Jeffrey T. Hancock
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Hydrothermal mobilization of marine dissolved black carbon from deep subsurface sediments</title>
-      <link>https://doi.org/10.1038/s41467-026-80858-1</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80858-1</guid>
-
-      <dc:creator>Melina Knoke</dc:creator>
-      <dc:creator>Thorsten Dittmar</dc:creator>
-      <dc:creator>Jutta Niggemann</dc:creator>
-      <dc:creator>Sasha Wagner</dc:creator>
-      <dc:creator>Oliver Förster</dc:creator>
-      <dc:creator>Ahlyia J. Leclerc</dc:creator>
-      <dc:creator>Andreas Teske</dc:creator>
-      <dc:creator>Michael Seidel</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Melina Knoke, Thorsten Dittmar, Jutta Niggemann, Sasha Wagner, Oliver Förster, Ahlyia J. Leclerc, Andreas Teske, Michael Seidel
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12547
-
-Abstract: Abstract The ocean contains ~15 Pg C of recalcitrant dissolved black carbon (DBC), largely attributed to terrestrial combustion. Yet contrasting stable carbon isotope signatures of marine and riverine DBC suggest additional sources. Hydrothermal systems may contribute to this pool, but DBC formation and mobilization remain poorly understood. Here we show that hydrothermal alteration of organic-rich Guaymas Basin sediments is associated with thermogenic DBC of marine isotopic signature (average δ¹³C ~ −23.6 ‰), and its mobilization into porewaters. Concentration and molecular profiles down to 330 m below seafloor indicate post-depositional transformation and fluid-mediated DBC export, while bottom-water concentrations above an active vent field were elevated ( &amp;gt; 1.4 µM) relative to Pacific Ocean values. Heating experiments with terrestrial and marine DOM revealed temperature-dependent changes in condensed aromatics consistent with the environmental patterns. Our findings provide direct evidence for a marine thermogenic pathway contributing to the oceanic DBC pool, establishing a mechanistic link between petrogenesis, hydrothermal circulation, and DBC export. Flux scaling supports the plausibility of hydrothermal systems contributing to deep-oceanic DBC alongside other marine and terrestrial sources.</description>
-    </item>
-    <item>
-      <title>Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning</title>
-      <link>https://doi.org/10.1038/s41467-026-81005-6</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81005-6</guid>
-
-      <dc:creator>Carlos Sanchez-Higueras</dc:creator>
-      <dc:creator>Shaoxun Liu</dc:creator>
-      <dc:creator>Melanie Weilert</dc:creator>
-      <dc:creator>Julia Zeitlinger</dc:creator>
-      <dc:creator>Harmen J. Bussemaker</dc:creator>
-      <dc:creator>James C-G Hombría</dc:creator>
-      <dc:creator>Richard S. Mann</dc:creator>
-      <dc:creator>Matthew C. Gibson</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Carlos Sanchez-Higueras, Shaoxun Liu, Melanie Weilert, Julia Zeitlinger, Harmen J. Bussemaker, James C-G Hombría, Richard S. Mann, Matthew C. Gibson
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Mechanical control of tissue growth during limb regeneration</title>
-      <link>https://doi.org/10.1038/s41467-026-80154-y</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80154-y</guid>
-
-      <dc:creator>Sandra Edwards-Jorquera</dc:creator>
-      <dc:creator>Alberto Ceccarelli</dc:creator>
-      <dc:creator>Raimund Schlüßler</dc:creator>
-      <dc:creator>Kerstin Brandt</dc:creator>
-      <dc:creator>Nivedha Murali Shankar</dc:creator>
-      <dc:creator>Angela Muñoz Ovalle</dc:creator>
-      <dc:creator>Kyle Gentleman</dc:creator>
-      <dc:creator>Uwe Freudenberg</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Sandra Edwards-Jorquera, Alberto Ceccarelli, Raimund Schlüßler, Kerstin Brandt, Nivedha Murali Shankar, Angela Muñoz Ovalle, Kyle Gentleman, Uwe Freudenberg, et al.
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12521
-
-Abstract: Abstract Axolotls restore full limbs, regardless of the amputation site. However, the regeneration rate differs according to the proximo-distal (PD) amputation point, resulting in equivalent regeneration times. Here, we mathematically describe tissue growth and predict parameters of regenerating limbs amputated at different PD locations. We show a linear correlation between the modeled tissue doubling time and the amputation site, which agrees with the experimentally observed higher proportion of cells in S-phase in proximal blastemas. Standard indentation and in vivo optical techniques showed that distal blastemas are stiffer. Accordingly, we demonstrate that axolotl cells decrease their proliferation with increased extracellular matrix stiffness in vitro. The mechanotransducers YAP/TAZ peak their activity in proximal blastemas, as indicated by in vivo activity reporter assessment and target gene expression. Our findings show a mechanical dependence for the positional regulation of cell proliferation during axolotl limb regeneration, where YAP/TAZ likely plays a role in the mechanotransduction mechanism.</description>
-    </item>
-    <item>
-      <title>Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1</title>
-      <link>https://doi.org/10.1038/s41467-026-80752-w</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80752-w</guid>
-
-      <dc:creator>Alexander Kiepas</dc:creator>
-      <dc:creator>Emma S. Buxton</dc:creator>
-      <dc:creator>Wakako Endo</dc:creator>
-      <dc:creator>Kirsten E. Overdahl</dc:creator>
-      <dc:creator>Yan Wang</dc:creator>
-      <dc:creator>Andrew D. Doyle</dc:creator>
-      <dc:creator>Alan K. Jarmusch</dc:creator>
-      <dc:creator>Rei Sekiguchi</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Alexander Kiepas, Emma S. Buxton, Wakako Endo, Kirsten E. Overdahl, Yan Wang, Andrew D. Doyle, Alan K. Jarmusch, Rei Sekiguchi, et al.
-
-Journal: Nature Communications
-
-Abstract: Abstract Cell migration is an energy-intensive process regulated by physical cues from the microenvironment. Here we demonstrate that extracellular fluid viscosity induces metabolic reprogramming by increasing amino acid uptake through LAT1, leading to enhanced mTORC1 signaling, mitochondrial energetics, ATP production, cytoskeleton remodeling, and faster cell migration. Leucine, cysteine and serine enhance cell migration speed through an amino acid sensing mechanism mediated by GATOR1, Ragulator and Rheb, rather than glucose. Physiological viscosity (5.5 cP) enhances mitochondrial membrane potential remarkably rapidly within 2 minutes prior to significant changes in cytoskeleton organization. In fact, actin polymerization and AMPK signaling are dispensable for increasing mitochondrial energetics. Extensive metabolic reprogramming occurs within 48 hours, underscoring the importance of this often-overlooked physical parameter. Our findings have important implications for understanding cell migration under more physiological conditions than conventional in vitro cultures characterized by low viscosity and glucose dependence.</description>
-    </item>
-    <item>
-      <title>Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure</title>
-      <link>https://doi.org/10.1038/s41467-026-81238-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81238-5</guid>
-
-      <dc:creator>Chaochao Wei</dc:creator>
-      <dc:creator>Jiayue Peng</dc:creator>
-      <dc:creator>Tianyu Lei</dc:creator>
-      <dc:creator>Bingkun Hu</dc:creator>
-      <dc:creator>Ranhao Wu</dc:creator>
-      <dc:creator>Pengwen Xiong</dc:creator>
-      <dc:creator>Ben Xu</dc:creator>
-      <dc:creator>Ze Chen</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Chaochao Wei, Jiayue Peng, Tianyu Lei, Bingkun Hu, Ranhao Wu, Pengwen Xiong, Ben Xu, Ze Chen, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms</title>
-      <link>https://doi.org/10.1038/s41467-026-80566-w</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80566-w</guid>
-
-      <dc:creator>Haechan Park</dc:creator>
-      <dc:creator>Donghyung Shin</dc:creator>
-      <dc:creator>Hyegyeong Hwang</dc:creator>
-      <dc:creator>Kihyun Sim</dc:creator>
-      <dc:creator>Minji Kim</dc:creator>
-      <dc:creator>Yerin Kim</dc:creator>
-      <dc:creator>Jihyeon Jang</dc:creator>
-      <dc:creator>Jiwoo Kim</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Haechan Park, Donghyung Shin, Hyegyeong Hwang, Kihyun Sim, Minji Kim, Yerin Kim, Jihyeon Jang, Jiwoo Kim, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination</title>
-      <link>https://doi.org/10.1038/s41467-026-80998-4</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80998-4</guid>
-
-      <dc:creator>Minghao Fan</dc:creator>
-      <dc:creator>Conghui Wang</dc:creator>
-      <dc:creator>Zhuoya Fang</dc:creator>
-      <dc:creator>Junjun Pei</dc:creator>
-      <dc:creator>Shenglian Luo</dc:creator>
-      <dc:creator>Kai Yin</dc:creator>
-      <dc:creator>Jinming Luo</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Minghao Fan, Conghui Wang, Zhuoya Fang, Junjun Pei, Shenglian Luo, Kai Yin, Jinming Luo
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly</title>
-      <link>https://doi.org/10.1038/s41467-026-80068-9</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80068-9</guid>
-
-      <dc:creator>Yifei Wan</dc:creator>
-      <dc:creator>Zixiang Wei</dc:creator>
-      <dc:creator>Fu Zhou</dc:creator>
-      <dc:creator>Nan Yang</dc:creator>
-      <dc:creator>Na Li</dc:creator>
-      <dc:creator>Fuqiang Zhang</dc:creator>
-      <dc:creator>Xiaochen Dong</dc:creator>
-      <dc:creator>Leilei Tian</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Yifei Wan, Zixiang Wei, Fu Zhou, Nan Yang, Na Li, Fuqiang Zhang, Xiaochen Dong, Leilei Tian, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength</title>
-      <link>https://doi.org/10.1038/s41467-026-80714-2</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80714-2</guid>
-
-      <dc:creator>Zixin Yang</dc:creator>
-      <dc:creator>Xueyu Wang</dc:creator>
-      <dc:creator>Shan Wang</dc:creator>
-      <dc:creator>Zhirui He</dc:creator>
-      <dc:creator>Weiwei Tan</dc:creator>
-      <dc:creator>Qinyu Duan</dc:creator>
-      <dc:creator>Ping Ji</dc:creator>
-      <dc:creator>Shanshan Hu</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Zixin Yang, Xueyu Wang, Shan Wang, Zhirui He, Weiwei Tan, Qinyu Duan, Ping Ji, Shanshan Hu, et al.
-
-Journal: Nature Communications
-
-Abstract: Abstract Hydrogels are promising soft materials for applications that require strong interfacial interactions and mechanical robustness; however, simultaneously achieving high adhesion, strength, and toughness remains a fundamental material challenge. In this study, we introduce a reversible molecular zipper design strategy in which integrates catechol–metal coordination is integrated with adaptable hydrogen-bond networks to regulate the balance between interfacial adhesion and bulk mechanical reinforcement. Inspired by mussel byssal structures, this strategy involves the use of catechol grafting to modulate intermolecular interactions within a polyvinyl alcohol (PVA) matrix, whereas vanadium coordination promotes network reconstruction and mechanical reinforcement. Catechol grafting transforms the PVA model matrix, which is initially in a zipped state, into an unzipped, adhesive network. This network can then be strategically rezipped through vanadium coordination and pH regulation, thereby restoring cohesion and toughness. Catechol–vanadium coordination can be repeatedly regulated, thereby enabling the reversible reorganization of intermolecular interactions. Here, the term reversible refers specifically to molecular coordination/decoordination within the molecular zipper, rather than to complete recovery of the initial macroscopic properties over repeated cycles. The design principle is further demonstrated to be generalizable across polymers, catechols, and metal ions. This work establishes a mechanistic framework for designing hydrogels that overcome the long-standing adhesion–mechanics trade-off.</description>
-    </item>
-    <item>
-      <title>Viral disruption of iron–sulfur homeostasis triggers ferroptosis to enhance plant susceptibility</title>
-      <link>https://doi.org/10.1038/s41467-026-80599-1</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80599-1</guid>
-
-      <dc:creator>Lianwei Yu</dc:creator>
-      <dc:creator>Qinglun Li</dc:creator>
-      <dc:creator>Yang Yu</dc:creator>
-      <dc:creator>Han Fu</dc:creator>
-      <dc:creator>Niu Ai</dc:creator>
-      <dc:creator>Xiaoyu Han</dc:creator>
-      <dc:creator>Fei Yan</dc:creator>
-      <dc:creator>Yuwen Lu</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Lianwei Yu, Qinglun Li, Yang Yu, Han Fu, Niu Ai, Xiaoyu Han, Fei Yan, Yuwen Lu, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Insight into α-synuclein pathogenicity by a human cell model lacking NatB-mediated N-terminal acetylation</title>
-      <link>https://doi.org/10.1038/s41467-026-81149-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81149-5</guid>
-
-      <dc:creator>Alessia Caiella</dc:creator>
-      <dc:creator>Evy Timmerman</dc:creator>
-      <dc:creator>Malin Lundekvam</dc:creator>
-      <dc:creator>Nina Glomnes</dc:creator>
-      <dc:creator>Therese S. Hjellvoll</dc:creator>
-      <dc:creator>Francis Impens</dc:creator>
-      <dc:creator>Henriette Aksnes</dc:creator>
-      <dc:creator>Thomas Arnesen</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Alessia Caiella, Evy Timmerman, Malin Lundekvam, Nina Glomnes, Therese S. Hjellvoll, Francis Impens, Henriette Aksnes, Thomas Arnesen
-
-Journal: Nature Communications
-
-Abstract: Abstract α-synuclein is a major constituent of protein aggregates in various neurodegenerative diseases, and its modifications offer insight into key disease mechanisms. N-terminal (Nt) acetylation is the most common α-synuclein modification, but its potential pathogenic involvement remains to be deciphered. Here, we establish a human cell model lacking the N-terminal acetyltransferase B (NatB) and validate it for diminished Nt-acetylation of α-synuclein. We find this Nt-modification has a protective role, since α-synuclein’s propensity for fibril growth is increased in the acetylation-diminished model. Loss of Nt-acetylation also reduces α-synuclein membrane-binding capacity and stability, and the latter effect is shared with other similar (Met-Asp-starting) NatB substrates. Furthermore, we uncover a substrate redundancy within the human NAT family, with NatB’s absence being buffered by at least two additional enzymes. Taken together, we propose that in healthy conditions, cells efficiently clear aggregation-prone non-Nt-acetylated α-synuclein, while a robust enzyme network maintain the predominance of the Nt-acetylated state.</description>
-    </item>
-    <item>
-      <title>Cryo-EM captures opening of ryanodine receptors by polychlorinated biphenyl binding to the pore domain</title>
-      <link>https://doi.org/10.1038/s41467-026-81235-8</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81235-8</guid>
-
-      <dc:creator>Yongliang Zhang</dc:creator>
-      <dc:creator>Marvin Bader</dc:creator>
-      <dc:creator>Steven Molinarolo</dc:creator>
-      <dc:creator>Qing Wang</dc:creator>
-      <dc:creator>Rajamanikandan Sundarraj</dc:creator>
-      <dc:creator>Jun Zhang</dc:creator>
-      <dc:creator>Zhiguang Yuchi</dc:creator>
-      <dc:creator>Filip Van Petegem</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Yongliang Zhang, Marvin Bader, Steven Molinarolo, Qing Wang, Rajamanikandan Sundarraj, Jun Zhang, Zhiguang Yuchi, Filip Van Petegem
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Cu2+-mediated Pt1Cu nanocluster alloy for anaerobic photoconversion of propane</title>
-      <link>https://doi.org/10.1038/s41467-026-81157-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81157-5</guid>
-
-      <dc:creator>Xiaomin Lao</dc:creator>
-      <dc:creator>Xinyu Song</dc:creator>
-      <dc:creator>Huanmin Liu</dc:creator>
-      <dc:creator>Zhuizhui Su</dc:creator>
-      <dc:creator>Chen Yang</dc:creator>
-      <dc:creator>Peng Zhou</dc:creator>
-      <dc:creator>Shaojun Guo</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Xiaomin Lao, Xinyu Song, Huanmin Liu, Zhuizhui Su, Chen Yang, Peng Zhou, Shaojun Guo
-
-Journal: Nature Communications
-
-Abstract: Abstract Photocatalytic anaerobic propane dehydrogenation can theoretically co-produce propylene and hydrogen with an atom utilization efficiency of 100% under ambient condition, yet its practical implementation is limited by the lack of strategies to construct structurally robust active centers for inert methyl-group activation. In this work, we report an aqueous Cu 2+ -mediated strategy to activate and stabilize an atomically dispersed Pt-decorated Cu nanocluster alloy supported on TiO 2 (Pt 1 /Cu NC -TiO 2 ) for boosting propane activation. Detailed spectroscopy combined with first-principles simulations reveals that aqueous-Cu 2+ -derived Pt-Cu active center accelerates propane C( sp 3 )–H cleavage by lowering its reaction energy from 1.45 eV to 0.26 eV. Consequently, Cu 2+ -mediated Pt 1 /Cu NC -TiO 2 achieves a stable propylene production rate of 1267.4 μmol g −1 h −1 with a selectivity of 92.8%, accompanied by hydrogen co-production, while the Cu 2+ -free system loses 98% activity within 12 h. Here, we show the use of aqueous metal ions to engineer and stabilize highly active sites for photocatalytic methyl-group activation.</description>
-    </item>
-    <item>
-      <title>Selective small molecule Kv1.3 inhibitors stabilize the channel in a C-type inactive conformation</title>
-      <link>https://doi.org/10.1038/s41467-026-80466-z</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80466-z</guid>
-
-      <dc:creator>Joachim Vilstrup</dc:creator>
-      <dc:creator>Matilde Trabuco</dc:creator>
-      <dc:creator>Elmeri M. Jokinen</dc:creator>
-      <dc:creator>Gavin Whitlock</dc:creator>
-      <dc:creator>Lars Christian B. Rønn</dc:creator>
-      <dc:creator>Marianne Terndrup Pedersen</dc:creator>
-      <dc:creator>Mathieu Botte</dc:creator>
-      <dc:creator>Florian Delbart</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Joachim Vilstrup, Matilde Trabuco, Elmeri M. Jokinen, Gavin Whitlock, Lars Christian B. Rønn, Marianne Terndrup Pedersen, Mathieu Botte, Florian Delbart, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>A DNA-based autoinhibitory switch enables conditional receptor agonism</title>
-      <link>https://doi.org/10.1038/s41467-026-81217-w</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81217-w</guid>
-
-      <dc:creator>Meixia Wang</dc:creator>
-      <dc:creator>Fang He</dc:creator>
-      <dc:creator>Yangbing Li</dc:creator>
-      <dc:creator>Pengfei Liu</dc:creator>
-      <dc:creator>Jun Zhu</dc:creator>
-      <dc:creator>Yao Hong</dc:creator>
-      <dc:creator>Zhou Nie</dc:creator>
-      <dc:creator>Hong-Hui Wang</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Meixia Wang, Fang He, Yangbing Li, Pengfei Liu, Jun Zhu, Yao Hong, Zhou Nie, Hong-Hui Wang
-
-Journal: Nature Communications
-
-Abstract: Abstract Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular receptor agonists remains challenging. Here we show a DNA-enabled Allosteric Receptor-targeting Switch (DARS) that gates receptor activity at the cell surface using the principle. A DNA aptamer agonist is held inactive by a regulator strand, and sequence-specific strand displacement by a nucleic-acid input restores receptor-binding activity. Tuning hybridization energetics at the Effector–Regulator and Sensor–Input interfaces enables predictable control over activation thresholds, kinetics, and dynamic range. Using cellular mesenchymal–epithelial transition factor (c-Met) and fibroblast growth factor receptor 1 (FGFR1) as model receptors, we demonstrate input-dependent phosphorylation, orthogonal pathway control, AND-gated logic, and temporal control of signaling in living cells. Reconfigured to sense liver injury-associated microRNA-122, DARS enables liver-predominant c-Met activation and promotes tissue repair in acetaminophen-induced acute liver injury. Our work establishes a modular strategy for biomarker-gated receptor activation.</description>
-    </item>
-    <item>
-      <title>Integrated signal-autonomous costimulation with CD3ζ-CD28 chimeras optimizes the antitumor efficacy of tumor-infiltrating lymphocytes-based immunotherapy</title>
-      <link>https://doi.org/10.1038/s41467-026-81246-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81246-5</guid>
-
-      <dc:creator>Yongqiang Wu</dc:creator>
-      <dc:creator>Xueshuai Ye</dc:creator>
-      <dc:creator>Yufeng Zhu</dc:creator>
-      <dc:creator>Shengchao Liu</dc:creator>
-      <dc:creator>Jiabao Song</dc:creator>
-      <dc:creator>Yutong Zhang</dc:creator>
-      <dc:creator>Qichen Yuan</dc:creator>
-      <dc:creator>Fei Liu</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Yongqiang Wu, Xueshuai Ye, Yufeng Zhu, Shengchao Liu, Jiabao Song, Yutong Zhang, Qichen Yuan, Fei Liu, et al.
-
-Journal: Nature Communications
-
-Abstract: Abstract Adoptive cell therapy (ACT) based on tumor-infiltrating lymphocytes (TILs) represents a promising approach for solid tumors, while its efficacy is limited by insufficient costimulatory signals in the tumor microenvironment. Herein, we describe an engineering strategy termed Integrated Signal-Autonomous Costimulated TILs (ISACT), in which CD3ζ is fused with CD28/CD137 intracellular domains (ICD) to enable T cell activation through antigenic stimulation. We find that the ISACT construct molecules 2 (CD3ζ-CD28, M2) mediates integrated-signal T cell activation, largely recapitulating the functional programs induced by conventional dual-signal stimulation. In syngeneic tumor models, ISACT exhibits enhanced cytotoxicity and potent antitumor activity, which is further improved by combination with anti-PD-1 therapy. Importantly, in patient-derived xenograft (PDX) models, ISACT achieves durable tumor control and displays favorable long-term persistence, memory formation and safety profiles. In this work, our results validate ISACT as a stable and translational approach to enhance the functional activity of TILs in solid tumor immunotherapy.</description>
-    </item>
-    <item>
-      <title>CRF1 couples light perception to DNA repair and ABA response during Arabidopsis thaliana seed germination</title>
-      <link>https://doi.org/10.1038/s41467-026-80281-6</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80281-6</guid>
-
-      <dc:creator>Cuixia Tan</dc:creator>
-      <dc:creator>Ying Duan</dc:creator>
-      <dc:creator>Yuhang Ma</dc:creator>
-      <dc:creator>Yufan Duan</dc:creator>
-      <dc:creator>Jiakuan Wang</dc:creator>
-      <dc:creator>Chuang Ma</dc:creator>
-      <dc:creator>Andreas Hiltbrunner</dc:creator>
-      <dc:creator>Zenglin Li</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Cuixia Tan, Ying Duan, Yuhang Ma, Yufan Duan, Jiakuan Wang, Chuang Ma, Andreas Hiltbrunner, Zenglin Li
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12522
-
-Abstract: Abstract Seed germination is a crucial developmental transition that requires the integration of phytochrome-mediated light signaling, abscisic acid (ABA) responses, and maintenance of genomic integrity. Here, we show that light-dependent germination is impaired in mutants lacking the AP2/ERF transcription factor CRF1, whose expression is induced by phyA and phyB under far-red and red light, respectively. CRF1 directly activates PHYA and PHYB transcription, thereby reinforcing light signal output. This amplification is constrained by PIF1 through direct transcriptional repression of CRF1 and inhibition of its DNA-binding activity. ABA suppresses CRF1 expression by promoting ABI5 binding to the CRF1 promoter, whereas CRF1 activates AHG1 , which attenuates ABA signaling. Moreover, we reveal a direct link between light perception and genome maintenance, by showing that CRF1 directly activates the DNA ligase gene LIG6 to facilitate the completion of germination. Consistently, the loss of CRF1 , PHYA , or PHYB leads to elevated DNA damage accumulation. Our findings identify CRF1 as an integrator of light signal amplification, hormonal crosstalk, and genome stability during seed germination.</description>
-    </item>
-    <item>
-      <title>HERCULES: a Bayesian framework for cross-ancestry polygenic risk prediction with functional annotations</title>
-      <link>https://doi.org/10.1038/s41467-026-81269-y</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81269-y</guid>
-
-      <dc:creator>Zhonghe Shao</dc:creator>
-      <dc:creator>Tongyan Liu</dc:creator>
-      <dc:creator>Shizhen Xiang</dc:creator>
-      <dc:creator>Yuge Ye</dc:creator>
-      <dc:creator>Yifan Kong</dc:creator>
-      <dc:creator>Xi Cao</dc:creator>
-      <dc:creator>Yunlong Guan</dc:creator>
-      <dc:creator>Ping Zeng</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Zhonghe Shao, Tongyan Liu, Shizhen Xiang, Yuge Ye, Yifan Kong, Xi Cao, Yunlong Guan, Ping Zeng, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Selective methanol amination to monomethylamine over cage-based small-pore zeolites</title>
-      <link>https://doi.org/10.1038/s41467-026-80989-5</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80989-5</guid>
-
-      <dc:creator>Xuechao Tan</dc:creator>
-      <dc:creator>Pablo González-Durán</dc:creator>
-      <dc:creator>German Sastre</dc:creator>
-      <dc:creator>Suk Bong Hong</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Xuechao Tan, Pablo González-Durán, German Sastre, Suk Bong Hong
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Scalable nanoengineering of large-area polyethylene films with uniformly high in-plane thermal conductivity via a homogeneous nanocrystalline skeleton</title>
-      <link>https://doi.org/10.1038/s41467-026-81291-0</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81291-0</guid>
-
-      <dc:creator>Yuhang Guo</dc:creator>
-      <dc:creator>Yanhui Zhang</dc:creator>
-      <dc:creator>Yingjian Guo</dc:creator>
-      <dc:creator>Peter Müller-Buschbaum</dc:creator>
-      <dc:creator>Stephan V. Roth</dc:creator>
-      <dc:creator>Jianli Wang</dc:creator>
-      <dc:creator>Hong Wu</dc:creator>
-      <dc:creator>Shaoyun Guo</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Yuhang Guo, Yanhui Zhang, Yingjian Guo, Peter Müller-Buschbaum, Stephan V. Roth, Jianli Wang, Hong Wu, Shaoyun Guo
-
-Journal: Nature Communications
-
-Abstract: Abstract Translating the exceptional thermal conductivity of individual polymer nanofibers into large-area films with uniform in-plane heat dissipation remains a formidable challenge, primarily due to the difficulty in pre-constructing a homogeneous precursor that dictates final morphology. A scalable nanoengineering strategy is proposed to directly fabricate a homogeneous, isotropically oriented crystal network precursor via orchestrating in-plane isotropic chain alignment in a three-dimensional combined force field (3D-CFF) during gel casting. This designed precursor ensures uniform stress transmission during subsequent biaxial stretching, yielding a homogeneous macroscopic nanocrystalline skeleton composed of aligned 25-60 nm nanofibrils with uniform in-plane orientation in polyethylene. The resulting film exhibits a directionally uniform in-plane thermal diffusion and a high model-derived effective in-plane thermal conductivity of approximately 30 W m⁻¹ K⁻¹. Multiscale characterization links this high and directionally uniform thermal response to the homogeneous fibril diameter, spacing, and in-plane orientation inherited from the precursor structure. The demonstrated 3D-CFF strategy thus provides a general and scalable pathway to flexible, lightweight, electrically insulating, and chemically stable thermal management materials for next-generation electronics.</description>
-    </item>
-    <item>
-      <title>Massively parallel reporter assays for CYP3A4 enhancer variants alongside their native promoter</title>
-      <link>https://doi.org/10.1038/s41467-026-80459-y</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80459-y</guid>
-
-      <dc:creator>Yelena Guttman</dc:creator>
-      <dc:creator>Beniamin Krupkin</dc:creator>
-      <dc:creator>Nadav Ahituv</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Yelena Guttman, Beniamin Krupkin, Nadav Ahituv
-
-Journal: Nature Communications
-
-Abstract: Abstract Massively parallel reporter assays (MPRAs) enable high-throughput functional testing of thousands of cis -regulatory elements (CREs). Conventional MPRAs commonly use short CRE fragments paired with minimal promoters, an efficient design for large-scale regulatory screening, but one that does not preserve native enhancer-promoter context. Here, we present a complementary MPRA framework for locus-focused studies that assays full-length CREs together with an established target promoter. We apply this approach to CYP3A4 , a major pharmacogene with extensive interindividual expression variability. The limited ability to translate CYP3A4 genetic variation into drug prescription guidance underscores the need for systematic functional characterization of its regulatory variants. We assayed 1,214 variants across six CYP3A4 regulatory regions, integrating variants from global populations, cancer genomes, and archaic humans. Most variants exerted modest to no effects on regulatory activity, consistent with strong functional constraint at the CYP3A4 locus. However, we identified a subset of variants with notable regulatory impact, including variants that could be associated with altered drug response and cancer severity. Together, these results provide a comprehensive functional map of CYP3A4 regulatory variation and establish a generalizable MPRA strategy for studying enhancer-promoter interactions.</description>
-    </item>
-    <item>
-      <title>Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended π-systems</title>
-      <link>https://doi.org/10.1038/s41467-026-80693-4</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80693-4</guid>
-
-      <dc:creator>Heiko Mager</dc:creator>
-      <dc:creator>Andrey Butkevich</dc:creator>
-      <dc:creator>Sophia Klubertz</dc:creator>
-      <dc:creator>Shyamkumar V. Haridas</dc:creator>
-      <dc:creator>Oleksandr Shyshov</dc:creator>
-      <dc:creator>Vivek Chandrakant Wakchaure</dc:creator>
-      <dc:creator>Jan Borstelmann</dc:creator>
-      <dc:creator>Ina Michalsky</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Heiko Mager, Andrey Butkevich, Sophia Klubertz, Shyamkumar V. Haridas, Oleksandr Shyshov, Vivek Chandrakant Wakchaure, Jan Borstelmann, Ina Michalsky, et al.
-
-Journal: Nature Communications; Volume: 17; Issue: 1; Article number: 12523
-
-Abstract: Abstract Electronic conductivity in organic materials is well-established and is applied in a wide range of commercial devices. These materials typically comprise either extended π-systems (organic semiconductors) or radical centers (redox polymers) as the building blocks enabling conductivity. Here, we present a class of organic molecular materials that, despite the absence of extended π-systems or radical centers, exhibit a distinct direct current conductivity in quasi-1D supramolecular stacks of small organic molecules. Long-range conductivity takes place by redox hopping. Kelvin probe force microscopy (KPFM) on thin-film devices shows that charge injection from the contacts is made possible by interfacial dipoles that shift the relevant molecular orbital levels by up to 2 eV. Supramolecular organization into fibers with lengths exceeding several micrometers enhances the macroscopic conductivity, but is not essential. While current densities are moderate, this work establishes highly polar motifs such as all- cis fluorinated cyclohexanes as enablers of conductivity beyond conventional molecular design.</description>
-    </item>
-    <item>
-      <title>Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis</title>
-      <link>https://doi.org/10.1038/s41467-026-81105-3</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81105-3</guid>
-
-      <dc:creator>Eleanor I. Sams</dc:creator>
-      <dc:creator>Victoria K. Feist</dc:creator>
-      <dc:creator>Erin M. Gray</dc:creator>
-      <dc:creator>Subin S. George</dc:creator>
-      <dc:creator>Charles Antony</dc:creator>
-      <dc:creator>Jill A. Henrich</dc:creator>
-      <dc:creator>Kiyan Alrobaire</dc:creator>
-      <dc:creator>Putzer J. Hung</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Eleanor I. Sams, Victoria K. Feist, Erin M. Gray, Subin S. George, Charles Antony, Jill A. Henrich, Kiyan Alrobaire, Putzer J. Hung, et al.
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity</title>
-      <link>https://doi.org/10.1038/s41467-026-80536-2</link>
-      <guid isPermaLink="false">10.1038/s41467-026-80536-2</guid>
-
-      <dc:creator>Sapna Rawat</dc:creator>
-      <dc:creator>Debopam Sarkar</dc:creator>
-      <dc:creator>Priyotosh Das</dc:creator>
-      <dc:creator>Abhishake Mondal</dc:creator>
-      <dc:creator>Garima Jindal</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Sapna Rawat, Debopam Sarkar, Priyotosh Das, Abhishake Mondal, Garima Jindal
-
-Journal: Nature Communications</description>
-    </item>
-    <item>
-      <title>Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline</title>
-      <link>https://doi.org/10.1038/s41467-026-81131-1</link>
-      <guid isPermaLink="false">10.1038/s41467-026-81131-1</guid>
-
-      <dc:creator>Josephine Cruzat</dc:creator>
-      <dc:creator>Raul Gonzalez-Gomez</dc:creator>
-      <dc:creator>Joaquin Migeot</dc:creator>
-      <dc:creator>Álvaro Deleglise</dc:creator>
-      <dc:creator>Ruben Herzog</dc:creator>
-      <dc:creator>Carlos Coronel-Oliveros</dc:creator>
-      <dc:creator>Agustina Legaz</dc:creator>
-      <dc:creator>Vicente Medel</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Authors: Josephine Cruzat, Raul Gonzalez-Gomez, Joaquin Migeot, Álvaro Deleglise, Ruben Herzog, Carlos Coronel-Oliveros, Agustina Legaz, Vicente Medel, et al.
 
 Journal: Nature Communications</description>
     </item>
