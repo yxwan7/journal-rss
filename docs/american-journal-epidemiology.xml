@@ -5,7 +5,7 @@
     <link>https://academic.oup.com/aje</link>
     <description>Latest journal articles for American Journal of Epidemiology</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:52:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:55:23 +0000</lastBuildDate>
 
     <item>
       <title>Reply to: Role of simulation-based analyses in self-controlled vaccine effectiveness studies</title>
@@ -52,9 +52,9 @@ Journal: American Journal Of Epidemiology; Article number: kwag299</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Authors: Ana Paula Bruno Pena-Gralle, Mathilde Lavigne-Robichaud, Mahée Gilbert-Ouimet, Chantal Brisson, Flore Konan, Hélène Sultan-Taïeb, Caroline Biron, Clermont E Dionne, et al.
 
-Journal: American Journal Of Epidemiology; Article number: kwag310
+Journal: American Journal of Epidemiology; Article number: kwag310
 
-Abstract: Abstract Psychosocial stressors at work from the job strain and effort-reward imbalance (ERI) models are associated with the risk of depression in prospective studies and meta-analyses. However, no previous prospective cohort study has estimated the fraction of incident physician-diagnosed depression events attributable to these stressors. This prospective cohort study included 6523 white-collar workers free of depression at baseline. Psychosocial stressors at work were assessed using validated measures of job strain and ERI. Incident depression events over 3 years were identified in health administrative databases with universal coverage. Attributable fractions (AFs) were estimated using the Kaplan–Meier method and adjusted for age, sex, household income, marital status, presence of children in the household, personality type, and stressful life events. Adjusted AFs of physician-diagnosed depression were 19.9% (95% CI 7.6–32.3) for job strain and 20.7% (95% CI 6.3–35.1) for ERI. Combined exposure to both stressors accounted for 24.0% (95% CI 4.4–43.7) of incident depression events. Our findings suggest that a substantial proportion of incident depression events is attributable to psychosocial stressors at work. Workplace interventions targeting both job strain and ERI may contribute to reducing the burden of depression.</description>
+Abstract: Abstract Psychosocial stressors at work (PSW) from the job strain and effort-reward imbalance (ERI) models are associated with the risk of depression in prospective studies and meta-analyses. However, no previous prospective cohort study has estimated the fraction of incident physician-diagnosed depression events attributable to these stressors. This prospective cohort study included 6523 white-collar workers free of depression at baseline. PSW were assessed using validated measures of job strain and ERI. Incident depression events over 3 years were identified in health administrative databases with universal coverage. Attributable fractions (AFs) were estimated using the Kaplan–Meier method and adjusted for age, sex, household income, marital status, presence of children in the household, personality type, and stressful life events. Adjusted AFs of physician-diagnosed depression were 19.9% (95% CI 7.6-32.3) for job strain and 20.7% (95% CI 6.3-35.1) for ERI. Combined exposure to both stressors accounted for 24.0% (95% CI 4.4-43.7) of incident depression events. Our findings suggest that a substantial proportion of incident depression events is attributable to PSW. Workplace interventions targeting both job strain and ERI may contribute to reducing the burden of depression.</description>
     </item>
     <item>
       <title>On the Scale of Truncation in Inverse Probability of Treatment Weighting</title>
@@ -758,7 +758,7 @@ Abstract: Abstract Researchers increasingly utilize negative control exposures (
       <description>Journal: American Journal of Epidemiology; Volume: 195; Issue: 12; Pages: 3287-3287</description>
     </item>
     <item>
-      <title>Causal Inference with Missing Exposures and Missing Outcomes</title>
+      <title>Causal inference with missing exposures and missing outcomes</title>
       <link>https://doi.org/10.1093/aje/kwag281</link>
       <guid isPermaLink="false">10.1093/aje/kwag281</guid>
 
@@ -775,7 +775,7 @@ Abstract: Abstract Researchers increasingly utilize negative control exposures (
 
 Journal: American Journal of Epidemiology; Article number: kwag281
 
-Abstract: Abstract Missing data are ubiquitous in public health research. When estimating causal effects, there are well-established methods to address bias to due missing outcomes. Commonly, causal estimands are defined under hypothetical interventions to “set” the exposure and to prevent missingness. We demonstrate how this framework can be extended to missing exposures. We further extend this framework to incorporate missingness on the baseline outcome, which induces missingness on the population of interest (e.g., persons at-risk). To do so, we highlight Counterfactual Strata Effects, a general class of causal estimands where the focus population is subject to missingness and/or impacted by the exposure. They are termed such because the estimand involves conditioning on a counterfactual variable. For each setting, we present the causal model, relevant counterfactuals, causal estimand, and identification result. We demonstrate with a real-data example to investigate the effect of alcohol consumption on the risk of incident tuberculosis (TB) infection in rural Uganda. We highlight the use of TMLE with Super Learner for estimation and inference and discuss the practical consequences of our approach.</description>
+Abstract: Abstract Missing data are ubiquitous in public health research. When estimating causal effects, there are well-established methods to address bias to due missing outcomes. Commonly, causal estimands are defined under hypothetical interventions to “set” the exposure and to prevent missingness. We demonstrate how this framework can be extended to missing exposures. We further extend this framework to incorporate missingness on the baseline outcome, which induces missingness on the population of interest (eg, persons at-risk). To do so, we highlight Counterfactual Strata Effects, a general class of causal estimands where the focus population is subject to missingness and/or impacted by the exposure. They are termed such because the estimand involves conditioning on a counterfactual variable. For each setting, we present the causal model, relevant counterfactuals, causal estimand, and identification result. We demonstrate with a real-data example to investigate the effect of alcohol consumption on the risk of incident tuberculosis infection in rural Uganda. We highlight the use of targeted minimum loss-based estimation with Super Learner for estimation and inference and discuss the practical consequences of our approach.</description>
     </item>
     <item>
       <title>Editorial Consultants</title>
